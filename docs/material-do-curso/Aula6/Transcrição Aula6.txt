@@ -1,0 +1,2803 @@
+Aula 6 - Cohort Mkt
+
+Transcrição
+
+PedagÃ³gico Academia LendÃ¡r[IA]: E aÃ­?
+
+PedagÃ³gico Academia LendÃ¡r[IA]: EntÃ£o, sÃ£o todos registrados. Trabalho por diÃ¡rias crianÃ§as. Pessoal, fala.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Fala seu Rafa.
+
+Rafael Costa: E aÃ­
+
+Rafael Costa: estÃ¡ me ouvindo aÃ­.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Estou sim?
+
+Rafael Costa: Ah, beleza. Deixa eu ligar aqui, Ã³, e aÃ­ a caminho.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Essa aula com Jp hoje.
+
+Rafael Costa: EntÃ£o, pelo que mandaram, eu sÃ³ nÃ£o entendi a parada ali. Acho que deve ser bÃ´nus de outra.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: E aÃ­?
+
+Rafael Costa: De outro treinamento. Porque mandaram pra ter um overbook da aula? Um na mÃ£o.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Meu Deus do CÃ©u, velho.
+
+Rafael Costa: Ã“bvio.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Beirar pra turma aÃ­. Que doideira, hein? Viu que aula vocÃª deu? De seis horas? VocÃª falou aÃ­.
+
+Rafael Costa: ContinuaÃ§Ã£o que nÃ£o coube no sÃ¡bado, velho Ã© porque eu meti um louco. Eu fiz uma ferramenta. Depois te mostro.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Mas o sÃ¡bado agora foi a Ãºltima aula. JÃ¡ nÃ£o, nÃ©?
+
+Rafael Costa: O sÃ¡bado passado foi a terceira que foi a minha. E aÃ­ eu terminei ontem.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: E quer saber como que eu preciso saber onde estÃ¡ essa aula? VocÃª fez no pedagÃ³gico, mesmo para liberar pra todo mundo.
+
+Rafael Costa: O Igor que me mandou o Link. EntÃ£o foi com ele. Deve estar lÃ¡. JÃ¡.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: TÃ¡ bom. Liberar para a turma. Ali.
+
+Rafael Costa: Boa.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: E aÃ­.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Mas para entender o que seria mais.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Boa noite, pessoal. Boa noite. Boa noite. Boa noite.
+
+Renata Baldissara-Kunnela: Boa noite.
+
+Renata Baldissara-Kunnela: Aproveita para perguntar para o Rafa. Rafa, vocÃª se lembra daquele Dashboard que vocÃª fez? Bonito que vocÃª mostrou uma vez para a gente. Ele jÃ¡ estÃ¡ disponÃ­vel no Ios.
+
+Rafael Costa: TÃ¡, tÃ¡ lÃ¡ jÃ¡ eu acho que ficou o seguinte. Depois tem que ver com o time lÃ¡ que deve ter ficado algumas pessoas sempre. Eu liberei ao vivo numa aula lÃ¡. E eu acho que foi uma aula que vocÃª nÃ£o tava depois.
+
+Renata Baldissara-Kunnela: Porque eu nÃ£o tenho. NÃ£o. Inclusive hoje. Tinha colocado um Dashboard para funcionar do Ux. Mas o Dashboard, que me mostrou ali. Era bem mais simplesinho. NÃ£o tinha nada a ver com aquele seu.
+
+Rafael Costa: Depois me manda aqui no Whatsapp. Qual que foi que eu vejo? Que vocÃª estÃ¡ no repositÃ³rio, certo? Isso foi o que te mandaram, certo? Que aÃ­ depois eu mando aqui para vocÃª. Ah, jÃ¡ faz o seguinte. Me manda seu e mail aÃ­ que vocÃª acessa o Github fazendo favor.
+
+Renata Baldissara-Kunnela: Mandei aÃ­ pelo.
+
+Renata Baldissara-Kunnela: Ã‰ o Chat.
+
+Rafael Costa: Pegar aqui. JÃ¡!
+
+Marllon Blando: Boa tarde ou boa noite, na verdade, nÃ©?
+
+Marllon Blando: E aÃ­?
+
+PedagÃ³gico Academia LendÃ¡r[IA]: SÃ³ se for pra vocÃª, nÃ©?
+
+Marllon Blando: OlÃ¡. Quanto tempo? OlÃ¡, Adriano. Quanto tempo.
+
+Rafael Costa: Cara nÃ£o aguenta nem minhas reuniÃµes.
+
+Renata Baldissara-Kunnela: Para dar uma olhadinha no.
+
+Rafael Costa: Hora de aula. O que eu coloquei.
+
+Renata Baldissara-Kunnela: Para vocÃª.
+
+Rafael Costa: ReuniÃ£o tambÃ©m Ã© dez horas de duraÃ§Ã£o. TÃ¡ fÃ¡cil, nÃ£o, velho.
+
+Renata Baldissara-Kunnela: Rafa. Eu coloquei os screenshot do Dashboard aÃ­ no no chat. DÃ¡ uma olhadinha.
+
+Rafael Costa: Certeza. NÃ£o Ã© esse que atÃ© o meu agente estagiÃ¡rio faria um melhor. Mas eu vou vir aqui.
+
+Renata Baldissara-Kunnela: Ah, Ã© isso que eu estou falando.
+
+Rafael Costa: E aÃ­?
+
+Renata Baldissara-Kunnela: Eu me mandei.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Que o dÃ©ficit.
+
+Renata Baldissara-Kunnela: E aÃ­?
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Dizem que o DÃ©cio e do Rafa ficou com a cara dele. AÃ­ nÃ£o sei o que isso quer dizer.
+
+Rafael Costa: Acho melhor nÃ£o.
+
+Marllon Blando: Ã‰ um maravilhÃ£o, nÃ©? Gente.
+
+Rafael Costa: NÃ£o.
+
+Marllon Blando: O valor.
+
+Rafael Costa: Nem saiu. Direito. JÃ¡ estou preparando a V2 aqui. JÃ¡.
+
+StÃ©fano - innotel: E o que sobra para a gente. Se o Rafa fizer isso aÃ­, o que vai sobrar.
+
+Renata Baldissara-Kunnela: NÃ£o tem nem primeiro.
+
+Rafael Costa: AÃ­, Ã³ saca ele que vÃª aproveitar que o pessoal tÃ¡ entrando aÃ­ ainda deixa eu mostrar para vocÃªs.
+
+Rafael Costa: DaÃ­, Ã³ da V dois! JÃ¡ tÃ¡ saindo aÃ­?
+
+Renata Baldissara-Kunnela: Olha sÃ³.
+
+Leonardo Damaceno: Cada dia mais.
+
+Renata Baldissara-Kunnela: AÃ­. NÃ£o veio para mim ainda.
+
+Rafael Costa: Esse aÃ­ nÃ£o veio pra ninguÃ©m. Porque nÃ£o tÃ¡ pronto ainda. Mas eu tÃ´ tocando layout lÃ¡ que aÃ­ jÃ¡ vou lanÃ§ar aqui. Ã“, o hub de marketing jÃ¡ vai sair um negÃ³cio legal.
+
+Renata Baldissara-Kunnela: Quer dizer, tÃ¡ ou nÃ£o? TÃ¡ rodando lindÃ£o.
+
+Rafael Costa: NÃ£o. O que estÃ¡ pronto, tÃ¡. Ele sÃ³ estÃ¡ no layout antigo. Mas nÃ£o Ã© esse aÃ­ que vocÃª pegou. NÃ£o, com certeza nÃ£o Ã© ele.
+
+Renata Baldissara-Kunnela: EntÃ£o vocÃª faz favor pra mim de mandar pelo menos o primeiro pra mim. Quando esse daÃ­ estiver pronto, vocÃª libera.
+
+Rafael Costa: Eu vou liberar. Vai chegar o convite de repositÃ¡rio no e mail, tÃ¡? Eu jÃ¡ te aviso. AÃ­.
+
+Renata Baldissara-Kunnela: TÃ¡ bom.
+
+Rafael Costa: Mas esse aqui vai ficar.
+
+Rafael Costa: Fique no Billy.
+
+Rafael Costa: Chega de spoiler.
+
+Rafael Costa: A gente.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Bom, acho que a Flan estÃ¡ aÃ­ tambÃ©m, Jp, Jp, vamos aguardar. Ele.
+
+Marllon Blando: Vamos, deixa eu ver se a freio vai chamar se. Nem eu chamo aqui.
+
+Fran Martins: AlguÃ©m vai.
+
+Renata Baldissara-Kunnela: Testou o Kimi trÃªs ficou trÃªs.
+
+Marllon Blando: O trÃªs. Ainda nÃ£o. VocÃª testou.
+
+Renata Baldissara-Kunnela: NÃ£o, ainda nÃ£o. TÃ´ querendo saber de quem foi que testou.
+
+Marllon Blando: E aÃ­ o Alan mandou hoje uma comunicaÃ§Ã£o. Como que foi? Deixa eu pegar aqui atÃ©.
+
+Renata Baldissara-Kunnela: Eu nÃ£o tenho dinheiro. Esse mÃªs nÃ£o, sÃ³ mÃªs que vem. Quando eu receber.
+
+Fran Martins: A realidade.
+
+Marllon Blando: Como primeiro ranqueado pela arena Iar aÃ­, nÃ©?
+
+Marllon Blando: Passou um passo.
+
+Renata Baldissara-Kunnela: Gente tÃ¡ atÃ© aqui de tanto. Eli,
+
+Renata Baldissara-Kunnela: Ã© o Cold Cloud Code. Ã‰ o Codex. Se vocÃª comeÃ§ar daqui a pouco. VocÃª estÃ¡ pagando um salÃ¡rio mÃ­nimo. Mais do que isso. Pagar todo mundo. Dois salÃ¡rios.
+
+Marllon Blando: O que eu dou de dica. TÃ¡, Renata, uma dica: eu dou pra todo mundo assim. Eu tenho algumas llms, mas eu tenho todas que eu tenho. Eu uso pra uma. Pra cada coisa
+
+Marllon Blando: como que eu faÃ§o. Assim
+
+Marllon Blando: a minha definiÃ§Ã£o. Eu jÃ¡ fechei muito. JÃ¡ fechei humanos na Ã©poca. Eu tinha cinco lms. Eu falei Calma, estou gastando muito dinheiro. Deixa eu entender como que eu estou usando cada uma. E cada uma pode deixar resultado. Hoje eu tenho trÃªs, nÃ©? Eu tenho o ClÃ¡udia
+
+Marllon Blando: tem o Chat Ept ali por causa do Codex que eu acho que o Codex faz parte de CodÃ¡.
+
+Marllon Blando: Ele Ã© melhor que o Claudio da minha visÃ£o quando vai rodar mesmo cÃ³digo.
+
+Marllon Blando: E eu tenho o Geminai porque o Geminai Ã© o meu histÃ³rico. Ele sabe falar comigo porque ele tem todo o meu histÃ³rico da minha carreira.
+
+Marllon Blando: Eu uso ele muito mais uma assistente. Essa definiÃ§Ã£o que eu tive. Eu nÃ£o sei se o Rafa, o Adriano tem outra definiÃ§Ã£o com a Zaeli Anas, mas essa que eu entendi que para mim, Ã© a melhor modelo.
+
+Rafael Costa: Cara. VocÃªs tÃªm que adequar um pouco do que vocÃª tem, nÃ©? Tipo assim. EntÃ£o, por exemplo, tem algumas coisas que eu nÃ£o assino? Porque eu quero, nÃ©? Eu assino. Porque aconteceu. Por exemplo, a parte do Gemini lÃ¡, eu jÃ¡ tinha a Switch do Google. E aÃ­ acabo. Que tipo? Assim, de vez em quando eu uso que tem lÃ¡?
+
+Rafael Costa: Mas na hora de vocÃª fazer uma seleÃ§Ã£o. NÃ£o dÃ¡ para ficar sambando de uma pra outra, porque senÃ£o vocÃª nÃ£o consegue nem pegar as manhas de um para o outro, igual aconteceu nessa. DaÃ­ de lanÃ§arem trÃªs modelos diferentes lÃ¡ do Gpt cinco.seis. Cara, se for querer
+
+Rafael Costa: contratar cinco, seis anos, tempo
+
+Rafael Costa: vocÃª acaba nÃ£o testando nada direito a nÃ£o ser o doido de Ã³culos amarelo que entrou aÃ­. AÃ­ ele consegue.
+
+Fran Martins: Mas.
+
+Rafael Costa: O resto. NÃ³s meros mortais.
+
+Alan Nicolas: Mas eu nÃ£o. Eu estou usando terra e sol. SÃ³ nem estou usando outro.
+
+Renata Baldissara-Kunnela: Detestou quÃ­mico trÃªs.
+
+Alan Nicolas: Esse? Ainda nÃ£o quero testar, mas ele parece estar muito bom.
+
+Renata Baldissara-Kunnela: O Grok.
+
+Alan Nicolas: Grok estÃ¡ maravilhoso.
+
+Alan Nicolas: Eu uso o meu setup hoje. EstÃ¡ sendo assim, o Fable. Quando dÃ¡, eu uso para
+
+Alan Nicolas: analisar a minha base de cÃ³digo, analisar as minhas ideias e trazer visÃµes diferentes.
+
+Alan Nicolas: Que poderia ser melhorado. Feito.
+
+Alan Nicolas: O Grok, o CÃ³dex revisa o planejamento e quem executa normalmente Ã© o.
+
+Alan Nicolas: Ã‰ o Grok. O grok executa o contexto e visa, em tempo real
+
+Alan Nicolas: se for uma aplicaÃ§Ã£o que exige a execuÃ§Ã£o Ã© muito
+
+Alan Nicolas: complexa e uma coisinha tÃ¡ muito amarradinha Ã  outra. Eu prefiro que o cÃ³dex mesmo
+
+Alan Nicolas: faÃ§a a implementaÃ§Ã£o. Dificilmente eu peÃ§o para o febo implementar, porque
+
+Alan Nicolas: a implementaÃ§Ã£o em si do cÃ³digo estÃ¡ muito boa e o Groclius Ã© muito rÃ¡pido.
+
+Alan Nicolas: EntÃ£o por que eu estou preferindo o grok para implementar? Porque ele
+
+Alan Nicolas: Ã© super rÃ¡pido. Assim, o que Ã© demorar?
+
+Alan Nicolas: Por exemplo, uma hora, um CÃ³dex demora.
+
+Alan Nicolas: E aÃ­
+
+Alan Nicolas: vinte minutos. Dez minutos no grok. O problema do cÃ³dx Ã© que ele fica revisando tambÃ©m muitas vezes a mesma coisa. Ele fica mais.
+
+Alan Nicolas: Ã‰ como se fosse remoendo ali os mesmos testes, as mesmas coisas. Tem que dizer para ele, tÃ¡ beleza estÃ¡ funcionando. Pode parar. Pode continuar para o prÃ³ximo.
+
+Alan Nicolas: Mas ele Ã© muito bom para dar continuidade. JÃ¡ chegou o nosso professor aÃ­, JoÃ£o Pedro. E aÃ­ eu quero testar o que me vou trazer o feedback para vocÃªs
+
+Alan Nicolas: do quime. Nos prÃ³ximos dias, jÃ¡ eu vou testar amanhÃ£ ou vou comeÃ§ar a fazer testes nele.
+
+Alan Nicolas: Ele parece que estÃ¡ muito bom. O benchmark. O que o pessoal estÃ¡ falando Ã© maravilhoso sobre ele.
+
+Alan Nicolas: Eu vou comeÃ§ar a fazer testes.
+
+Alan Nicolas: Mas por enquanto, eu sinto pra mim, esse combo do Grok com Coldri, que estÃ¡ muito bom. Eu tÃ´ com muita velocidade, nÃ©? Demorava muito tempo pra ser feito antes.
+
+Alan Nicolas: Agora estÃ¡ bem rÃ¡pido.
+
+Alan Nicolas: Eu fico aqui testando um monte de coisa. E depois eu passo para vocÃªs o barbado, nÃ©? Facilidade.
+
+Alan Nicolas: E aÃ­, Jp: tudo certo pra hoje, Jp: cara do designers,
+
+Alan Nicolas: inclusive eu fiz uma refaturaÃ§Ã£o recente aqui. AtÃ© eu gravei um vÃ­deo para o Youtube.
+
+Alan Nicolas: Eu atorei um sistema aqui nosso, e aÃ­
+
+Alan Nicolas: ficou bem legal. Depois eu vou mandar para vocÃªs ali.
+
+Alan Nicolas: Eu estou refactorando. Eu estou fazendo com close design, mas eu quero ver o que o Jp estÃ¡ fazendo aÃ­? Normalmente eu faÃ§o com o close design. Eu estou testando ainda. Eu testo todas, nÃ©?
+
+Alan Nicolas: E por enquanto, o Cloud design ainda estÃ¡ melhor que outras do que fazer necessariamente diretamente lÃ¡ com o sol. Mas eu sei que o Jp. Quem entende mais de design. Sim, consegue se virar bem ali sÃ³ com o Cloud Code mesmo.
+
+Alan Nicolas: E eu acho que o Jp atrapalha mais com isso em Jp. TÃ¡ ouvindo bem.
+
+JoÃ£o Pedro Rodrigues: Estou ouvindo tudo certinho por aÃ­, tÃ¡? Todo mundo escutando bem.
+
+Alan Nicolas: Hum. Tudo bem.
+
+JoÃ£o Pedro Rodrigues: Boa.
+
+JoÃ£o Pedro Rodrigues: Podemos comeÃ§ar? Tem algo antes.
+
+Alan Nicolas: Pode comeÃ§ar.
+
+JoÃ£o Pedro Rodrigues: Beleza. Eu vou compartilhar minha tela aqui
+
+JoÃ£o Pedro Rodrigues: e aÃ­. Se vocÃªs estÃ£o conseguindo ver.
+
+Alan Nicolas: Uhum.
+
+JoÃ£o Pedro Rodrigues: Hoje, o assunto vai ser a gente
+
+JoÃ£o Pedro Rodrigues: entender como que funciona esse processo criativo. Para uma landing page de alta conversÃ£o. Eu jÃ¡ faÃ§o isso
+
+JoÃ£o Pedro Rodrigues: hÃ¡ mais de dez anos, e surfei vÃ¡rias ondas, vÃ¡rias possibilidades, comeÃ§ando ali com a programaÃ§Ã£o, mesmo depois migrando para o Wordpress. E hoje eu uso a Ia tambÃ©m para fazer toda essa criaÃ§Ã£o. Principalmente ali o Cloud Code.
+
+JoÃ£o Pedro Rodrigues: DaÃ­ eu vou passar hoje por essa jornada, para vocÃªs entenderem como que funciona todo esse processo criativo e o que estÃ¡ por trÃ¡s tambÃ©m de uma landing page de alta conversÃ£o.
+
+JoÃ£o Pedro Rodrigues: E aÃ­, para comeÃ§ar, eu gosto. Sou uma pessoa muito de princÃ­pios, nÃ©? E no design tambÃ©m. A gente tem isso para quando a gente vai falar sobre alta conversÃ£o.
+
+JoÃ£o Pedro Rodrigues: E uma coisa Ã© certa, o design.
+
+JoÃ£o Pedro Rodrigues: Ele serve. No caso de uma pÃ¡gina, ele serve a cÃ³pia.
+
+JoÃ£o Pedro Rodrigues: NÃ£o adianta nada ter um designer super bonito, super intuitivo. Se a cÃ³pia for fraca, entÃ£o o designer nÃ£o vai fazer milagre, nÃ£o?
+
+JoÃ£o Pedro Rodrigues: E acredito que vocÃªs jÃ¡ passaram por essa etapa de criaÃ§Ã£o de copy. Ã‰ algo que estÃ¡ mais evoluÃ­do hoje tambÃ©m na Ia. EntÃ£o nem acho vÃ¡lido a gente falar sobre isso aqui e a gente focar mesmo nessa parte de design.
+
+JoÃ£o Pedro Rodrigues: E o principal aqui hoje Ã© que a gente precisa entender que hoje o jogo Ã© a gente dominar o tempo de tela. EntÃ£o vÃ¡rias coisas que a gente consegue
+
+JoÃ£o Pedro Rodrigues: fazer hoje navegaÃ§Ã£o ali em vÃ¡rios aplicativos. EntÃ£o a gente estÃ¡ todo tempo tendo que conseguir essa atenÃ§Ã£o plena das pessoas, e esse hoje tem que ser o principal foco. Quando a gente vai falar de uma landing page de alta conversÃ£o tambÃ©m.
+
+JoÃ£o Pedro Rodrigues: E qual que seria o principal motivo. A gente precisa que essas pessoas tenham foco
+
+JoÃ£o Pedro Rodrigues: e elas consigam seguir do inÃ­cio ao fim, porque a pÃ¡gina jÃ¡ comeÃ§ando da Copy, ela se inicia nessa construÃ§Ã£o. EntÃ£o, do inÃ­cio ao fim, ali a gente precisa que essa pessoa
+
+JoÃ£o Pedro Rodrigues: faÃ§a a aÃ§Ã£o que a gente quer. EntÃ£o se Ã©, por exemplo, uma pÃ¡gina de venda de um curso online. Essa pessoa precisa, no final, clicar no botÃ£o. E para o checkout comprar se uma pÃ¡gina de captura, essa pessoa precisa deixar os cadastros dela. EntÃ£o Ã© isso que a gente precisa levar em consideraÃ§Ã£o guiar esse usuÃ¡rio atÃ© o objetivo que a gente quer. E aÃ­ o meu objetivo aqui hoje, vai ser mostrar tambÃ©m essa visÃ£o estratÃ©gica para vocÃªs
+
+JoÃ£o Pedro Rodrigues: vai ser a ferramenta. EntÃ£o a Ia vai ajudar nesse processo de construÃ§Ã£o. Mas vocÃªs dominando isso aqui, pouco importa a forma que vocÃªs vÃ£o
+
+JoÃ£o Pedro Rodrigues: vÃ£o criar, porque hÃ¡ funcionalidade ali. O principal diferencial
+
+JoÃ£o Pedro Rodrigues: vai ser cumprido em cada uma dessas etapas. EntÃ£o o que? Que eu.
+
+JoÃ£o Pedro Rodrigues: Que eu gosto de sempre pensar quando a gente estÃ¡ falando aÃ­ de uma
+
+JoÃ£o Pedro Rodrigues: de uma Landing Page, de qualquer criaÃ§Ã£o. Eu sempre trabalho com intencionalidade. Tudo tem que ter um. PorquÃª? Um motivo ali para a gente colocar se nÃ£o tem um motivo muito forte. NÃ£o precisa estar ali. EntÃ£o Ã© assim que eu sigo um princÃ­pio. E trabalhando sempre com harmonia. Tudo se encaixa. Existe um equilÃ­brio. A gente gosta de coisas
+
+JoÃ£o Pedro Rodrigues: ajustadas. Belas nesse sentido aqui. No caso de uma pÃ¡gina, a gente nÃ£o quer ver um caos. A gente quer ver algo que seja harmÃ´nico ali, que nos guie e cumpra esse objetivo, que Ã© levar a pessoa para a conversÃ£o de uma aÃ§Ã£o.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o, qual que seria a fase um aqui que a gente teria que trabalhar hoje? A gente
+
+JoÃ£o Pedro Rodrigues: pode explorar vÃ¡rias coisas em relaÃ§Ã£o Ã  identidade, mas eu coloquei aqui trÃªs coisas que Ã© primordial. O Alan estÃ¡ aqui mesmo. Sabe muito disso. Ã‰ uma construÃ§Ã£o que.
+
+JoÃ£o Pedro Rodrigues: Que acredito que ele tambÃ©m faÃ§a pelas aulas que eu acompanho do Alan tambÃ©m. E pela nossa troca de figurinha tambÃ©m, que ele gosta muito dessa parte de design.
+
+JoÃ£o Pedro Rodrigues: E a gente precisa sempre ter uma logo assinatura que vai transmitir o que a sua empresa Ã©, de quem? Que Ã© essa pÃ¡gina? A gente tem essa parte tambÃ©m, da escolha da paleta de cores ali que vai compor. Isso Ã© o bÃ¡sico do bÃ¡sico,
+
+JoÃ£o Pedro Rodrigues: um monte de pornografia
+
+JoÃ£o Pedro Rodrigues: ou duas ou trÃªs ali. E atÃ© aconselho pensando em uma pÃ¡gina, esse tipo de tipografia, nÃ£o uma tipografia que ela seja serifada
+
+JoÃ£o Pedro Rodrigues: ou antipografia, sem serifa ou em alguns detalhes tambÃ©m.
+
+JoÃ£o Pedro Rodrigues: Uma tipografia que, para mim faz bastante sentido, que Ã© a mono ou a funo que ela tem esse perfil mais tech. E para alguns detalhes, tambÃ©m eu utilizo muito. E principal,
+
+JoÃ£o Pedro Rodrigues: o principal, o principal, mesmo para a gente estar criando Ã© um estilo de design. Hoje existem vÃ¡rios estilos de design, e cada um pode escolher
+
+JoÃ£o Pedro Rodrigues: o que mais se
+
+JoÃ£o Pedro Rodrigues: o que mais faz sentido tambÃ©m para a sua empresa. O meu estilo de design hoje Ã© o minimalista e o flat design. EntÃ£o eu busco sempre referÃªncias disso no Pinterest. Ali
+
+JoÃ£o Pedro Rodrigues: o Alan tambÃ©m tem uma aula sobre isso da parte de design system tambÃ©m, que Ã© muito interessante, que Ã© exatamente aquele processo tambÃ©m que eu sigo. E aÃ­ a gente vai encontrando essas referÃªncias,
+
+JoÃ£o Pedro Rodrigues: porque isso vai nos dando repertÃ³rio para a gente tambÃ©m. NÃ£o. Se todo mundo usar a Ia da mesma forma. Todo mundo chega num resultado muito parecido. EntÃ£o, para a gente nÃ£o criar tambÃ©m mais do mesmo. Eu vou estar mostrando aqui como que, eu faÃ§o essas criaÃ§Ãµes
+
+JoÃ£o Pedro Rodrigues: sÃ³ para ver se eu estou indo no ritmo bacana. EstÃ¡ todo mundo acompanhando aqui
+
+JoÃ£o Pedro Rodrigues: para ficar uma aula mais interativa tambÃ©m.
+
+JoÃ£o Pedro Rodrigues: E aÃ­.
+
+JoÃ£o Pedro Rodrigues: Vou pegar o chat aqui. Vou jogar aqui para outra tela. Eu vou acompanhar.
+
+JoÃ£o Pedro Rodrigues: Boa, vamos passar aqui. EntÃ£o para a parte da Landing Page como eu,
+
+JoÃ£o Pedro Rodrigues: como eu Ã  toa aqui. EntÃ£o a gente vai para a fase agora de fundamentos que a gente conseguir guiar. O olhar dessa pessoa que estÃ¡ vendo. EntÃ£o a gente Ã© que precisa
+
+JoÃ£o Pedro Rodrigues: fazer com que essa pessoa siga o processo que a gente tem
+
+JoÃ£o Pedro Rodrigues: do inÃ­cio ao fim, dentro de uma pÃ¡gina. EntÃ£o a cÃ³pia tem esse princÃ­pio ali, e Ã© extremamente importante. Ela vai ser o que vai trazer essa persuasÃ£o no final das contas. Mas o design tem esse papel, principalmente da legibilidade e ritmo. EntÃ£o Ã© a gente que dÃ¡ o ritmo dessa
+
+JoÃ£o Pedro Rodrigues: leitura, nÃ©? Que comeÃ§a ali de cima e vai atÃ© embaixo. EntÃ£o existem umas tÃ©cnicas que a gente consegue estar utilizando e que sÃ£o as sete comuns que eu trouxe aqui, nÃ©? EntÃ£o, se a gente for perceber o mapa de calor
+
+JoÃ£o Pedro Rodrigues: de uma pÃ¡gina
+
+JoÃ£o Pedro Rodrigues: que a gente tem. Alguns softwares que fazem isso para entender qual. Que Ã© a Ã¡rea da pÃ¡gina que mais o usuÃ¡rio? Ele.
+
+JoÃ£o Pedro Rodrigues: Ele fica fixado. E assim a gente consegue entender padrÃµes. E baseado nisso, no padrÃ£o do usuÃ¡rio, que Ã© o que a gente quer realmente entender, para estar sempre fazendo a melhoria contÃ­nua.
+
+JoÃ£o Pedro Rodrigues: A gente tem alguns padrÃµes, e esses padrÃµes foram documentados. O mais famoso Ã© o padrÃ£o F. EntÃ£o a pessoa comeÃ§a olhando ali para o canto esquerdo, vai para o canto direito. E aÃ­, Ã s vezes ela jÃ¡ desce o olhar. Depois ela vai direcionando a gente tem esse outro aqui, no formato de Z, tambÃ©m
+
+JoÃ£o Pedro Rodrigues: que a pessoa vai fazendo um zigue zague, mesmo na pÃ¡gina para fazer uma leitura. A gente tem tambÃ©m esse outro que a gente chama de bolo de camadas, porque ele vai olhando nas coisas que chamam mais atenÃ§Ã£o. Ali na pÃ¡gina.
+
+JoÃ£o Pedro Rodrigues: A gente tem esse spot aqui, que seria um padrÃ£o observado. EntÃ£o, coisas que Ã s vezes chamam um pouco mais de atenÃ§Ã£o. Por exemplo, uma coisa pulsando na tela. AÃ­ a pessoa tende a prestar mais atenÃ§Ã£o tambÃ©m.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ a gente tem esses outros formatos aqui, que tambÃ©m fazem parte de como que o usuÃ¡rio se comporta, mesmo quando ele estÃ¡ olhando uma pÃ¡gina de vendas. EntÃ£o, para quem tiver curiosidade, depois tem aqui o artigo que fala um pouco mais sobre isso e explica cada um desses
+
+JoÃ£o Pedro Rodrigues: desses conceitos aqui de interface.
+
+JoÃ£o Pedro Rodrigues: DaÃ­ a gente comeÃ§a a construÃ§Ã£o pelo Grid. Agora, como a gente vai comeÃ§ar uma pÃ¡gina. Eu gosto de definir ali padrÃµes tambÃ©m. EntÃ£o, na academia lendÃ¡ria, mesmo
+
+JoÃ£o Pedro Rodrigues: a gente tem esse padrÃ£o dos mÃºltiplos de oito nÃ©,
+
+JoÃ£o Pedro Rodrigues: pesquisando muito atrÃ¡s. TambÃ©m entendi que esse Ã© um padrÃ£o muito utilizado. E ele traz essa proporÃ§Ã£o mais harmÃ´nica. EntÃ£o tudo fica padronizado. Traz um ar de harmonia, que as coisas estÃ£o bem encaixadas ali. Ã‰ essa Ã© a metodologia. TambÃ©m. Eu vou deixar aqui
+
+JoÃ£o Pedro Rodrigues: o Link tambÃ©m. Que tem falando um pouco mais sobre esses mÃºltiplos de oito. Mas como que funciona aqui na prÃ¡tica? SÃ³ para vocÃªs entenderem.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o se vocÃª vai definir um tamanho do botÃ£o. Se vai definir um espaÃ§amento,
+
+JoÃ£o Pedro Rodrigues: o tamanho de tipografias. O pagamento que Ã© esse espaÃ§amento interno tambÃ©m. EntÃ£o tudo isso segue um mÃºltiplo de oito e fica muito mais fÃ¡cil, porque existe um padrÃ£o. EntÃ£o nÃ£o precisa ficar inventando a roda. E quando vocÃª mostra isso, para ia tambÃ©m ela tende a criar as coisas mais harmÃ´nicas, sem estar com espaÃ§amentos muito exagerados ou muito
+
+JoÃ£o Pedro Rodrigues: curtos. O espaÃ§o de respiro, que Ã© o espaÃ§o em branco. TambÃ©m jÃ¡ fica mais padronizado. E a gente tem aÃ­
+
+JoÃ£o Pedro Rodrigues: esse padrÃ£o, seguindo bem a risca, mas com algumas exceÃ§Ãµes, porque existe entÃ£o a gente tem aqui o
+
+JoÃ£o Pedro Rodrigues: tambÃ©m. Essas exceÃ§Ãµes com o
+
+JoÃ£o Pedro Rodrigues: quatro, doze, catorze, dezoito, trinta e seis tambÃ©m. Que sÃ£o tamanhos que eu acabo utilizando.
+
+JoÃ£o Pedro Rodrigues: E aÃ­, como que funciona essa parte, pensando na hierarquia,
+
+JoÃ£o Pedro Rodrigues: sÃ³ tÃ¡ dando uma travadinha aqui. Deixa eu descer aqui.
+
+JoÃ£o Pedro Rodrigues: A gente tem aqui quatro elementos que conseguem compor essa hierarquia de uma pÃ¡gina que ela Ã© baseada nas.
+
+JoÃ£o Pedro Rodrigues: No tamanho, na cor e no contraste, sÃ£o os principais. Existem outros, mas esses sÃ£o os principais aÃ­ que a gente consegue.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o aqui, como que funciona na prÃ¡tica? Deixa eu ver se o lÃ¡pis estÃ¡ funcionando aqui.
+
+JoÃ£o Pedro Rodrigues: Vou tentar fazer aqui pelo pelo ipad.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o, como que funciona isso na prÃ¡tica? Tudo que tem um tamanho maior chame mais atenÃ§Ã£o. Obviamente. Depois a gente vem em relaÃ§Ã£o Ã  cor, e aÃ­ depois a gente vai em relaÃ§Ã£o ao contraste. EntÃ£o sÃ£o os.
+
+JoÃ£o Pedro Rodrigues: SÃ£o os trÃªs principais hoje que a gente utiliza aÃ­ para a gente conseguir trazer foco. Se a gente pegar. Por exemplo, esse exemplo,
+
+JoÃ£o Pedro Rodrigues: a gente sabe que o texto chama mais atenÃ§Ã£o, entÃ£o ele leva o olhar diretamente para a headline, que Ã© o principal para a pessoa comeÃ§ar. Depois a gente faz com que ele veja o contraste principal, que Ã© o botÃ£o que ele estÃ¡ contrastando com o
+
+JoÃ£o Pedro Rodrigues: toda a identidade aqui que estÃ¡ seguindo no azul marinho, no azul, e tambÃ©m a gente tem o contraste aqui, nas palavras que a gente quer. EntÃ£o a gente vai conduzindo conforme a gente
+
+JoÃ£o Pedro Rodrigues: busca que o usuÃ¡rio se comporte aqui dentro.
+
+JoÃ£o Pedro Rodrigues: E aÃ­, atravÃ©s dessa organizaÃ§Ã£o, ele consegue seguir exatamente como a gente quer com essa intencionalidade que eu falo. A gente tem um outro exemplo aqui tambÃ©m do lado,
+
+JoÃ£o Pedro Rodrigues: que Ã© o do Bruno aqui.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o, aqui a gente jÃ¡ tem um design, atÃ© mais minimalista nesse sentido. EntÃ£o a ideia aqui principal do Bruno,
+
+JoÃ£o Pedro Rodrigues: como ele jÃ¡ Ã© uma referÃªncia do mercado, entÃ£o a gente
+
+JoÃ£o Pedro Rodrigues: traz ele como o primeiro plano que vai fazer o zigue zague aqui. EntÃ£o ele estÃ¡ desse lado aqui. Por esse motivo, a gente tem aqui o contraste nas palavras que a gente quer focar. E aqui, na cor, que Ã© a chamada de aÃ§Ã£o tambÃ©m, que ela faz esse contraste ali para a pessoa. Estar
+
+JoÃ£o Pedro Rodrigues: estÃ¡ conseguindo seguir essa metodologia. E assim. Etapa por etapa. SessÃ£o por sessÃ£o da pÃ¡gina. Eu vou seguir nesse mesmo processo aqui, explorando aÃ­ essa hierarquia, sempre pensando tamanho que eu quero que chama atenÃ§Ã£o. Se eu quero evidenciar alguma coisa tambÃ©m. Com destaque ou eu trabalho com. Certo
+
+JoÃ£o Pedro Rodrigues: contraste ali tambÃ©m, nessa, nessa etapa da pÃ¡gina.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ eu vou mostrar aqui alguns cases que eu tenho. E aÃ­ a gente vai passando sobre
+
+JoÃ£o Pedro Rodrigues: sobre isso rapidamente. E depois eu mostro, na prÃ¡tica tambÃ©m. Como que eu faÃ§o aqui no meu processo criativo?
+
+JoÃ£o Pedro Rodrigues: Deixa eu abrir aqui.
+
+JoÃ£o Pedro Rodrigues: VocÃªs me dizem se estÃ£o vendo na tela,
+
+JoÃ£o Pedro Rodrigues: estÃ£o conseguindo ver a tela de um navegador.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Sim, sim.
+
+JoÃ£o Pedro Rodrigues: Boa.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o, como que eu comeÃ§o a
+
+JoÃ£o Pedro Rodrigues: como que a pÃ¡gina se comporta, nÃ©? Pegando o princÃ­pio todo ali
+
+JoÃ£o Pedro Rodrigues: para essa criaÃ§Ã£o. E pegando esse exemplo aqui do Bruno, tambÃ©m.
+
+JoÃ£o Pedro Rodrigues: Primeiro, eu defini a identidade visual nessa identidade visual. Ali, eu peguei as tipografias que ele utilizava as cores, o logo e as referÃªncias no pintage.
+
+JoÃ£o Pedro Rodrigues: DaÃ­, como eu tambÃ©m jÃ¡ atuo nisso hÃ¡ muito tempo. EntÃ£o jÃ¡ tem um certo repertÃ³rio nisso. E aÃ­
+
+JoÃ£o Pedro Rodrigues: eu nÃ£o preciso pesquisar tanto, nÃ©? Mas o Pinterest Ã© a melhor ferramenta para estar buscando esses padrÃµes. E aÃ­ vocÃª pesquisa. Baseado no estilo de design que vocÃª busca tambÃ©m.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o, nesse estilo aqui seria o minimalista. E daÃ­ eu vou criando composiÃ§Ã£o por composiÃ§Ã£o dentro do figma.
+
+JoÃ£o Pedro Rodrigues: E assim eu jÃ¡ tenho um certo esboÃ§o do que eu quero criar. E aÃ­ eu tiro um print disso e jogo na Ia que lÃ¡ dentro do Cloud Code. Eu tenho as Skills e tenho tambÃ©m ali o Sced, para poder estar criando,
+
+JoÃ£o Pedro Rodrigues: mas sÃ³ para vocÃªs entenderem aqui, como que seria o processo final. EntÃ£o cada elemento aqui, ele segue essa hierarquia. Vai levando o usuÃ¡rio
+
+JoÃ£o Pedro Rodrigues: na mesma direÃ§Ã£o. EntÃ£o, se o texto aqui, eu jÃ¡ explorei ele para sendo esse lado direito, toda a pÃ¡gina jÃ¡ estÃ¡ seguindo isso aqui. EntÃ£o o usuÃ¡rio nÃ£o vai cansar. NÃ£o vai ter que ficar fazendo o zigue zague a todo tempo ali.
+
+JoÃ£o Pedro Rodrigues: Ele mantÃ©m um ritmo de leitura mais direcionada, e isso tende a, no final, levar a conversÃ£o por conta disso. EntÃ£o, em alguns casos, eu uso essa jogada de trabalhar com esses elementos aqui,
+
+JoÃ£o Pedro Rodrigues: preenchendo a pÃ¡gina e trazendo isso de uma forma
+
+JoÃ£o Pedro Rodrigues: mais dinÃ¢mica tambÃ©m nÃ©? Que nÃ£o seja aquele um texto em cima, um texto embaixo e assim por diante. AÃ­ vai fazer um card, alguns cards tambÃ©m com uma tonalidade para dar esse contraste, nÃ©? Para ele entender que ele estÃ¡ passando por
+
+JoÃ£o Pedro Rodrigues: por vÃ¡rias cenas. VÃ¡rios contextos aqui, todos os contextos estÃ£o ligados baseados na cÃ³pia. E assim eu vou trazendo esses elementos tambÃ©m para dar uma diferenciaÃ§Ã£o. EntÃ£o eu vou e busco um elemento especÃ­fico
+
+JoÃ£o Pedro Rodrigues: em alguns sites que existem de vetores. AÃ­. Eu trabalho tambÃ©m com uma imagem que eu vou estar adicionando ali para nÃ£o ser um fundo, somente chapado. E aÃ­ eu trabalho essa imagem no Figma.
+
+JoÃ£o Pedro Rodrigues: E assim eu vou fazendo. Vou pegando essas referÃªncias. Entendo, posso fazer um rascunho, ou atÃ© mesmo sÃ³ jogar na Ia mesmo. E ela vai entendendo conforme a Copy jÃ¡ estÃ¡ com ela. E aÃ­ eu vou criando esses padrÃµes, nÃ©? Para dar esse dinamismo.
+
+JoÃ£o Pedro Rodrigues: Esse aqui mesmo. Foi um padrÃ£o que eu peguei no Pinterest, que eu achei interessante, para nÃ£o ser um Card com vÃ¡rios check points ali, sÃ³. E aÃ­, depois um outro Card, com vÃ¡rios check points um do ladinho do outro, como na maioria das vezes funciona.
+
+JoÃ£o Pedro Rodrigues: E assim sucessivamente, vai indo nas pÃ¡ginas, e a gente consegue ir trazendo esse dinamismo tambÃ©m ali, para
+
+JoÃ£o Pedro Rodrigues: para a pÃ¡gina, e aÃ­, para nÃ£o ficar tambÃ©m mais do mesmo.
+
+JoÃ£o Pedro Rodrigues: Eu utilizo alguns efeitos e transiÃ§Ãµes. EntÃ£o, por exemplo, aqui as
+
+JoÃ£o Pedro Rodrigues: quando eu vou de pÃ¡gina. Quando eu abro a pÃ¡gina, ele tem uma certa transiÃ§Ã£o.
+
+JoÃ£o Pedro Rodrigues: DaÃ­ ele vai subindo os cardos aqui, entÃ£o Ã© uma transiÃ§Ã£o bem suave que a gente consegue trazer um certo dinamismo aqui para a pÃ¡gina tambÃ©m a hora que chega aqui no final, a pÃ¡gina acaba mudando de cor. E aÃ­ a gente
+
+JoÃ£o Pedro Rodrigues: traz esse. Um efeito tambÃ©m diferenciado.
+
+JoÃ£o Pedro Rodrigues: O botÃ£o aqui para chamar mais atenÃ§Ã£o. Ele tem essa pulsaÃ§Ã£o. Essas micro interaÃ§Ãµes tambÃ©m sÃ£o interessantes aqui, a gente fazer na
+
+JoÃ£o Pedro Rodrigues: nas pÃ¡ginas. EntÃ£o, quando passa o Mouse aqui, que Ã© um efeito. Over a setinha sobe. EntÃ£o sÃ£o coisas assim bÃ¡sicas que eu gosto de trabalhar, que para trazer um efeito a mais na pÃ¡gina. Porque nÃ£o?
+
+JoÃ£o Pedro Rodrigues: Se tiver muito efeito, tambÃ©m tira o foco principal, que Ã© a parte textual aqui da Cop. E aÃ­, isso Ã© ruim no final faz Ã© mais prejudicado do que ajudar.
+
+JoÃ£o Pedro Rodrigues: DaÃ­ tem esse exemplo aqui tambÃ©m, que Ã© a pÃ¡gina
+
+JoÃ£o Pedro Rodrigues: do Pereira que tambÃ©m segue esse padrÃ£o. EntÃ£o Ã© um padrÃ£o mais
+
+JoÃ£o Pedro Rodrigues: mais vertical, mesmo que eu quis trazer aqui para ver como o texto seria um pouco mais longo, aqui, a gente nÃ£o estaria trabalhando com vÃ­deos
+
+JoÃ£o Pedro Rodrigues: e com uma cÃ³pia muito mais direcionada. O que Ã© interessante quando acontece isso, para vocÃªs entenderem. Ã‰ interessante que, se tiver um texto muito longo, trabalhar conforme um texto de blog. EntÃ£o a sessÃ£o Ã© um pouco mais fina,
+
+JoÃ£o Pedro Rodrigues: mais estreita para que o usuÃ¡rio nÃ£o canse, ele consiga ir do inÃ­cio ao fim. EntÃ£o ele vai descendo aqui ele vai ler todo esse texto aqui.
+
+JoÃ£o Pedro Rodrigues: E aÃ­, basicamente, as informaÃ§Ãµes estÃ£o seguindo esse grid, para que seja uma leitura mais dinÃ¢mica, uma pÃ¡gina rÃ¡pida para poder fazer essa leitura dinÃ¢mica.
+
+JoÃ£o Pedro Rodrigues: E daÃ­? Aqui tem um exemplo tambÃ©m. De quando eu fiz o site da Academia LendÃ¡ria. EntÃ£o, para site. TambÃ©m. A gente consegue trazer esses efeitos que dÃ£o esse Uol. EntÃ£o a academia lendÃ¡ria mesmo tem o sÃ­mbolo do infinito ali. EntÃ£o a transiÃ§Ã£o. Ela
+
+JoÃ£o Pedro Rodrigues: jÃ¡ dÃ¡ abertura. JÃ¡ traz isso jÃ¡. Conecta imediatamente com a tribo. EntÃ£o isso Ã© algo sempre intencional. O efeito aqui no fundo, a gente consegue trazer sem que atrapalhe a legibilidade tambÃ©m do texto que estÃ¡ na primeira.
+
+JoÃ£o Pedro Rodrigues: Nesse primeiro plano, o botÃ£o aqui, contrastando que Ã© onde a gente quer que ele clique. Para ele entender os programas ali. E aÃ­ os efeitos de transiÃ§Ã£o tambÃ©m. Que a gente consegue trazer de uma forma bem suave. EntÃ£o, quando passa o Mouse aqui a bordinha, ela.
+
+JoÃ£o Pedro Rodrigues: Ela vai fazendo o efeito aqui tambÃ©m o globo. EntÃ£o sÃ£o efeitos de interaÃ§Ãµes tambÃ©m. Que eu vou apresentar alguns sites aqui para vocÃªs darem uma olhada
+
+JoÃ£o Pedro Rodrigues: aqui para a gente conseguir trazer mais foco. EntÃ£o, tem algumas animaÃ§Ãµes que a gente passa. O Mouse.
+
+JoÃ£o Pedro Rodrigues: Ele
+
+JoÃ£o Pedro Rodrigues: trava as outras sessÃµes ali. Traz o foco para essa sessÃ£o, que Ã© o que a gente quer, e tambÃ©m, por exemplo, micro interaÃ§Ãµes como essa aqui do botÃ£o. EntÃ£o tudo isso hoje,
+
+JoÃ£o Pedro Rodrigues: a gente jÃ¡ consegue trazer um nÃ­vel mais alto para a criaÃ§Ã£o dessas Landing Page.
+
+JoÃ£o Pedro Rodrigues: Esse vÃ­deo tambÃ©m, que Ã© bem interessante. AtÃ© a Fran me falou que o pessoal gosta bastante. SÃ³ um frame. Mesmo que eu fiz na Ia
+
+JoÃ£o Pedro Rodrigues: com o gosto do ala e pedir para animar. Vou mostrar tambÃ©m como Ã© que eu fiz esse processo aqui.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ finalizou
+
+JoÃ£o Pedro Rodrigues: a pÃ¡gina. Aqui tambÃ©m. EntÃ£o sÃ£o alguns exemplos do que Ã© possÃ­vel jÃ¡ criar com a Iak.
+
+JoÃ£o Pedro Rodrigues: Deixa eu voltar ali para o.
+
+JoÃ£o Pedro Rodrigues: Para o meu guia.
+
+JoÃ£o Pedro Rodrigues: Eu vou tentar abrir de novo que estÃ¡ travando muito.
+
+JoÃ£o Pedro Rodrigues: Tudo bem
+
+JoÃ£o Pedro Rodrigues: atÃ© aqui tudo certo sÃ³ para eu continuar aqui.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Jp. Vamos lÃ¡. Vamos pegar aqui. Vamos pegar do Leonardo. Aqui tem uma do Leonardo e uma do Estefano. O Leonardo fala o seguinte: levando em consideraÃ§Ã£o que mais de setenta dos usuÃ¡rios utilizam smartphones.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Alguns conceitos do Pc nÃ£o se aplicam. VocÃª tem alguma referÃªncia sobre isso? Sobre esses layouts, essas coisas no celular.
+
+JoÃ£o Pedro Rodrigues: Sim, a gente pode atÃ© pegar esses aqui que eu mostrei
+
+JoÃ£o Pedro Rodrigues: tambÃ©m. A experiÃªncia continua ali no celular. Deixa eu fazer um.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: E aÃ­, sÃ³ para emendar o JoÃ£o, ele perguntou assim: VocÃª tem algum dado sobre o quanto esses diferenciais de design
+
+PedagÃ³gico Academia LendÃ¡r[IA]: o quanto eles retÃ©m o Id em relaÃ§Ã£o a esses designs aprimorados versus o site mais padrÃ£ozÃ£o.
+
+JoÃ£o Pedro Rodrigues: Uhum.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: TÃ¡.
+
+JoÃ£o Pedro Rodrigues: TÃ¡, vamos comeÃ§ar aqui, entÃ£o com
+
+JoÃ£o Pedro Rodrigues: com o Leonardo, e aÃ­ depois eu respondo essa outra aqui. EntÃ£o, basicamente, tambÃ©m eu.
+
+JoÃ£o Pedro Rodrigues: Em alguns casos, eu comeÃ§o primeiro fazendo a parte Mobile. EntÃ£o ela Ã© hoje a primordial, principalmente se a gente vai trabalhar com o trÃ¡fego pago, onde as pessoas mais vÃ£o acessar. EntÃ£o essa experiÃªncia precisa
+
+JoÃ£o Pedro Rodrigues: ser boa, tanto em todas as versÃµes, tanto no desktop Tablet e Mobile ali.
+
+JoÃ£o Pedro Rodrigues: E aÃ­, o que eu normalmente
+
+JoÃ£o Pedro Rodrigues: vi, que faz muita diferenÃ§a tambÃ©m nessa questÃ£o do Mobile, o texto, quando ele estÃ¡ centralizado. Ele funciona melhor. JÃ¡ fiz o teste quando ele estÃ¡ centralizado ou quando ele nÃ£o estÃ¡ e essas.
+
+JoÃ£o Pedro Rodrigues: E segue esse, segue muito bem esse.
+
+JoÃ£o Pedro Rodrigues: Esse conceito do vertical. EntÃ£o uma coisa abaixo da outra tambÃ©m funciona muito melhor. EntÃ£o, nesse caso, aqui dessa pÃ¡gina do boom, foi exatamente assim. EntÃ£o a gente vai rolando. A gente vai vendo que as coisas estÃ£o
+
+JoÃ£o Pedro Rodrigues: sempre verticalmente ali com um certo espaÃ§amento, e isso tende a funcionar melhor tambÃ©m.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ vai muito do da maioria das vezes,
+
+JoÃ£o Pedro Rodrigues: Ã© mais acessado pelo celular mesmo. E aÃ­ Ã© sempre trazer essa experiÃªncia focada nÃ£o sÃ³ no desktop, nÃ£o ficar fazendo muitas coisas ali, somente focadas nisso. E sempre ter esse olhar estratÃ©gico para estar utilizando tambÃ©m no celular. Deixa eu pegar aqui essa aqui tambÃ©m.
+
+JoÃ£o Pedro Rodrigues: Essa aqui basicamente vai seguir muito esse padrÃ£o, porque ela jÃ¡ estÃ¡ verticalmente tambÃ©m. EntÃ£o as coisas aqui, um elemento abaixo do outro. Ele jÃ¡ vai.
+
+JoÃ£o Pedro Rodrigues: Ela jÃ¡ vai funcionando muito bem. Uma coisa tambÃ©m que eu
+
+JoÃ£o Pedro Rodrigues: gosto de fazer. Depois eu vou mostrar ali minha colinha, de como que eu
+
+JoÃ£o Pedro Rodrigues: pego cada um desses elementos aqui e trabalhe da melhor forma para dar esse ritmo. Esse espaÃ§amento tambÃ©m, que funciona muito bem. EntÃ£o, na maioria das vezes, estou usando mÃºltiplo de oito, mesmo o tamanho aqui da tipografia, o tamanho de espaÃ§amento de um elemento com o outro.
+
+JoÃ£o Pedro Rodrigues: A gente chama de Gap. EntÃ£o esse Gap aqui para a pessoa entender que mudou a cena, porque como fica uma coisa abaixo do outro no desktop,
+
+JoÃ£o Pedro Rodrigues: no Mobile, normalmente a gente nÃ£o vÃª tanta diferenÃ§a. EntÃ£o esse espaÃ§amentos tambÃ©m funciona muito bem para ele dar esse ritmo que a gente quer para a pessoa ir enrolando. E tambÃ©m nÃ£o
+
+JoÃ£o Pedro Rodrigues: jÃ¡ ler uma informaÃ§Ã£o ou manter o foco de uma coisa que a gente nÃ£o quer que ela veja agora. EntÃ£o imagina que a pessoa entrou no celular. Ela vai estar vendo exatamente isso aqui.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o sÃ£o as informaÃ§Ãµes, e isso vai muito desse posicionamento. EntÃ£o Ã© uma coisa que eu olho muito. Por exemplo, esse efeito aqui Ã© mais para um efeito estÃ©tico. E tambÃ©m mostra a prova social no caso, como a gente estÃ¡ querendo vender
+
+JoÃ£o Pedro Rodrigues: um programa para ajudar os palestrantes a vender. Mas Ã© interessante mostrar que o mentor faz muitas palestras. EntÃ£o, aqui eu coloquei de uma forma mais dinÃ¢mica,
+
+JoÃ£o Pedro Rodrigues: vÃ¡rios contextos aqui de vÃ¡rios formatos de palestra. EntÃ£o jÃ¡ deu palestra para cinco mil pessoas. JÃ¡ deu palestra para cem pessoas, para cinquenta pessoas. E aÃ­ eu consigo trazer isso de uma forma mais dinÃ¢mica aqui tambÃ©m,
+
+JoÃ£o Pedro Rodrigues: mas que nÃ£o atrapalhe. E nÃ£o chame a primeira atenÃ§Ã£o, que Ã© a promessa. EntÃ£o a promessa jÃ¡ estÃ¡
+
+JoÃ£o Pedro Rodrigues: evidente aqui, e eu quero que ele preste atenÃ§Ã£o nisso primeiro. E aÃ­ depois eu vou trazendo. Prometi, estÃ¡ aqui a prova. E aÃ­ eu vou trabalhando com esses elementos de uma forma mais estÃ©tica ali tambÃ©m. EntÃ£o, aqui,
+
+JoÃ£o Pedro Rodrigues: basicamente no Mobile, Ã© assim que eu sigo, dando esse respiro, mostrando etapa por etapa, quais sÃ£o esses elementos que eu quero evidenciar.
+
+JoÃ£o Pedro Rodrigues: Para ir tendo esse dinamismo aqui
+
+JoÃ£o Pedro Rodrigues: ficou claro, foi respondido sua pergunta, Leonardo.
+
+Leonardo Damaceno: Sim, eu sÃ³ queria entender quais seriam as referÃªncias de design quando a gente fala do smartphone, porque mais de sessenta e cinco dos usuÃ¡rios sÃ³ usam o celular. EntÃ£o, tipo, nÃ£o.
+
+JoÃ£o Pedro Rodrigues: Singular.
+
+Leonardo Damaceno: E mesmo os que usam o computador, se eu nÃ£o me engano, ali em torno de trinta e trÃªs, Ã© que realmente utiliza o computador constantemente,
+
+Leonardo Damaceno: mesmo dos outros trinta que utilizam o computador, somente trinta e trÃªs realmente navega. De fato, todo dia no computador. EntÃ£o ali, a referÃªncia do design no celular, para a gente ver como Ã© que realmente a gente vai fazer a maior parte das vendas pelo celular, com as pÃ¡ginas de venda.
+
+JoÃ£o Pedro Rodrigues: Sim, com certeza. E Ã© realmente. Ã‰ a.
+
+JoÃ£o Pedro Rodrigues: Ã‰ o formato que tem que ser.
+
+JoÃ£o Pedro Rodrigues: Se explorar mais, nÃ©? E atÃ© Ã s vezes tem coisas que funciona muito bem no desktop, mas nÃ£o funciona tÃ£o bem no celular, nÃ©? EntÃ£o eu mesmo eu evito muito. Assim. Essa parte de efeitos de.
+
+JoÃ£o Pedro Rodrigues: De informaÃ§Ãµes tambÃ©m. Coisas que vÃ£o sÃ³ carregar na pÃ¡gina que, Ã s vezes, por exemplo, tem um background lindo que no desktop fica bom. Mas aÃ­ vocÃª vai testar no mobile, ou ele vai ficar minÃºsculo, nÃ©?
+
+JoÃ£o Pedro Rodrigues: Ou ele vai ocupar um espaÃ§o da tela e vai atrapalhar a legibilidade ali. EntÃ£o, sempre o primeiro plano Ã© o principal, que Ã© o que vai estar as informaÃ§Ãµes.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o eu sempre levo em consideraÃ§Ã£o isso. EntÃ£o, o que eu estou usando de fundo ali naquela sessÃ£o? Ela funciona bem tambÃ©m para o
+
+JoÃ£o Pedro Rodrigues: principalmente para o Mobile.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ eu vou sempre tomando esse cuidado, porque realmente Ã© o que a gente mais utiliza. O que mais usuÃ¡rios usam hoje Ã©
+
+JoÃ£o Pedro Rodrigues: Mobile e Adriano. VocÃª consegue repetir a outra pergunta?
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Outra. Ã‰ sobre os dados de diferencial em retenÃ§Ã£o de Lead.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Se vocÃª tem esses dados, uma pÃ¡gina cheia desses aprimoramentos. O quanto mais retenho lid versus uma pÃ¡gina
+
+PedagÃ³gico Academia LendÃ¡r[IA]: padrÃ£o padrÃ£o secona enxuta.
+
+JoÃ£o Pedro Rodrigues: Sim. EntÃ£o tem. Hoje eu vejo por experiÃªncia prÃ³pria tambÃ©m, nÃ©?
+
+JoÃ£o Pedro Rodrigues: Vai muito do pÃºblico que vocÃª vai atender.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ tem pÃºblico que exige uma certa sofisticaÃ§Ã£o a mais, atÃ© mesmo para no final. A conversÃ£o em si vem de leads qualificados.
+
+JoÃ£o Pedro Rodrigues: Quanto mais alto, o valor do ticket ou a forma atÃ© do posicionamento. Vou dar o exemplo aqui do Bruno,
+
+JoÃ£o Pedro Rodrigues: que o Bruno vende um produto de quinhentos mil reais.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o e o pÃºblico dele?
+
+JoÃ£o Pedro Rodrigues: Eles tÃªm um olhar mais aguÃ§ado. EntÃ£o, uma pÃ¡gina que tivesse muita informaÃ§Ã£o, efeitos e tudo mais. Ela nÃ£o funcionaria. Ou uma pÃ¡gina simples demais aqui ela Ã© simples, mas ela tem o que precisa ter. SÃ³
+
+JoÃ£o Pedro Rodrigues: entÃ£o nÃ£o precisa de uma headline que seja muito agressiva, jÃ¡ explorando esse ponto da Cop, tambÃ©m os efeitos sÃ£o bem sutis em relaÃ§Ã£o a isso. O design Ã© muito limpo ali. EntÃ£o isso para o pÃºblico dele.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ jÃ¡ Ã© pegando atÃ© uma etapa anterior, que Ã© de identidade visual e Brand funciona melhor.
+
+JoÃ£o Pedro Rodrigues: E aÃ­, se a gente for pegar, Ã s vezes uma marca que ela jÃ¡ se posiciona para um pÃºblico
+
+JoÃ£o Pedro Rodrigues: Ã© um pÃºblico geral. Assim, um pÃºblico de massa.
+
+JoÃ£o Pedro Rodrigues: DaÃ­, Ã s vezes jÃ¡ funciona uma pÃ¡gina que ela seja atÃ© um pouco mais amadora, mesmo porque aÃ­
+
+JoÃ£o Pedro Rodrigues: a pessoa entra e ela entra na pÃ¡gina. E ela tem uma certa sensaÃ§Ã£o do que ela estÃ¡ buscando ali. EntÃ£o, se a pÃ¡gina hoje, a gente vÃª isso atÃ© olhando para postagens no Instagram hoje. Que postagens Ã s vezes mais orgÃ¢nicas, elas funcionam melhor. Para um certo tipo de pÃºblico
+
+JoÃ£o Pedro Rodrigues: que a maioria das pessoas tambÃ©m falam com a massa. E a partir disso, quando vocÃª faz uma coisa que tem detalhes demais, que parece que um grande profissional fez isso. Tem de atrapalhar na conversÃ£o tambÃ©m. EntÃ£o vai muito do pÃºblico. Sabe,
+
+JoÃ£o Pedro Rodrigues: por exemplo, a mesma coisa aqui, eu e pelo meu posicionamento. E os clientes que eu trabalho sÃ£o clientes que eles
+
+JoÃ£o Pedro Rodrigues: buscam trazer essa percepÃ§Ã£o de valor mais alto. EntÃ£o, atÃ© os meus resultados aqui, as pÃ¡ginas que eu crio sÃ£o nesse sentido. EntÃ£o um cliente que vende um produto de quinhentos mil. O Pereira,
+
+JoÃ£o Pedro Rodrigues: que Ã© um palestrante profissional que tem um mÃ©todo de vendas humanizadas, que tambÃ©m vende para um pÃºblico que Ã© mais qualificado de alto valor. Ã‰ um programa que vai cobrar. Se eu nÃ£o me engano, doze mil reais.
+
+JoÃ£o Pedro Rodrigues: Design ajuda nesse sentido. Para trazer esse valor,
+
+JoÃ£o Pedro Rodrigues: para ir agregar para isso que ele estÃ¡ vendendo. E aÃ­ agora, Ã s vezes, quando o produto Ã© muito barato. E para a massa, de repente, nem Ã© interessante ter um designer tÃ£o sofisticado assim ou tÃ£o alinhado. Sabe,
+
+JoÃ£o Pedro Rodrigues: vai muito mesmo do pÃºblico que vocÃª estÃ¡ trabalhando e nÃ£o tem como tudo. A gente tem que testar. EntÃ£o testa das duas formas aqui. Quando a gente fala de Landing Page, a gente estÃ¡ testando aqui Headlines diferentes.
+
+JoÃ£o Pedro Rodrigues: A gente pode, por exemplo,
+
+JoÃ£o Pedro Rodrigues: em alguns casos, testar uma cor diferente, fazendo micro ajustes assim, porque senÃ£o a gente nÃ£o consegue saber exatamente o que fez essa pÃ¡gina. Converter ou nÃ£o. Se vocÃª trocar tudo, nÃ£o dÃ¡ para saber. EntÃ£o eu faÃ§o micro ajustes. EntÃ£o teste Ab. O teste Ab. Ã‰ vocÃª trocar uma coisa sÃ³
+
+JoÃ£o Pedro Rodrigues: troca a headline e vÃª qual das outras redlines que deu bom troca. A cor do botÃ£o, por exemplo, troca a forma do euro, que Ã© essa primeira etapa aqui da pÃ¡gina. Eu coloco uma assim. E aÃ­ vou colocar uma agora que vai ter o texto do lado,
+
+JoÃ£o Pedro Rodrigues: e as imagens do lado direito.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ eu vou fazer esse teste com a mesma cÃ³pia. E assim, com essas micro interaÃ§Ãµes, aÃ­ vocÃª colocando um prazo de trÃªs dias, vocÃª vai conseguindo fazer essa melhoria contÃ­nua. E aÃ­, por exemplo, para poder acompanhar isso a gente tem esse site, que Ã© o site do mapa de calor que Ã© o Hotjar,
+
+JoÃ£o Pedro Rodrigues: esse que Ã© o mais famoso.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o, aqui.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Tem o da Microsoft tambÃ©m, nÃ©?
+
+JoÃ£o Pedro Rodrigues: Clarity na Academia LendÃ¡ria. Se nÃ£o me engano, a gente usava ele.
+
+JoÃ£o Pedro Rodrigues: E daÃ­? VocÃª vai conseguindo acompanhar esses padrÃµes. E daÃ­? Com esse repertÃ³rio, a gente vai conseguindo ver o que dÃ¡ certo ou nÃ£o. Mas o que eu faÃ§o
+
+JoÃ£o Pedro Rodrigues: e que dÃ¡ muito. Certo, peraÃ­ que teu.
+
+JoÃ£o Pedro Rodrigues: Deixa eu encerrar isso aqui. Eu vou abrir de novo.
+
+JoÃ£o Pedro Rodrigues: Mas voltando aqui, o que eu vejo que dÃ¡ muito certo? Assim, Ã© realmente a gente olhar os padrÃµes dessas pÃ¡ginas, que.
+
+JoÃ£o Pedro Rodrigues: Que tem um alto volume de trÃ¡fego e a gente entendendo o padrÃ£o. E assim a gente consegue tambÃ©m
+
+JoÃ£o Pedro Rodrigues: ver o que se encaixa para o nosso contexto ou nÃ£o. EntÃ£o, por exemplo, nessa pÃ¡gina aqui para vender esse tipo de produto, que Ã© um produto para levar para uma certa qualificaÃ§Ã£o. Eu jÃ¡ entendi que o formato da pÃ¡gina que
+
+JoÃ£o Pedro Rodrigues: tende a ter um resultado melhor. Ã‰ esse formato aqui, que Ã© um formato mais enxuto tambÃ©m. Ele jÃ¡ vai direto ao ponto. Eu quero levar mais pessoas para, no final, converter para uma aplicaÃ§Ã£o.
+
+JoÃ£o Pedro Rodrigues: E antes disso, eu preciso mostrar para ela exatamente
+
+JoÃ£o Pedro Rodrigues: o que ela vai ganhar estando nessa aplicaÃ§Ã£o.
+
+JoÃ£o Pedro Rodrigues: Ã‰ uma pÃ¡gina mais enxuta. Agora, quando Ã© uma pÃ¡gina, por exemplo, de venda de um produto digital, ela jÃ¡ tem uma certa estrutura um pouco diferente que aÃ­ a gente vai
+
+JoÃ£o Pedro Rodrigues: trabalhar ali. Primeiro, a Headline, o euro, que toda pÃ¡gina tem. Que Ã© essa promessa. Depois a gente vai explicar sobre o problema que esse produto vai resolver. AÃ­ a gente pode ampliar esse problema. Depois vai para a parte da soluÃ§Ã£o.
+
+JoÃ£o Pedro Rodrigues: AÃ­ a gente mostra que essa soluÃ§Ã£o funciona com os cases, que Ã© o depoimento. Depois do depoimento. A gente
+
+JoÃ£o Pedro Rodrigues: pode fazer ali um empilhamento de bÃ´nus depois dos bÃ´nus. AÃ­ vem a parte de mostrar tudo que ele vai ganhar. Vem ali a oferta
+
+JoÃ£o Pedro Rodrigues: com a precificaÃ§Ã£o Garantia Fac, e assim por diante. E aÃ­ a gente tem que usar o design para embalar isso. EntÃ£o, buscando essa referÃªncia, e aÃ­ Ã© interessante que essa,
+
+JoÃ£o Pedro Rodrigues: porque essa identidade visual, assim, nÃ©? Eu gosto muito de explorar isso tambÃ©m, porque imagina sÃ³ o.
+
+JoÃ£o Pedro Rodrigues: O usuÃ¡rio estÃ¡ percorrendo um caminho. EntÃ£o ele nÃ£o chegou na pÃ¡gina do nada? Talvez ele veio ali do link da Bill que estÃ¡ no Instagram. Ele veio de um anÃºncio e tudo estÃ¡ conversando. Quando a coisa
+
+JoÃ£o Pedro Rodrigues: foge do padrÃ£o, as pessoas tambÃ©m tendem a sair. EntÃ£o, por exemplo, comeÃ§ando a dar cÃ³pia. Imagina que vocÃª
+
+JoÃ£o Pedro Rodrigues: estÃ¡ falando sobre maÃ§Ã£ no seu criativo, e aÃ­ a pessoa clica no link para ir para a pÃ¡gina e jÃ¡ estÃ¡ falando sobre laranja. EntÃ£o jÃ¡ nÃ£o faz sentido a mesma coisa. TambÃ©m eu vejo nessa
+
+JoÃ£o Pedro Rodrigues: nessa padronizaÃ§Ã£o com o design. EntÃ£o, se o designer tem uma certa padronizaÃ§Ã£o, a pessoa entende que ela estÃ¡ percorrendo esse caminho. E aÃ­ ela tende a permanecer mais nesse caminho tambÃ©m. EntÃ£o, por exemplo, sempre Ã© interessante ter essa identidade, mesmo esse padrÃ£o,
+
+JoÃ£o Pedro Rodrigues: para que o usuÃ¡rio entenda que ele estÃ¡ percorrendo um caminho, e esse caminho ainda estÃ¡ sendo percorrido, porque Ã s vezes pode dar essa distinÃ§Ã£o. VocÃª estÃ¡ usando, por exemplo, um padrÃ£o no anÃºncio. Ele entra na pÃ¡gina, um padrÃ£o totalmente diferente. E aÃ­ isso tende a dar essa retenÃ§Ã£o tambÃ©m.
+
+JoÃ£o Pedro Rodrigues: Beleza. Tem mais alguma aÃ­, Adriano?
+
+JoÃ£o Pedro Rodrigues: O pessoal agora comentou mais aqui.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: E aÃ­
+
+PedagÃ³gico Academia LendÃ¡r[IA]: a Beth repetiu o Stack que ele estÃ¡ usando. Ã” Beth, serÃ¡ que vocÃª estÃ¡ falando esses daÃ­ do
+
+PedagÃ³gico Academia LendÃ¡r[IA]: do Hotjar. Eu mandei trÃªs aqui. Eu mandei o Hotjar, o credit da Microsoft e o amplitude sÃ£o bastante utilizados aÃ­. Mandei os links deles. AÃ­. O site da minha empresa Ã© no Wordpress. Um blog tambÃ©m. Mas estou querendo mudar. A Beth estÃ¡ falando que o site dela. Ali estÃ¡ no Wordpress.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Acho que o prÃ³prio blog dela e ela estÃ¡ querendo mudar. EntÃ£o Ã© mais uma.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Uma.
+
+JoÃ£o Pedro Rodrigues: Parar de compartilhar um pouquinho para ver vocÃªs.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Uma sugestÃ£o aÃ­ para a Beth do que ela usa aÃ­.
+
+JoÃ£o Pedro Rodrigues: Hoje, sem dÃºvidas. Ã‰ Cloud Code. Mesmo na veia. DÃ¡ pra fazer tudo ali. Antes antes da Ia, Beth, tudo. A gente usava como uma certa facilidade. Eu jÃ¡ fiz
+
+JoÃ£o Pedro Rodrigues: o site todo na programaÃ§Ã£o. Isso acabava perdendo muitas oportunidades, porque precisava ser mais rÃ¡pido a entrega. DaÃ­ eu migrei para o Wordpress.
+
+JoÃ£o Pedro Rodrigues: E aÃ­, atÃ© essas evoluÃ§Ãµes. AtÃ© entÃ£o, antes do Cloud Code, atÃ© mesmo na Academia lendÃ¡ria. A gente fazia Coldpress tambÃ©m. E aÃ­, depois disso,
+
+JoÃ£o Pedro Rodrigues: eu comecei jÃ¡ totalmente com o Ia novamente, porque eu ganho
+
+JoÃ£o Pedro Rodrigues: muito mais tempo. E tambÃ©m as possibilidades ficam muito maiores, porque nÃ£o Ã© mais engessado. E aÃ­ eu utilizando o cloud Code, basicamente, agora eu consigo criar tÃ£o rÃ¡pido,
+
+JoÃ£o Pedro Rodrigues: com mais qualidade e sem estar engessado, fazendo exatamente o que eu quero para a criaÃ§Ã£o. EntÃ£o, sem dÃºvidas,
+
+JoÃ£o Pedro Rodrigues: eu jÃ¡ sou do Cloud mesmo. JÃ¡ usei ali o antigraft. JÃ¡ usei um pouquinho o CÃ³dex ali. Mas o que eu mais me familiarizei mesmo Ã© o Cloud Code ali para
+
+JoÃ£o Pedro Rodrigues: poder fazer essa criaÃ§Ã£o. DaÃ­ eu crio site Landing Page sistema: tudo hoje Ã© Cloud Code.
+
+JoÃ£o Pedro Rodrigues: Eu vi uma outra pergunta aqui. Interessante tambÃ©m. Deixa eu pegar aqui o chat de novo
+
+JoÃ£o Pedro Rodrigues: do Roberto Santos. Como.
+
+JoÃ£o Pedro Rodrigues: Como descobrir esse gosto do pÃºblico para aplicar esse equilÃ­brio em nossas Lps: entÃ£o hoje eu.
+
+JoÃ£o Pedro Rodrigues: Eu faÃ§o muito aquela. Essa pesquisa realmente do
+
+JoÃ£o Pedro Rodrigues: da persona que vai trabalhar com isso. E baseado nisso, eu tento prever alguns gostos, mas que nem eu te disse. Tudo Ã© um teste. EntÃ£o, por exemplo, eu vou trabalhar com um pÃºblico que eles sÃ£o advogados.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o essa identidade, eu jÃ¡ comeÃ§o ali pela identidade sendo destinada para esse tipo de pÃºblico. EntÃ£o eu entendo quais sÃ£o os gostos deles ali. Como que eles se comportam. E baseado nisso, eu consigo achar
+
+JoÃ£o Pedro Rodrigues: essas referÃªncias e entendendo ali o que eu vou utilizar. O que eu nÃ£o vou utilizar. Por exemplo, para um advogado, eu jÃ¡ veria um site muito mais
+
+JoÃ£o Pedro Rodrigues: mais direto. Ele precisa ser atÃ© um pouco mais.
+
+JoÃ£o Pedro Rodrigues: NÃ£o tÃ£o interativo. Ele nÃ£o vai ser futurista. Ele nÃ£o vai ter muitos efeitos. Ele vai ser muito alinhado.
+
+JoÃ£o Pedro Rodrigues: Eu vou pegar uma referÃªncia aqui para vocÃª dar uma olhada.
+
+JoÃ£o Pedro Rodrigues: Deixa eu abrir aqui de novo.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Com saudade da tua voz, hein? Jp? Jp, sempre.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Caramba,
+
+PedagÃ³gico Academia LendÃ¡r[IA]: a Beth. Enquanto vocÃª estÃ¡ pegando aÃ­, a Beth perguntou se ela desiste do Wordpress, nÃ©?
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Bom, eu desistiria, nÃ©? NÃ£o Ã© desistir, nÃ©, meu.
+
+JoÃ£o Pedro Rodrigues: Ã‰ uma nova etapa, um upgrade.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o faÃ§a o upgrade ali mesmo, desse
+
+JoÃ£o Pedro Rodrigues: para o Cloud Code que dÃ¡ para se fazer tudo, vocÃª pode pegar atÃ© o prÃ³prio site e pedir para refazer.
+
+JoÃ£o Pedro Rodrigues: JÃ¡ atendeu esse.
+
+JoÃ£o Pedro Rodrigues: Esse.
+
+JoÃ£o Pedro Rodrigues: Esse escopo ali.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: E a.
+
+JoÃ£o Pedro Rodrigues: Funcionou pra vocÃª tambÃ©m.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Deixa eu pegar aqui.
+
+JoÃ£o Pedro Rodrigues: Vou atÃ© pegar aqui o site do Raul para vocÃªs darem uma olhada.
+
+JoÃ£o Pedro Rodrigues: Esse aqui jÃ¡ passou por uma remodelagem. NÃ£o fui eu que fiz esse aqui. NÃ£o,
+
+JoÃ£o Pedro Rodrigues: mas Ã© um site que eu vejo que ele jÃ¡ vai conversar com
+
+JoÃ£o Pedro Rodrigues: esse perfil de advogados e tambÃ©m da forma como que ele trabalha, que sÃ£o empresÃ¡rios. EntÃ£o Ã© um site que a gente jÃ¡ tem uma sobriedade. Quando a gente vÃª ele.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o ele trabalha com boas fotos. NÃ£o tem efeito. Ã‰ um site limpo, tambÃ©m. A tipografia jÃ¡ remete a isso. Tem vÃ¡rios estilos de tipografia. Cada tipografia pode trazer um certo sentimento tambÃ©m.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o percebe que Ã© um site muito limpo, tÃ¡ vendo? E que ele
+
+JoÃ£o Pedro Rodrigues: e que ele Ã© sÃ³brio, nÃ©? As cores. Se eu fosse fazer uma coisa para advogado, nÃ©? Eu usaria tons tons assim. Azul marinho. Um verde muito escuro
+
+JoÃ£o Pedro Rodrigues: em algumas tonalidades tambÃ©m. Se eu trabalhar com o pÃºblico premium, eu coloco ali um dourado que nem o Raul colocou aqui,
+
+JoÃ£o Pedro Rodrigues: entÃ£o seria mais nessa pegada. Agora, imagina, por exemplo, um site de um advogado, sÃ³ que ele trabalha com esses influenciadores que,
+
+JoÃ£o Pedro Rodrigues: que, por exemplo, fazem essas lives de Steam. Alguma coisa nesse sentido, jÃ¡ seria totalmente diferente. JÃ¡ teria que comunicar com esse pÃºblico mais
+
+JoÃ£o Pedro Rodrigues: mais jovial, nÃ©? Porque isso aqui para eles, eles entrando, por exemplo, no Land Page, numa pÃ¡gina como essa, eles vÃ£o achar muito engessado. Nossa, nÃ£o vou conseguir nem conversar com um advogado desse. Agora, se o cara jÃ¡ traz ali uma sobriedade, porque o cara Ã© advogado. Ele nÃ£o pode estar num site carnaval ou muito brincalhÃ£o ali demais tambÃ©m.
+
+JoÃ£o Pedro Rodrigues: Mas que ele
+
+JoÃ£o Pedro Rodrigues: consiga transmitir que ele entende tambÃ©m a lÃ­ngua desse usuÃ¡rio final, que Ã© um gamer, por exemplo.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o vai muito muito desse pÃºblico, sabe? E Ã© referÃªncia mesmo. EntÃ£o, referÃªncia, vocÃª vai buscando, entendendo esses padrÃµes, e sempre
+
+JoÃ£o Pedro Rodrigues: olhando nesse sentido, mesmo de intencionalidade. Sabe o que eu quero passar com isso? Com essa imagem. Por que eu vou utilizar isso?
+
+JoÃ£o Pedro Rodrigues: Por que eu vou estar usando essa cor aqui para contrastar essa palavra? O que isso vai transmitir para o usuÃ¡rio final. Sabe, eu sou um pouco contra. Dessa. Ia de tambÃ©m usar IÃ¡
+
+JoÃ£o Pedro Rodrigues: instantÃ¢nea quase como um miojo que aÃ­ vocÃª joga lÃ¡ para ir? Ah, e quer que ela te devolve eu quando eu vou construir? Eu vou indo sessÃ£o por sessÃ£o, cada sessÃ£o baseada na Cop.
+
+JoÃ£o Pedro Rodrigues: Eu sei os elementos que vÃ£o ter ali. E eu vou distribuindo isso de uma forma estratÃ©gica. AtÃ© aqui tem uma cÃ³pia. Por exemplo, essa aqui seria uma cÃ³pia de um novo produto que.
+
+JoÃ£o Pedro Rodrigues: Que o Pereira, que Ã© o meu cliente estÃ¡ saltando. EntÃ£o aqui eu jÃ¡ fiz duas versÃµes de Headline
+
+JoÃ£o Pedro Rodrigues: para estar utilizando aÃ­ nessa primeira sessÃ£o, vai ter aqui a sub headline, entÃ£o jÃ¡ vou organizando, porque isso para mim jÃ¡ fica mais fÃ¡cil e vai ter o botÃ£o. EntÃ£o a disposiÃ§Ã£o disso aqui dentro de uma pÃ¡gina. Eu posso fazer de
+
+JoÃ£o Pedro Rodrigues: de vÃ¡rias formas. Mas eu sei que o conteÃºdo em si Ã© esse. E aÃ­ eu consigo ir buscando referÃªncias
+
+JoÃ£o Pedro Rodrigues: que tenha esse sentido, que tenha um texto um pouco maior, que eu consiga ver com a headline, uma sub headline que Ã© um texto menor e um botÃ£o, e alguns textos ali, que sÃ£o complementares.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ cada sessÃ£o, eu vou trabalhando aqui. Eu vou organizando isso.
+
+JoÃ£o Pedro Rodrigues: A sessÃ£o de problema.
+
+JoÃ£o Pedro Rodrigues: AÃ­ eu venho com a hardline, a parte do lead aqui, que seria uma descriÃ§Ã£o. AÃ­. Aqui seria um checklist, um checkpoint ali.
+
+JoÃ£o Pedro Rodrigues: Depois vem uma parte de agitaÃ§Ã£o. EntÃ£o eu jÃ¡ vou dando o tom do que eu vou criar, jÃ¡ que Ã© uma agitaÃ§Ã£o. Eu quero que isso tenha um certo,
+
+JoÃ£o Pedro Rodrigues: uma certa evidÃªncia na pÃ¡gina. EntÃ£o, logicamente, eu vou trabalhar com um fundo diferente nessa etapa aqui para isso. Trazer a certa atenÃ§Ã£o que nem eu falei. A hierarquia Ã© tamanho cores. E contraste
+
+JoÃ£o Pedro Rodrigues: isso aqui. O que eu quero dar contraste. Eu uso a ferramenta do design para poder trazer isso.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ vem a parte da transiÃ§Ã£o.
+
+JoÃ£o Pedro Rodrigues: E aÃ­, por exemplo, pensando na pÃ¡gina como Ã© uma fase de transiÃ§Ã£o, ele vai passar para uma outra etapa, ou eu posso trabalhar
+
+JoÃ£o Pedro Rodrigues: uma blocagem diferente na parte de soluÃ§Ã£o. Ou imagina que ele comeÃ§a a pÃ¡gina toda escura, nÃ©? AÃ­ vai chegar nesse momento tambÃ©m. Que a soluÃ§Ã£o jÃ¡ vai clarear as ideias. EntÃ£o isso Ã© uma forma de usar o recurso do design tambÃ©m, para trazer esse dinamismo e ritmo. EntÃ£o eu quero que ele siga exatamente,
+
+JoÃ£o Pedro Rodrigues: e a
+
+JoÃ£o Pedro Rodrigues: essa ordem que eu coloquei. E tambÃ©m que ele leia do inÃ­cio ao fim, que Ã© o mais difÃ­cil hoje, nÃ©? Todo mundo vai pegar uma cÃ³pia hoje. Se a cÃ³pia nÃ£o for interessante, vocÃª vai rolar lÃ¡ embaixo e jÃ¡ ver o preÃ§o.
+
+JoÃ£o Pedro Rodrigues: A maioria faz. Assim, se for parar para pensar, entÃ£o cada elemento desse tem que ser bem trabalhado tambÃ©m,
+
+JoÃ£o Pedro Rodrigues: para que vocÃª consiga captar atenÃ§Ã£o, tanto que tem muita gente que tambÃ©m usa muito a pÃ¡gina, somente com vÃ­deo. E aÃ­, depois de um certo tempo que aparecem as informaÃ§Ãµes. Por quÃª? Porque a pessoa ia abrir a pÃ¡gina, ver o vÃ­deo e ela ia rolar atÃ© lÃ¡ embaixo
+
+JoÃ£o Pedro Rodrigues: e jÃ¡ vÃª o preÃ§o. EntÃ£o a gente precisa agora, principalmente nesse momento, que Ã© o jogo da tensÃ£o mesmo plena. Ali, o tempo de tela, a gente que tem que ditar o ritmo. Porque se deixar o usuÃ¡rio editar esse ritmo,
+
+JoÃ£o Pedro Rodrigues: ele nÃ£o vai cumprir o objetivo final que a gente tanto quer, que Ã© a conversÃ£o ali, no final das contas. AÃ­, sÃ³ para vocÃªs entenderem, eu vou trabalhando bloco por bloco
+
+JoÃ£o Pedro Rodrigues: que eu vou estar adicionando nessa pÃ¡gina.
+
+JoÃ£o Pedro Rodrigues: JÃ¡ vou adicionar atÃ© tamanhos aqui tambÃ©m, para eu entender como que vai funcionar.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ eu vou para a Ia depois disso. Aqui com a Copy, toda estruturada
+
+JoÃ£o Pedro Rodrigues: e com as referÃªncias de cada um desses elementos, eu vou trabalhando ali no Figma, cada etapa dessa pÃ¡gina.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ o que eu posso fazer tambÃ©m Ã© usar esse artifÃ­cio de A que nem tem o Street mesmo o Alan fala muito sobre ele. DÃ¡ para utilizar tambÃ©m. Se vocÃª nÃ£o tem essa habilidade dessa criaÃ§Ã£o de interface, eu quero tambÃ©m um resultado mais rÃ¡pido para vocÃª ver como que ficaria antes de passar para o desenvolvimento. Ã‰ uma boa plataforma tambÃ©m, para estar utilizando isso.
+
+JoÃ£o Pedro Rodrigues: Eu particularmente uso mesmo figma. Porque eu jÃ¡ tenho essa
+
+JoÃ£o Pedro Rodrigues: essa facilidade, nÃ©? EntÃ£o eu vou montando ali os blocos. Eu vejo como que ficaria o o texto.
+
+JoÃ£o Pedro Rodrigues: E aÃ­, a partir disso, eu tenho.
+
+JoÃ£o Pedro Rodrigues: Tenho jÃ¡ um resultado. De como seria aÃ­. Eu jÃ¡ parto direto para Ia. Eu nÃ£o faÃ§o um protÃ³tipo de alta fidelidade exatamente
+
+JoÃ£o Pedro Rodrigues: como eu quero, porque isso demoraria muito tempo. Eu jÃ¡ faÃ§o um breve rascunho mesmo ali, colocando as informaÃ§Ãµes, mexendo e brincando um pouco dentro da interface. E depois eu jÃ¡ parto para o ClÃ¡udio
+
+JoÃ£o Pedro Rodrigues: para o ClÃ¡udio, mesmo. Joga ali. O Print joga para ele. E aÃ­ essas correÃ§Ãµes que eu vou mostrar aqui, algumas coisas que vÃ£o refinar todo esse processo para vocÃªs tambÃ©m.
+
+JoÃ£o Pedro Rodrigues: Eu vou fazendo, nÃ©? E aÃ­ eu vou tendo esse resultado. Como essas pÃ¡ginas que eu mostrei.
+
+JoÃ£o Pedro Rodrigues: Deixa eu ver se tem mais alguma pergunta, senÃ£o eu vou continuar aqui.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Posso pegar. Eu ajudo vocÃª nas perguntas. AÃ­
+
+PedagÃ³gico Academia LendÃ¡r[IA]: tem. Do Gastom, da Cristina. E, por exemplo, o. O.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: O Gaston estÃ¡ falando sobre seleÃ§Ã£o das melhores referÃªncias.
+
+JoÃ£o Pedro Rodrigues: Ã‰ um.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: VocÃª, por exemplo, tem um julgamento. O que o Gastom estÃ¡ querendo dizer? Aqui Ã©: vocÃª tem um feeling?
+
+PedagÃ³gico Academia LendÃ¡r[IA]: VocÃª falou aÃ­ do tempo de experiÃªncia que vocÃª tem fazendo, sÃ³ isso. EntÃ£o vocÃª tem um feeling?
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Se eu estiver falando besteira, Jp, vocÃª me corrige aÃ­. Mas o que eu imagino,
+
+PedagÃ³gico Academia LendÃ¡r[IA]: ele estÃ¡ querendo melhorar esse feeling. Esse olhar sobre as referÃªncias, vocÃª tocou num ponto aÃ­ que Ã© essa economia da atenÃ§Ã£o que a gente vive hoje,
+
+PedagÃ³gico Academia LendÃ¡r[IA]: nÃ£o Ã©?
+
+PedagÃ³gico Academia LendÃ¡r[IA]: E na hora que vocÃª falou ali sobre rolar a pÃ¡gina atÃ© o fim e ver preÃ§o direto.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Eu acho que a gente pode pegar a prÃ³pria experiÃªncia nossa, do que a gente estÃ¡ vivendo a economia da atenÃ§Ã£o na nossa vida.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Realmente Ã© isso que acontece. VocÃª entra em qualquer one piece hoje, cara,
+
+PedagÃ³gico Academia LendÃ¡r[IA]: por estar todo mundo. Veja sÃ³. Todo mundo estÃ¡ tendo a facilidade de criar. Agora,
+
+PedagÃ³gico Academia LendÃ¡r[IA]: todo mundo estÃ¡ tendo a a possibilidade. A facilidade de criaÃ§Ã£o, como o Allan estÃ¡ sempre falando Ã³bvio. Criar
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Ã© um pouco do commodity.
+
+JoÃ£o Pedro Rodrigues: Uhum.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: SÃ³ que eu enxergo que assim
+
+PedagÃ³gico Academia LendÃ¡r[IA]: vocÃª tem que delegar, vocÃª tem que usar. VocÃª tem que deixar essa criaÃ§Ã£o da Ia
+
+PedagÃ³gico Academia LendÃ¡r[IA]: para aquilo que realmente meu, eu teria que contratar um cara para fazer tecnicamente ali a programaÃ§Ã£o, o desenvolvimento. Eu teria que aprender a programar. E hoje vocÃª nÃ£o precisa nada disso. Mas nada vai superar
+
+PedagÃ³gico Academia LendÃ¡r[IA]: o aprendizado. O repertÃ³rio
+
+PedagÃ³gico Academia LendÃ¡r[IA]: desse feeling dessa coisa da arte. Porque vocÃª. Jp: Nesse ponto, aÃ­ convivendo com vocÃª aqui na Academia, a gente sabe, vocÃª Ã© um artista.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: EntÃ£o, o que eu diria assim. O Jp. O Jp nÃ£o faz site. O Jp nÃ£o faz o Ending Page. Ele faz a arte dele. Ã‰ um artista
+
+PedagÃ³gico Academia LendÃ¡r[IA]: igual. Eu estou aqui. Literal hub do ato criativo. Cara, eu gosto muito de ver sobre isso. Sobre a arte. Mesmo na hora que vocÃª vai fazer entÃ£o? Eu acho que nÃ£o Ã© porque a Ia estÃ¡ fazendo porque a Ia permite fazer agora
+
+PedagÃ³gico Academia LendÃ¡r[IA]: o jogo, nÃ£o Ã©? Eu vou substituir o Worldprese. Vou usar cloud Code ou vou usar o Clodets ou o Stitch. Eu acho que assim posso estar falando besteira, Jp.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: A ferramenta vai potencializar. Vai permitir ou fazer muito mais rÃ¡pido. Mas a arte,
+
+PedagÃ³gico Academia LendÃ¡r[IA]: a arte, a economia da atenÃ§Ã£o, aquilo que vai chamar mais. E vai gritar na hora do cara, olhar aquela pÃ¡gina, olhar o celular ali e nÃ£o passar o dedo para ver o preÃ§o diretamente. Ã‰ esse feeling que Ã©
+
+PedagÃ³gico Academia LendÃ¡r[IA]: o que comanda o jogo hoje. EntÃ£o a pergunta do Gastom Ã© vocÃª? Jp:
+
+PedagÃ³gico Academia LendÃ¡r[IA]: falando para a gente agora, para quem nÃ£o tem esse filme. E nÃ£o fez isso a vida toda. Onde buscar as melhores referÃªncias e como desenvolver
+
+PedagÃ³gico Academia LendÃ¡r[IA]: essa.
+
+JoÃ£o Pedro Rodrigues: E aÃ­?
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Essa coisa da arte. Para a gente poder ganhar nessa economia da atenÃ§Ã£o.
+
+JoÃ£o Pedro Rodrigues: Boa. Nossa.
+
+JoÃ£o Pedro Rodrigues: Simplificou muito bem. E.
+
+JoÃ£o Pedro Rodrigues: E tambÃ©m o que eu faÃ§o hoje. E principalmente, que nem eu disse pelo repertÃ³rio. Eu acaba que nÃ£o preciso ter tantas referÃªncias mais. Mas o que eu aconselho primordialmente Ã© ali o Pinterest. Mesmo que vocÃª vai conseguir.
+
+JoÃ£o Pedro Rodrigues: EstÃ¡ utilizando ele para poder criar e transmitir esse repertÃ³rio e o senso estÃ©tico. Eu vejo muito sobre essa questÃ£o de vocÃª se permitir mesmo fazer
+
+JoÃ£o Pedro Rodrigues: ter esse tempo para fazer. EntÃ£o vou te dar um exemplo para alguns projetos. Quando Ã© do zero que eu vou criar.
+
+JoÃ£o Pedro Rodrigues: E Ã© um projeto que nÃ£o estÃ¡ na minha minha familiaridade. Assim,
+
+JoÃ£o Pedro Rodrigues: Ã s vezes eu vou passar duas horas pesquisando referÃªncias ali,
+
+JoÃ£o Pedro Rodrigues: e o que eu vou fazendo. Eu vou montando o que a gente chama de moodyboard, que Ã© um quadro de referÃªncias. EntÃ£o vocÃª pode fazer isso. Por exemplo, o Figma hoje Ã© gratuito. NÃ£o sei se vocÃªs jÃ¡ utilizam o Figma ali, mas
+
+JoÃ£o Pedro Rodrigues: pode fazer isso em qualquer. Eu nÃ£o sou apegado Ã  ferramenta. TÃ¡ ferramenta para mim Ã© realmente ferramenta. NÃ£o Ã© isso que vai fazer? O trabalho final ser realmente bom. E Sim, o fundamento que estÃ¡ por trÃ¡s. EntÃ£o, para fazer, por exemplo, um mood board
+
+JoÃ£o Pedro Rodrigues: tem o miro que Ã© gratuito,
+
+JoÃ£o Pedro Rodrigues: e aÃ­. O que eu vou fazendo? Eu vou pegando essas referÃªncias. Vou pegar aqui tambÃ©m no exemplo do prÃ³prio Pinterest.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o eu tenho o meu quadro aqui, de referÃªncias para cada projeto. E eu vou fazendo esse quadro aqui.
+
+JoÃ£o Pedro Rodrigues: Eu vou gastando tempo, mesmo pesquisando vÃ¡rias e vÃ¡rias e vÃ¡rias vÃ¡rias referÃªncias
+
+JoÃ£o Pedro Rodrigues: que estÃ£o associadas com a identidade do meu cliente.
+
+JoÃ£o Pedro Rodrigues: Vou pegar um exemplo aqui para ficar claro para para vocÃªs.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o de tudo, nÃ©? Porque eu nÃ£o faÃ§o sÃ³ essa parte de Landing Page.
+
+JoÃ£o Pedro Rodrigues: Deixa eu pegar um cliente aqui que seja de Landim Page. Especificamente,
+
+JoÃ£o Pedro Rodrigues: tem atÃ© um aqui que chama design fora da curva,
+
+JoÃ£o Pedro Rodrigues: que sÃ£o os designs que eu,
+
+JoÃ£o Pedro Rodrigues: que eu acho fora da curva mesmo.
+
+JoÃ£o Pedro Rodrigues: Deixa eu pegar um outro aqui.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Eu mandei aÃ­ um arquivo com dez sites. Um zip. Eu acho que mandaram em algum grupo aqui. Eu nÃ£o lembro qual grupo que foi? Mas eu joguei aÃ­ no chat dez. Demos de sites. Tem uns ali que eu achei maneiro. ManeiraÃ§o demais.
+
+JoÃ£o Pedro Rodrigues: Uhum Ã³, vou atÃ© pegar esse pegar. Esse aqui
+
+JoÃ£o Pedro Rodrigues: Ã© contextualizando esse projeto. Ã‰ um projeto que ele vai.
+
+JoÃ£o Pedro Rodrigues: Ele vai trabalhar com designer mesmo. EntÃ£o eu preciso que a estÃ©tica dele seja uma estÃ©tica mais
+
+JoÃ£o Pedro Rodrigues: que explora esse sentido do design. EntÃ£o, o que eu vou buscando aqui.
+
+JoÃ£o Pedro Rodrigues: Eu pesquiso por termos Landing Page ou site ou web design.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ o printer vai me dando essas referÃªncias do que vai vindo ali. E aÃ­ eu vou olhando por isso que eu acho interessante ter a cÃ³pia estruturada, porque vocÃª vai associar
+
+JoÃ£o Pedro Rodrigues: pra vocÃª. NÃ£o tem um monte de referÃªncia que nÃ£o tem nada a ver tambÃ©m. EntÃ£o vamos supor que nessa pÃ¡gina aqui do pereira, nÃ©? Eu vou estar criando. Eu sei que a tonalidade da parede de cores dele Ã© aquele azul marinho ali. EntÃ£o, se tiver algumas referÃªncias, atÃ© de como que eu vou aplicar a cor. Eu.
+
+JoÃ£o Pedro Rodrigues: Eu utilizo tambÃ©m.
+
+JoÃ£o Pedro Rodrigues: E aÃ­, nesse caso, aqui, se a gente for pegar o design dele. A gente chama esse design aqui de flat design,
+
+JoÃ£o Pedro Rodrigues: que Ã© um design que tem essa pegada minimalista. Mas ele tem cor. O minimalismo jÃ¡ vai ser um design que ele Ã©. Ã‰ o do Bruno ali, quase preto no branco.
+
+JoÃ£o Pedro Rodrigues: Algum detalhe ou outro. EntÃ£o esse aqui Ã© o estilo de design tambÃ©m. Que eu gosto de trabalhar pelo perfil de pÃºblico que eu tenho aÃ­. Vamos supor que se vocÃª trabalha com crianÃ§a, entÃ£o jÃ¡ Ã© interessante vocÃª ter outro. Se eu nÃ£o me engano, eu tenho aqui no. Deixa eu pegar aqui meu,
+
+JoÃ£o Pedro Rodrigues: meu ClÃ¡udio.
+
+JoÃ£o Pedro Rodrigues: Para mostrar para vocÃªs.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: E aÃ­, sÃ³ para vocÃª situar aÃ­. Jp,
+
+PedagÃ³gico Academia LendÃ¡r[IA]: as prÃ³ximas que entram aqui depois Ã© vem falar sobre precificaÃ§Ã£o.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: EntÃ£o olha, sÃ³ existe, nÃ©?
+
+PedagÃ³gico Academia LendÃ¡r[IA]: No caso aqui a Cristina Cristina estÃ¡ perguntando sobre a melhor forma de trabalhar a precificaÃ§Ã£o
+
+PedagÃ³gico Academia LendÃ¡r[IA]: de desenvolvimento de site, hÃ£? Uhum
+
+PedagÃ³gico Academia LendÃ¡r[IA]: por escopo por horas trabalhadas por valor, percebido pelo cliente ou algum outro mÃ©todo. EntÃ£o ela estÃ¡ aqui, perguntando
+
+PedagÃ³gico Academia LendÃ¡r[IA]: para alguÃ©m que jÃ¡ faz isso hÃ¡ muito tempo. Como Ã© que vocÃª trabalha hoje? Eu entendo que
+
+PedagÃ³gico Academia LendÃ¡r[IA]: envolve hoje a facilidade de da Ia poder nos ajudar na criaÃ§Ã£o.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: PorÃ©m, vocÃª pode ter todo esse trabalho de arte
+
+PedagÃ³gico Academia LendÃ¡r[IA]: que estÃ¡ envolvido e que tem que ficar transparente para o cliente, que ele pode pensar assim. Agora eles fazem tudo com Ia de forma muito rÃ¡pida. E nossa, ele vai me cobrar isso, por
+
+PedagÃ³gico Academia LendÃ¡r[IA]: isso, banalizando, porque nossa, o o estagiÃ¡rio aqui disse que fez uma pÃ¡gina tambÃ©m e tal. EntÃ£o
+
+PedagÃ³gico Academia LendÃ¡r[IA]: jÃ¡ tem que ter todo esse contra argumento, todas essas coisas para as objeÃ§Ãµes que vÃ£o aparecer por conta, justamente dessa banalizaÃ§Ã£o do serviÃ§o. EntÃ£o Ã© uma pergunta muito legal aqui, porque
+
+PedagÃ³gico Academia LendÃ¡r[IA]: o mercado jÃ¡ fez isso, nÃ©? EntÃ£o Ã© uma pergunta muito legal para como que vocÃª, por exemplo, que sempre trabalhou com isso? Como Ã© que o Jp hoje
+
+PedagÃ³gico Academia LendÃ¡r[IA]: estÃ¡ trabalhando diante de um negÃ³cio desse. De fazer sites, fazer winding page.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Eu trabalhei vinte e cinco anos em software. Sempre tive esse problema. TambÃ©m nÃ£o era site, mas era software. Ah, nÃ£o. Mas tem o sobrinho que faz. EstÃ¡ fazendo faculdade e faz.
+
+JoÃ£o Pedro Rodrigues: Visto atÃ© hoje.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Ã‰ conta para a gente. Depois aÃ­ tambÃ©m. TÃ¡ bom.
+
+JoÃ£o Pedro Rodrigues: TÃ¡ beleza. Mas aqui, atÃ© no ClÃ¡udio, hoje, eu estava atÃ© mostrando, pegando aqui umas referÃªncias tambÃ©m de modelos de design, atÃ© para poder se basear, porque isso vai ditar o que vocÃª vai ter de resultado ali
+
+JoÃ£o Pedro Rodrigues: da pesquisa, nÃ©? EntÃ£o, por exemplo, aqui, Ã³ o modelo minimalista, nÃ©? TÃ¡ vendo que ele Ã© o modelo mais preto no branco? Mesmo sem muitas informaÃ§Ãµes, ele Ã© mais sÃ³brio, nÃ©? DaÃ­ a gente tem o modelo Flat. Ã“,
+
+JoÃ£o Pedro Rodrigues: eu tinha dito tambÃ©m que Ã© o modelo que eu estou utilizando para o Pereira Ã© um formato tambÃ©m que eu gosto de trabalhar. AÃ­ a gente tem o prÃ³prio do Google, mesmo o material design que ele Ã© usado muito para aplicativo, tambÃ©m, nÃ©?
+
+JoÃ£o Pedro Rodrigues: AÃ­ a gente tem esse trabalho aqui um pouco mais editorial.
+
+JoÃ£o Pedro Rodrigues: Tem esse aqui que Ã© o mais Baraus, que Ã© mais formas geomÃ©tricas ali.
+
+JoÃ£o Pedro Rodrigues: AÃ­ tem uns mais futuristas. Por exemplo, como esse skalomorphismo que aÃ­ ele traz, essa
+
+JoÃ£o Pedro Rodrigues: ele traz para o digital uma sensaÃ§Ã£o
+
+JoÃ£o Pedro Rodrigues: do fÃ­sico. EntÃ£o o botÃ£o, o botÃ£o, parece um botÃ£o mesmo de um controle, sabe? EntÃ£o tem esses formatos tambÃ©m, nÃ©? Ã“, pegar atÃ© mesmo um pouco do Ios agora, nÃ©? Que Ã© esse Liquid Glass ali. Ele tÃ¡ trabalhando numa
+
+JoÃ£o Pedro Rodrigues: em algo.
+
+JoÃ£o Pedro Rodrigues: Ã‰ quase um cleimofismo. Mas ele traz essa pegada mais minimalista que a Apple jÃ¡ tem tambÃ©m. Mas sÃ³ para vocÃªs entenderem aqui quais sÃ£o os formatos que tem?
+
+JoÃ£o Pedro Rodrigues: Deixa eu pegar aqui para vocÃªs.
+
+JoÃ£o Pedro Rodrigues: E aÃ­
+
+JoÃ£o Pedro Rodrigues: a gente tem, por exemplo, o formato minimalista, o flat, o material design Swift que os que tem ali.
+
+JoÃ£o Pedro Rodrigues: AÃ­ a gente tem esse glasmorfismo.
+
+JoÃ£o Pedro Rodrigues: Que Ã© esse da Apple? O liquidiglz ali? Que Ã© uma tendÃªncia agora,
+
+JoÃ£o Pedro Rodrigues: principalmente por ramo de tecnologia. Vai funcionar porque a pessoa vai fazer uma associaÃ§Ã£o. Imagina, vocÃª estÃ¡ vendendo um produto que vocÃª quer uma experiÃªncia, Apple. O Ala tambÃ©m fala muito sobre isso. Ã€s vezes vocÃª nÃ£o tem que criar do zero. Ã€s vezes vocÃª tem que
+
+JoÃ£o Pedro Rodrigues: que realmente roubar como um artista, ou pegar uma referÃªncia que jÃ¡ estÃ¡ na cabeÃ§a das pessoas. Isso faz uma associaÃ§Ã£o imediata. EntÃ£o, quando eu uso um padrÃ£o, quando eu uso uma cor, isso tende a trazer isso
+
+JoÃ£o Pedro Rodrigues: aÃ­ tem um neomorfismo que ele jÃ¡ Ã© mais,
+
+JoÃ£o Pedro Rodrigues: mas sombreado assim, ele tem esse sombreado aqui. Ele atÃ© o Claudio falou que nÃ£o Ã© muito bom de usar esse.
+
+JoÃ£o Pedro Rodrigues: E aÃ­. A gente tem esses outros. O Dark estÃ©tica, que Ã© o que mais estÃ¡ agora em alta. NÃ£o sei se vocÃªs pararam para perceber que a maioria das pÃ¡ginas agora segue o Dark formato Dark Ali deu o exemplo do Spotify, por exemplo,
+
+JoÃ£o Pedro Rodrigues: nÃ©? O
+
+JoÃ£o Pedro Rodrigues: a prÃ³pria Aurora, que seria o gradiente. Que sÃ£o esses sites que eles tÃªm essa pegada para um pÃºblico mais de massa.
+
+JoÃ£o Pedro Rodrigues: TambÃ©m isso funciona bastante, porque ele vai trabalhar com essa questÃ£o de muita cor.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o, se vocÃª trabalha com esse pÃºblico, tambÃ©m vai funcionar. Bem,
+
+JoÃ£o Pedro Rodrigues: aÃ­ tem uns que sÃ£o mais ousados que ele traz aqui. Que Ã© esse brutalismo? Maximalismo antidesign tipogrÃ¡fico, e assim por diante. Eu vou passar essa lista aqui. Mas o que Ã© interessante, porque talvez vocÃªs nÃ£o tÃªm o passo
+
+JoÃ£o Pedro Rodrigues: zero que eu falei que Ã© identidade.
+
+JoÃ£o Pedro Rodrigues: E se vocÃª nÃ£o tem uma identidade bem definida. Ã‰ interessante que vocÃª tenha isso, porque a partir disso, os padrÃµes vÃ£o
+
+JoÃ£o Pedro Rodrigues: vÃ£o ser muito mais fÃ¡ceis para vocÃª, nÃ©? Para vocÃª fazer uma pesquisa para vocÃª Ã s vezes passar para o seu design, ou para vocÃª mesmo estar utilizando. EntÃ£o, baseado nesse padrÃ£o aqui. VocÃª consegue.
+
+JoÃ£o Pedro Rodrigues: Consegue trazer jÃ¡ essas boas referÃªncias ali,
+
+JoÃ£o Pedro Rodrigues: aÃ­, depois que vocÃª tem esse estilo de design aqui, e jÃ¡ montou a identidade visual.
+
+JoÃ£o Pedro Rodrigues: DaÃ­ vocÃª pode buscar as referÃªncias.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o aqui no no Pintura, este mÃªs,
+
+JoÃ£o Pedro Rodrigues: essa aqui seria uma referÃªncia interessante.
+
+JoÃ£o Pedro Rodrigues: Olha para o meu estilo de design.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ pensando naquela pÃ¡gina ali, que Ã© essa pÃ¡gina do tupereira, nÃ©?
+
+JoÃ£o Pedro Rodrigues: Ela vai ter uma Headline. Ela vai ter aqui um,
+
+JoÃ£o Pedro Rodrigues: uma Subreglion e um botÃ£o. E tem algumas formas que eu consigo trabalhar com isso aÃ­, o que eu faÃ§o.
+
+JoÃ£o Pedro Rodrigues: Eu vou no Pinterest e pesquiso referÃªncias que tenha elementos parecidos. EntÃ£o aqui uma headline, uma sub headline e um botÃ£o. AÃ­ eu posso trazer uma imagem abaixo aqui
+
+JoÃ£o Pedro Rodrigues: que pode fazer sentido. E assim eu vou vendo alguns formatos que fazem sentido. Baseado na cÃ³pia que eu estou construindo ali.
+
+JoÃ£o Pedro Rodrigues: E assim eu vou de pÃ¡gina por pÃ¡gina. AÃ­, se eu quero receber um, quero ter um esquema, o que dÃ¡ para fazer. Eu vou pegar aqui
+
+JoÃ£o Pedro Rodrigues: a Headline.
+
+JoÃ£o Pedro Rodrigues: Eu vou vir aqui. No Figma, por exemplo. E aqui tem uns formatos, tÃ¡ vendo?
+
+JoÃ£o Pedro Rodrigues: De quais sÃ£o os dispositivos. Eu venho nessa funÃ§Ã£o aqui. Vou pegar a funÃ§Ã£o do
+
+JoÃ£o Pedro Rodrigues: vou pegar o Macbook aqui como exemplo.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o ele vai me dar o formato.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ eu posso ir adicionando aqui. Deixa eu ver aqui um tamanho menor de sessenta e quatro pixels.
+
+JoÃ£o Pedro Rodrigues: AÃ­. Eu vou usar aqui a a fonte do
+
+JoÃ£o Pedro Rodrigues: Pereira. EntÃ£o instalada a fonte aÃ­ no seu computador, vocÃª vai adicionar.
+
+JoÃ£o Pedro Rodrigues: Vou estar ajustando aqui para ver como que ficaria.
+
+JoÃ£o Pedro Rodrigues: Vou centralizar aqui.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ eu vou trabalhando agora com esse texto, colocar aqui o mÃ©dium, colocar aqui.
+
+JoÃ£o Pedro Rodrigues: Eu jÃ¡ tenho aqui, por exemplo, a.
+
+JoÃ£o Pedro Rodrigues: O texto deixa eu pegar aquela referÃªncia ali, que eu pequei
+
+JoÃ£o Pedro Rodrigues: como um exemplo. E aÃ­ vocÃªs depois vocÃªs vÃ£o entendendo que vai ser muito parecido. As coisas e que vocÃªs precisam trabalhar mesmo na maioria das vezes, Ã© imagem
+
+JoÃ£o Pedro Rodrigues: que faz muita diferenÃ§a.
+
+Leonardo Damaceno: AÃ­. Eu sÃ³ queria falar um negÃ³cio sobre a criaÃ§Ã£o. Mais sobre negÃ³cio, mesmo, nÃ©? Tipo, se o cliente for um cliente premium que Ã© aquele cliente que ele exige. O detalhe que Ã© o cliente, por exemplo, que contrata.
+
+JoÃ£o Pedro Rodrigues: A gente.
+
+Leonardo Damaceno: Que Ã© bem interessante esse projeto, porque aÃ­ tu vai criar um projeto Ãºnico para o cliente baseado no teu filho. E quando ele contrata, ele estÃ¡ buscando isso.
+
+JoÃ£o Pedro Rodrigues: Mas ele foi.
+
+Leonardo Damaceno: Um cliente mais, vamos dizer simples. Quer um negÃ³cio rÃ¡pido e pronto.
+
+Leonardo Damaceno: A estrutura do design da pÃ¡gina montado. Eu acredito, segundo as ferramentas que a gente tem hoje,
+
+Leonardo Damaceno: que o custo benefÃ­cio de montar etapa por etapa seria mais trabalhoso do que entregar um negÃ³cio um pouquinho mais genÃ©rico.
+
+JoÃ£o Pedro Rodrigues: Uhum.
+
+Leonardo Damaceno: Um exemplo, nÃ©? Dando assim tipo, porque depende muito do cliente que nem aquele tipo. Eu tenho um cliente lÃ¡ que ele vende um produto que um ajuste de um pode render para ele. Cem mil The Royal perfeito
+
+Leonardo Damaceno: agora, para um serviÃ§o que o cara vende por um exemplo, que ele vende um produto de R cento e noventa e nove ou vende um serviÃ§o de R duzentos reais. Ã€s vezes esses micro ajustes nÃ£o fazem uma diferenÃ§a na conversÃ£o. De fato.
+
+Leonardo Damaceno: EntÃ£o eu queria entender ali o que tu acredita nisso sobre a montagem. Se tu usa sÃ³ uma forma de montar, que Ã© essa que tu estÃ¡ explicando para nÃ³s, ou tu tem uma mais automatizada, exatamente para esse pÃºblico que a gente tem. PÃºblicos e pÃºblicos
+
+Leonardo Damaceno: tipo clientes e clientes, nÃ©? EntÃ£o nenhuma coisa vai ser determinÃ­stica para um. Nenhuma vai ser determinÃ­stica para o outro.
+
+JoÃ£o Pedro Rodrigues: Sim, Ã© hoje. Eu.
+
+JoÃ£o Pedro Rodrigues: Eu busco nÃ£o atender esse tipo de cliente. Sabe, esse cliente que quer um negÃ³cio,
+
+JoÃ£o Pedro Rodrigues: que Ã© um negÃ³cio rÃ¡pido ou atÃ©
+
+JoÃ£o Pedro Rodrigues: aÃ­ vai muito de posicionamento mesmo. Sabe que Ã© aquilo? Se vocÃª quer atender, todo mundo acaba. Que na comunicaÃ§Ã£o em si, vocÃª nÃ£o consegue atingir o pÃºblico realmente que vocÃª estÃ¡ buscando ali.
+
+JoÃ£o Pedro Rodrigues: E aÃ­, por exemplo, hoje, no meu processo, respondendo a sua pergunta, Ã© esse exato processo que eu faÃ§o mesmo
+
+JoÃ£o Pedro Rodrigues: realmente trazer algo Ãºnico para o cliente baseado na identidade que ele tem com a cara dele. E fazendo isso de uma forma,
+
+JoÃ£o Pedro Rodrigues: Ã©
+
+JoÃ£o Pedro Rodrigues: mais estudada mais com todos esses fundamentos mesmo aplicados ali. Eu faÃ§o sessÃ£o. Eu faÃ§o sessÃ£o por sessÃ£o, mesmo para eu conseguir ter o melhor resultado.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o, por exemplo, eu nÃ£o faÃ§o uma pÃ¡gina que o cara quer muito rÃ¡pido para ele testar e ele fazer
+
+JoÃ£o Pedro Rodrigues: que aÃ­ esse mercado. Eu acho que acredito que Ã© o mais desleal possÃ­vel, porque aÃ­, se o cara fazer na Ia se brincar, ele vai fazer do mesmo jeito, porque vai ser muito parecido ali. O resultado
+
+JoÃ£o Pedro Rodrigues: Ã© a forma que eu sigo hoje. Ali, aqui, Ã³. Mas eu queria.
+
+Leonardo Damaceno: Tem mais umas referÃªncias, mesmo tipo, por exemplo, eu tenho meu filho, que ele faz design 3d pro Minecraft, e ele cria as skins, nÃ©? AÃ­ ele tem um processo exatamente semelhante. Tipo, ele vai lÃ¡,
+
+Leonardo Damaceno: busca as referÃªncias ali do Pinterest e tudo, mas essa parte Ã© a criativa que Ã© do feeling, do profissional que no caso Ã© tu. Eu queria saber se teria como a forma de montar o processo de forma mais rÃ¡pida, fazendo sim toda essa expertise da pesquisa,
+
+Leonardo Damaceno: sem tu ter que montar sessÃ£o por sessÃ£o. Eu entendo essa parte da sessÃ£o. A gente pegar aqui. Os nossos usuÃ¡rios aqui do Cohort, ou o que a gente estÃ¡ fazendo. Vamos entrar na prÃ¡tica.
+
+Leonardo Damaceno: Quase todos nÃ³s que estamos aqui, nÃ³s nÃ£o somos profissionais. Somente em criaÃ§Ã£o de pÃ¡ginas de venda, entÃ£o o processo criativo de sessÃ£o por sessÃ£o seria, vamos dizer, assim, ineficaz para o nosso processo.
+
+JoÃ£o Pedro Rodrigues: Bom dia.
+
+Leonardo Damaceno: PrÃ¡tica diÃ¡ria,
+
+Leonardo Damaceno: entende? Eu gosto muito de design. Eu gosto dessa parte de criar as coisas do zero, mas dependendo do que eu vou fazer. Eu preciso de velocidade. Porque Ã© assim que o negÃ³cio funciona, nÃ©? Tipo, se eu tenho que botar um produto no ar. Um serviÃ§o. Eu nÃ£o tenho quatro dias para fazer a pÃ¡gina ou trÃªs dias ou seis dias. O rÃ³i depende disso. O pagamento, o faturamento.
+
+Leonardo Damaceno: Ã‰ isso que eu ia saber. Se existe um processo mais, mesmo ele sendo mais pessoal, mais detalhado que ele fosse um processo mais Ã¡gil, porque, na prÃ¡tica, a gente nÃ£o tem esse tempo como empresÃ¡rio ali, como
+
+Leonardo Damaceno: profissional ali, porque a gente nÃ£o faÃ§a sÃ³ pÃ¡gina de venda. A gente precisa dela. Utiliza, mas a gente nÃ£o executa esse trabalho diariamente. NÃ£o sei se ficou claro se ficou confuso.
+
+JoÃ£o Pedro Rodrigues: E a.
+
+Leonardo Damaceno: A pergunta foi clara.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o atÃ© Ã© uma forma que eu trabalho um pouco contra isso. Que muito. A pessoa que tem a formaÃ§Ã£o de design mesmo.
+
+JoÃ£o Pedro Rodrigues: Tem esse processozinho, nÃ©? Que aÃ­, tipo, se fosse pra pegar o cara, vai fazer uma pesquisa. AÃ­ o cara vai fazer um airframe. E depois o cara
+
+JoÃ£o Pedro Rodrigues: vai
+
+JoÃ£o Pedro Rodrigues: fazer um protÃ³tipo de baixa fidelidade, um de mÃ©dia, um de alta fidelidade. AÃ­, depois ele passaria para um programador para o programador programar. EntÃ£o, o que eu faÃ§o hoje Ã© sÃ³, primeiramente definir um padrÃ£o.
+
+JoÃ£o Pedro Rodrigues: E aÃ­, depois desse padrÃ£o. As coisas tendem a ser mais rÃ¡pidas. Por exemplo, uma pÃ¡gina dessas que eu mostrei ali, elas sÃ£o feitas.
+
+JoÃ£o Pedro Rodrigues: Se eu nÃ£o me engano a do Bruno depois que a cÃ³pia estÃ¡ pronta, porque tem esse processo da cÃ³pia ali tambÃ©m. Mas ela pode ser feita em quatro de quatro a seis horas. DÃ¡ para fazer uma pÃ¡gina daquela. EntÃ£o nÃ£o Ã© uma pÃ¡gina que vai demorar, por exemplo, quatro dias para
+
+JoÃ£o Pedro Rodrigues: para fazer, e muito disso por conta da Ia.
+
+JoÃ£o Pedro Rodrigues: Pegando atÃ© esse exemplo aqui para, para.
+
+JoÃ£o Pedro Rodrigues: Eu acho que jÃ¡ vai dar atÃ© para exemplificar melhor para vocÃªs, porque eu jÃ¡ mostro como que eu fiz a pÃ¡gina do Bruno aqui.
+
+JoÃ£o Pedro Rodrigues: Porque eu vou trabalhar no inconstante com a Ia. EntÃ£o a primeira coisa que eu faÃ§o Ã© definir, Ã s vezes muito bem essa etapa do euro aqui, que Ã© essa etapa inicial.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o aqui eu monto um certo escopo. E aÃ­ eu comeÃ§o a fazer uns testes. EntÃ£o, beleza, vou pegar essa primeira etapa aqui.
+
+JoÃ£o Pedro Rodrigues: PeÃ§o para o cliente quais sÃ£o as fotos que vocÃª tem? Ele me passa as fotos ali. Eu organizo isso e vou testando. Ã€s vezes, as fotos que vÃ£o
+
+JoÃ£o Pedro Rodrigues: vÃ£o funcionar. Outra coisa tambÃ©m. Eu posso pesquisar no banco de imagem hoje, criar por ali uma imagem
+
+JoÃ£o Pedro Rodrigues: da forma que eu quero passar. E aÃ­ eu pego uma referÃªncia dessa. De um escopo, onde tem a foto
+
+JoÃ£o Pedro Rodrigues: de um lado e o texto do outro para a gente, entendendo essa disposiÃ§Ã£o aqui. AÃ­ depois eu vou trabalhando os elementos que vÃ£o compor a cena. EntÃ£o, nesse primeiro caso, aqui
+
+JoÃ£o Pedro Rodrigues: eu tenho a foto.
+
+JoÃ£o Pedro Rodrigues: E eu tenho aqui os elementos na hierarquia que eu mostrei tamanho contraste e cor.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ depois, por exemplo, nesse padrÃ£o, vocÃª estÃ¡ vendo que o botÃ£o aqui estÃ¡ branco, e lÃ¡ ele jÃ¡ estÃ¡ azul, porque eu vi que nesse eu precisaria dar o contraste maior.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o eu nÃ£o fico perdendo tempo para fazer um protÃ³tipo exatamente do jeito que eu queria. Sabe, eu jÃ¡ jogo ali na Ia, e eu vou
+
+JoÃ£o Pedro Rodrigues: fazendo essa interaÃ§Ã£o com ela. Mas eu jÃ¡ mostro um certo padrÃ£o. E aÃ­, o que eu fui fazendo aqui? Eu peguei esse padrÃ£o aqui. Mais minimalista, nÃ©? E aÃ­ eu trabalhei aqui com um fundo bem sÃ³brio, sem nada de.
+
+JoÃ£o Pedro Rodrigues: De.
+
+JoÃ£o Pedro Rodrigues: De textura, nada nesse sentido. E daÃ­? Eu fui
+
+JoÃ£o Pedro Rodrigues: pegando aqui na identidade do Bruno, ele tem esse padrÃ£o
+
+JoÃ£o Pedro Rodrigues: das bordas mais arredondadas. E aÃ­ eu vi um site
+
+JoÃ£o Pedro Rodrigues: que ele era assim que ele separava. Aqui, por exemplo, a Headline. E aqui embaixo vinha as sessÃµes e ele ia blocando essas sessÃµes. Mas o contraste entre a sessÃ£o e o fundo era mÃ­nimo. EntÃ£o era, por exemplo, aqui um cinza bem claro. AÃ­ eu fui pela identidade que ele tinha e fui percebendo isso. E fui adicionando
+
+JoÃ£o Pedro Rodrigues: daÃ­
+
+JoÃ£o Pedro Rodrigues: com esse padrÃ£o aqui. Eu jÃ¡ joguei. Ele na Ia e pedi para ver a primeira estruturaÃ§Ã£o. Depois eu fui
+
+JoÃ£o Pedro Rodrigues: e peguei aqui o texto. EntÃ£o eu peguei uma referÃªncia que eu tinha. Que Ã© que ele tinha? Um texto pequenininho ali, que falava sobre o que era um card, onde Ã© o
+
+JoÃ£o Pedro Rodrigues: onde seria a parte da Headline embaixo? Teria ali uma descriÃ§Ã£o.
+
+JoÃ£o Pedro Rodrigues: E o kart tambÃ©m. Super limpo. E sem ser algo muito padrÃ£ozÃ£o. O padrÃ£ozÃ£o que eu falo seria algo.
+
+JoÃ£o Pedro Rodrigues: Algo assim, nÃ©? Tipo, eu pego um texto, aÃ­ eu pego um um
+
+JoÃ£o Pedro Rodrigues: porque a pÃ¡gina em si jÃ¡ Ã© simples demais, nÃ©? Porque sÃ³ tÃ¡ preta no branco aÃ­, tipo, sÃ³ assim tipo um texto, um botÃ£o. AÃ­ vem um texto. AÃ­ vem um texto maior. AÃ­ vai fazendo essa escadinha, nÃ©?
+
+JoÃ£o Pedro Rodrigues: E aÃ­, para trazer um
+
+JoÃ£o Pedro Rodrigues: um dinamismo maior. Eu fui fazendo essas brincadeiras? Porque eu vi na referÃªncia que funcionou. EntÃ£o eu bloco isso e coloco ali as informaÃ§Ãµes ali dentro.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ o fundo ajuda a dar esse dinamismo tambÃ©m. Para mostrar que tudo isso, por mais que estÃ£o separados, eles fazem parte de uma coisa. SÃ³
+
+JoÃ£o Pedro Rodrigues: daÃ­, a partir dessas duas aqui.
+
+JoÃ£o Pedro Rodrigues: AÃ­ ela jÃ¡ foi trazendo os padrÃµes para mim e aqui eu fui trabalhando rapidamente, alguns que eu queria mais evidenciar. Mas, por exemplo, a pÃ¡gina nÃ£o estÃ¡ cem pronta aqui. TÃ¡ vendo?
+
+JoÃ£o Pedro Rodrigues: SÃ³ que eu consegui chegar no resultado. Mesma coisa aqui. Eu peguei uma referÃªncia do texto que eu queria. Achei a referÃªncia. AÃ­. Eu venho aqui no caso, por eu ter essa habilidade, venho aqui e.
+
+JoÃ£o Pedro Rodrigues: E adiciona essas informaÃ§Ãµes rapidamente aqui. E os detalhes em si.
+
+JoÃ£o Pedro Rodrigues: Eu vou explorando dentro da Ia, porque a Ia vai criando para mim assim eu consegui fazer muito mais rÃ¡pido as coisas, sabe
+
+JoÃ£o Pedro Rodrigues: porque o?
+
+JoÃ£o Pedro Rodrigues: Porque aÃ­ eu jÃ¡ faÃ§o um teste rÃ¡pido aqui e aÃ­ novamente.
+
+JoÃ£o Pedro Rodrigues: A ferramenta pouco importa. Assim, o Figma Ã© a mais conhecida. Ã‰ a gratuita. Eu aconselho vocÃªs a usar, mas eu conseguiria fazer isso aqui. Por exemplo, se eu estivesse no Photoshop no canva, buscando
+
+JoÃ£o Pedro Rodrigues: brincar um pouco com esses elementos ali, baseado na referÃªncia que eu tenho que aÃ­. Sim, eu vou conseguindo pegar isso. Vem aqui. Tira um Print
+
+JoÃ£o Pedro Rodrigues: jogo no Cloud Code e aÃ­, lÃ¡ no Cloud code no caso. Eu tenho os squads e as Skills.
+
+JoÃ£o Pedro Rodrigues: E aÃ­, por exemplo, nesse squad de web design, ele jÃ¡ vai pegar todas essas referÃªncias que eu jÃ¡ tenho de tamanho de proporÃ§Ã£o de paging. E ele jÃ¡ vai conseguir
+
+JoÃ£o Pedro Rodrigues: fazer isso por mim. EntÃ£o nÃ£o preciso detalhar tanto. E assim eu consigo ter esse processo mais rÃ¡pido. Eu consigo entregar algo num nÃ­vel alto que nÃ£o pareÃ§a IÃ¡,
+
+JoÃ£o Pedro Rodrigues: porque tem esse Skill ali, funcionando no background com a forma que eu crio e consigo entregar rÃ¡pido. TambÃ©m
+
+JoÃ£o Pedro Rodrigues: respondeu sua pergunta, Leonardo.
+
+Leonardo Damaceno: Sim, sim, entendi. Ali o processo ali era sÃ³ para entender como lidava com o cliente. Mas jÃ¡ entendi que o teu objetivo tem um foco especÃ­fico.
+
+Leonardo Damaceno: E Ã© isso. A gente tem que adaptar para nÃ³s mesmos e a vida.
+
+JoÃ£o Pedro Rodrigues: A gente aprende o que a gente.
+
+Leonardo Damaceno: Pode. Adapta o que precisa, entendeu?
+
+JoÃ£o Pedro Rodrigues: Essa Ã©.
+
+Leonardo Damaceno: Assim que funciona.
+
+JoÃ£o Pedro Rodrigues: Uma frase que eu ouvi que eu levo muito pra vida. Tipo, se vocÃª quiser fazer as coisas, vocÃª pode demorar uma semana. VocÃª pode demorar sete horas. Ou vocÃª pode demorar Ã s vezes sete minutos vai muito do tempo que vocÃª tem, nÃ©? EntÃ£o, se caso vocÃª precisa mesmo fazer uma coisa muito rÃ¡pida,
+
+JoÃ£o Pedro Rodrigues: aÃ­ busca alguns recursos
+
+JoÃ£o Pedro Rodrigues: que consigam fazer isso. Por exemplo, se eu quisesse fazer uma pÃ¡gina muito rÃ¡pida. Eu sÃ³ pegaria ela e jogaria no Cloud Code porque lÃ¡ jÃ¡ tem as Skills e os squats, ele vai me devolver um resultado. E se o cliente precisar? Eu preciso de uma pÃ¡gina agora para poder jÃ¡ soltar uma oferta? Porque se eu nÃ£o fazer uma oferta na minha palestra, que Ã© daqui sete minutos. Eu nÃ£o tenho
+
+JoÃ£o Pedro Rodrigues: dÃ¡ pra criar. NÃ£o vai ser o melhor, mas vai dar para criar e com as esquisas ali,
+
+JoÃ£o Pedro Rodrigues: ele vai entregar um bom resultado. Ah, mas eu tenho sete horas para fazer. Ah, nÃ£o. EntÃ£o vou dar uma olhada aqui. EntÃ£o nesse
+
+JoÃ£o Pedro Rodrigues: Ã©,
+
+JoÃ£o Pedro Rodrigues: vou fazer um esboÃ§o aqui mÃ­nimo que eu posso criar. E aÃ­, baseado nisso. Eu vou jogando na Ia, e a gente vai fazendo construÃ§Ã£o. Etapa por etapa. Vai demorar um pouco mais algumas horas. Ah, nÃ£o. Agora eu tenho tempo de sobra. O cliente quer o cliente. Ã‰ muito chato
+
+JoÃ£o Pedro Rodrigues: que nem esse cliente, que Ã© muito detalhista, mas mesmo assim. Eu consegui fazer mais rÃ¡pido, mas ele ia olhar tudo. Ele olhar o espaÃ§amento aqui, sabe? Ah, esse espaÃ§amento de cima nÃ£o tÃ¡ igual de baixo. Porque ele trabalha com branding tambÃ©m.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o vai muito, muito desse time desse tempo que vocÃª tem, sabe, e dÃ¡ pra para.
+
+JoÃ£o Pedro Rodrigues: Para se adaptar a isso. GraÃ§as a Ia. A gente tem essa possibilidade. Hoje
+
+JoÃ£o Pedro Rodrigues: nÃ£o fala mais de Squad. NÃ£o que dÃ¡ vontade de chorar.
+
+JoÃ£o Pedro Rodrigues: Tem muito Square aqui. Agora,
+
+JoÃ£o Pedro Rodrigues: deixa eu pegar aqui o Adriano. Tem mais alguma outra pergunta para voltar aqui?
+
+PedagÃ³gico Academia LendÃ¡r[IA]: NÃ£o ali. O pessoal foi aqui. A gente foi respondendo aqui no chat. Teve sÃ³ teve
+
+PedagÃ³gico Academia LendÃ¡r[IA]: uma pessoa. AtÃ© acho que foi o
+
+PedagÃ³gico Academia LendÃ¡r[IA]: eu nÃ£o sei se a City se pronuncia Harrison ou Harrison, mas nÃ£o Ã© o Harrison Ford Harrison leal
+
+PedagÃ³gico Academia LendÃ¡r[IA]: naquela hora que eu toquei no ponto da precipitaÃ§Ã£o e falou que isso daÃ­ estÃ¡ sendo um conteÃºdo sensÃ­vel, um assunto sensÃ­vel, porque Ã© a parte da
+
+PedagÃ³gico Academia LendÃ¡r[IA]: do serviÃ§o de posicionamento. VocÃª mesmo aÃ­ falou. Acho que Ã© importante sobre isso.
+
+JoÃ£o Pedro Rodrigues: Uhum.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Eu, por exemplo, fui num website, mas, por exemplo,
+
+PedagÃ³gico Academia LendÃ¡r[IA]: eu fui pegar uma incorporadora empresa de assim,
+
+PedagÃ³gico Academia LendÃ¡r[IA]: de auto ticket, essas coisas. E o cara queria uma automaÃ§Ã£o para dar um exemplo.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Cara, eu sei que o que o cara quer, o que o cara precisa. Quando vocÃª estÃ¡ falando de uma incorporadora,
+
+PedagÃ³gico Academia LendÃ¡r[IA]: eu fiquei sabendo que a empresa tem bilhÃ£o, um bilhÃ£o e meio de estoque de terreno e tal. Meu, nÃ£o Ã© uma empresa qualquer. NÃ£o Ã© uma automaÃ§Ã£o simples que o cara precisa. SÃ³ que esse cara jÃ¡ ouviu. Eu peguei e marquei a
+
+PedagÃ³gico Academia LendÃ¡r[IA]: pouco o cara. O cara. Ele jÃ¡ tem uma certa idade, meu. VocÃª jÃ¡ sabe, vocÃª jÃ¡ comeÃ§a a entender o que esse cara quer ouvir.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: O que esse cara jÃ¡ estÃ¡ cansado tambÃ©m de ouvir. EntÃ£o esse processo Ã© um processo de empatia, mesmo de posicionamento. Porque nessa conversa, a primeira coisa que eu cheguei falando para o cara, por exemplo, foi assim,
+
+PedagÃ³gico Academia LendÃ¡r[IA]: cara. EntÃ£o ia, nÃ©, cara? VocÃª sabe que nÃ£o Ã© esse sonho que o pessoal vende, nÃ©?
+
+JoÃ£o Pedro Rodrigues: Uhum.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Na hora que eu falei isso.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Pronto, cara Ã³bvia em uma frase. Eu ganhei esse cara.
+
+JoÃ£o Pedro Rodrigues: Bom dia.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Porque quando eu falei, porque o cara Ã© um cara mais de dados. EntÃ£o, assim, quantos caras jÃ¡ chegaram ali para tentar vender o quÃª? Fruto sozinho de n8n fazendo um chatzinho. Botezinho. E eu falei: Cara, olha, vocÃª sabe que
+
+PedagÃ³gico Academia LendÃ¡r[IA]: o que vocÃª estÃ¡ querendo. NÃ£o Ã© o sonho que o pessoal vende. VocÃª precisa clonar um vendedor seu e esse cara ser o expert que
+
+PedagÃ³gico Academia LendÃ¡r[IA]: ele pode entender o.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: O ser humano estÃ¡ ali por trÃ¡s. EntÃ£o, o que o pessoal faz por aÃ­? AÃ­? Eu fui falando do que o pessoal faz o que o pessoal faz por aÃ­. Sabe, Ã© aqueles botes automatizados. Eles nÃ£o tÃªm memÃ³ria. VocÃª funciona num Mvp, mas dali a pouco.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: VocÃª sabe que uma hora, se vocÃª passar uma hora de conversa, esse cara vai se perder, nÃ£o vai manter a consistÃªncia agora, hoje, para vocÃª fazer isso, vocÃª precisa de.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: De uma termometria psicometria. E eu abri um diagrama que eu fiz com um monte de coisa, cara, Ã©,
+
+PedagÃ³gico Academia LendÃ¡r[IA]: vocÃª ganha o cara. VocÃª jÃ¡ matou as objeÃ§Ãµes ali? Porque o cara jÃ¡ estÃ¡ cansado de ouvir baboseira. EntÃ£o vocÃª tem que sempre trazer
+
+PedagÃ³gico Academia LendÃ¡r[IA]: para o cara para as empresas. Se a gente for falar de site Winding Page, dependendo do que for, Ã© que eu faÃ§o uma pesquisa antes. Mas dependendo do que for, eu jÃ¡ comeÃ§aria. Cara,
+
+PedagÃ³gico Academia LendÃ¡r[IA]: estÃ¡ todo mundo fazendo pÃ¡gina igual uma outra. EstÃ¡ todo mundo fazendo coisa agora que Ã© tÃ£o bonita, cara. Mas assim Ã© tudo ruÃ­do, ruÃ­do, ruÃ­do que ninguÃ©m mais presta atenÃ§Ã£o no que vocÃª comeÃ§a a falar. Isso e comeÃ§a a apresentar os seus argumentos.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Essa coisa da arte, por exemplo, de tudo isso aÃ­ que o Jp estÃ¡ mostrando. VocÃª jÃ¡ ganha. Em vez de vocÃª comeÃ§ar prometendo
+
+PedagÃ³gico Academia LendÃ¡r[IA]: sonho de novo para o cara que o cara jÃ¡ nÃ£o aguenta mais ouvir vocÃª. Tente trabalhar com argumentos reais, com coisas reais que
+
+PedagÃ³gico Academia LendÃ¡r[IA]: usar. A Ia a favor, puta. O A Ia ajuizou pra caramba, cara. Mas aÃ­ a gente tem mais possibilidade de usar a criaÃ§Ã£o de. Ã‰ o inimigo comum. Isso aÃ­ mesmo. A gente tem mais possibilidade de fazer arte, agora, cara.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: EntÃ£o, assim imagina o Jp, nÃ©? Imagina o Jp falando, cara. E ajudou pra caramba, porque agora,
+
+PedagÃ³gico Academia LendÃ¡r[IA]: puta, cara, eu faÃ§o arte. Eu consigo fazer arte agora, de realmente. E eu consigo ainda fazer sites e ending pages diferentes de tudo que estÃ£o fazendo aÃ­, puta? VocÃª vai. Acho que Ã© por aÃ­, nÃ©? Jp, Jp, eu sei que vocÃª tem coisa para continuar aÃ­. Bora lÃ¡.
+
+JoÃ£o Pedro Rodrigues: Mas sÃ³ contextualizando esse assunto tambÃ©m posicionamento e a forma como
+
+JoÃ£o Pedro Rodrigues: o que o cliente mais leva em evidÃªncia. Eu
+
+JoÃ£o Pedro Rodrigues: gosto tambÃ©m de trabalhar com esse pÃºblico mais de alto valor, e que eles tambÃ©m estÃ£o buscando por resultado, sabe, e por exemplo, eles entendem o valor que tambÃ©m tem para ter esse resultado. EntÃ£o eles nÃ£o querem
+
+JoÃ£o Pedro Rodrigues: arriscar isso. Ou Ã s vezes investir menos para um outro profissional que pode cobrar atÃ© menos. Mas se frustrar que, no final das contas, vai estar perdendo dinheiro.
+
+JoÃ£o Pedro Rodrigues: E eu tenho um outro tipo do cliente tambÃ©m. Que Ã© esse cliente que valoriza essa parte visual, mesmo nÃ©? Esteticamente ali. Ele gosta disso.
+
+JoÃ£o Pedro Rodrigues: E.
+
+JoÃ£o Pedro Rodrigues: E para mim, a gente estÃ¡ entrando nessa fase de ser muito mais do mesmo,
+
+JoÃ£o Pedro Rodrigues: realmente assim tudo, nÃ©? EntÃ£o tudo tÃ¡ ficando parecido, nÃ©? E aÃ­ isso tem um certo perÃ­odo. Daqui a um tempo, as pessoas vÃ£o querer essa.
+
+JoÃ£o Pedro Rodrigues: Esse ponto mais diferente mesmo. Ah, eu quero ser diferente disso. Porque Ã© o diferente que chama a atenÃ§Ã£o, nÃ©? Quando o negÃ³cio comeÃ§a a ser tudo padrÃ£ozinho,
+
+JoÃ£o Pedro Rodrigues: as pessoas jÃ¡ atendem a nÃ£o prestar mais atenÃ§Ã£o.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Importante que o.
+
+JoÃ£o Pedro Rodrigues: O botÃ£o Ã© igual.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Da Pm.
+
+JoÃ£o Pedro Rodrigues: E a.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Eu peguei um.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Eu peguei um Instagram aqui que me chamou a atenÃ§Ã£o. E essa porra comeÃ§a. Aparece toda hora para mim agora. Sabe como Ã© o carrossel do cara velho
+
+PedagÃ³gico Academia LendÃ¡r[IA]: e, cara, ele estÃ¡ bombando. VocÃª vÃª a quantidade de servidor que estÃ¡ crescendo nesse perfil. Os rios do cara Ã© escritos Ã  mÃ£o.
+
+JoÃ£o Pedro Rodrigues: Sim.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Ã‰ coisa escrita Ã  mÃ£o. Em vez de fazer um design, ele escreveu Ã  mÃ£o todos os carrossÃ©is, e ele coloca as informaÃ§Ãµes no escrito Ã  mÃ£o. O Carrossel Ã© um monte de coisa escrita Ã  mÃ£o. Puta que pareÃ§a.
+
+JoÃ£o Pedro Rodrigues: Ã‰? E essas coisas assim. Ã‰ isso dÃ¡ o efeito, Al. Sabe porque. E tambÃ©m hoje com a Ia, nÃ©? Essa parte da
+
+JoÃ£o Pedro Rodrigues: da fotografia. Mesmo hoje, todo mundo pode ter foto profissional. NÃ£o precisa mais pagar dois mil reais para um fotÃ³grafo, nÃ©?
+
+JoÃ£o Pedro Rodrigues: SÃ³ que as coisas vÃ£o ficando tudo tÃ£o igual que aÃ­ tipo aquele feed, muito montado hoje. JÃ¡ nÃ£o. Ã€s vezes nÃ£o funciona tanto. AÃ­. Agora comeÃ§ou a ser um negÃ³cio muito orgÃ¢nico, nÃ©? Que aÃ­. Ah, nÃ£o. Agora faz. De qualquer jeito, pega o Stories e faz ali de qualquer jeito,
+
+JoÃ£o Pedro Rodrigues: porque a pessoa vai prestar mais atenÃ§Ã£o. Isso tambÃ©m jÃ¡ estÃ¡ parando de funcionar.
+
+JoÃ£o Pedro Rodrigues: Eu volto a falar assim. As pessoas precisam mesmo dessa questÃ£o. De uma certa identidade para ter essa diferenciaÃ§Ã£o. Que sÃ£o essas coisas. Assim que nem vocÃª viu o cara tem o jeito dele de fazer as coisas. Sabe,
+
+JoÃ£o Pedro Rodrigues: na pÃ¡gina, tem a forma deles assim, para fazer um cara que eu gosto muito. TambÃ©m Ã© o Pedro Sobral ali. Ele tem o padrÃ£o dele de muito tempo atrÃ¡s. A forma que ele faz. EntÃ£o olha a consistÃªncia que ele tem.
+
+JoÃ£o Pedro Rodrigues: JÃ¡ tem um linguajar que fala com o gestor de trÃ¡fego. Por exemplo, ele.
+
+JoÃ£o Pedro Rodrigues: A forma visual dele tambÃ©m Ã© leve para um assunto que Ã© chato, que Ã© gestÃ£o de trÃ¡fego. EntÃ£o ele consegue trazer isso de uma forma muito boa ali. E padronizaÃ§Ã£o tambÃ©m. VocÃª vai olhar os criativos dele. A forma que ele usa, atÃ© como
+
+JoÃ£o Pedro Rodrigues: antes da Ia. Isso jÃ¡ ele jÃ¡ usava, mas Ã© como se fosse um desenho.
+
+JoÃ£o Pedro Rodrigues: O layout dele Ã© um layout tambÃ©m. Um pouco mais desenhado. A plataforma de membros dele. Usa isso. As pÃ¡ginas dele. Usa isso. Os criativos dele. Usa isso. EntÃ£o, padrÃ£o. A pessoa nÃ£o se adaptou nesse sentido, ou nÃ£o seguiu uma certa tendÃªncia
+
+JoÃ£o Pedro Rodrigues: ou colocou a empresa dele baseada numa tendÃªncia de mercado, e sim, baseado numa certa identidade. EntÃ£o Ã© algo que eu sigo muito. A risca.
+
+JoÃ£o Pedro Rodrigues: Cop Ã© o principal. Depois a gente vem para essa identidade visual.
+
+JoÃ£o Pedro Rodrigues: Pega as referÃªncias ali. AlguÃ©m atÃ© perguntou se tem como fazer no Street. A gente pode testar tambÃ©m. Mas novamente, Ã© sÃ³ pegar a referÃªncia. Uma referÃªncia que vocÃª gostou.
+
+JoÃ£o Pedro Rodrigues: E fazer um leve rascunho ali que nem o Adriano falou numa folha de papel. Mesmo com o que seria a disposiÃ§Ã£o. E mostrar, sÃ³ para vocÃª ter uma primeira ideia.
+
+JoÃ£o Pedro Rodrigues: E a Iay? Ela Ã© muito. Ela jÃ¡ vai entender o padrÃ£o. E ela vai comeÃ§ar a seguir aquele padrÃ£o que vocÃª colocou. E aÃ­ sÃ³ vai tendendo a ficar melhor. EntÃ£o eu aconselho isso. ReferÃªncias, pesquisa, referÃªncias
+
+JoÃ£o Pedro Rodrigues: que faÃ§am
+
+JoÃ£o Pedro Rodrigues: sentido para o que vocÃª quer. Se vocÃªs vÃ£o criar para vocÃªs mesmos, qual que Ã© o estilo de design ali que eu vou estar utilizando, e nÃ£o sÃ³ para a pÃ¡gina para tudo. Ã‰ esse design aqui que eu acredito que vai ser interessante utilizar que Ã© o, por exemplo, o Flat Design
+
+JoÃ£o Pedro Rodrigues: uso o Flat Design ali. Busca referÃªncias Flat Design.
+
+JoÃ£o Pedro Rodrigues: E vai criando esse mood board, que Ã© o quÃª? Pegar essas fotos, salvar joga em algum local, vocÃª pode utilizar o Miro. Pode utilizar o prÃ³prio Figma aqui. E vai armazenando essas referÃªncias.
+
+JoÃ£o Pedro Rodrigues: E aÃ­
+
+JoÃ£o Pedro Rodrigues: vocÃª jÃ¡ vai conseguindo ter esse repertÃ³rio. EntÃ£o isso vai aumentando aÃ­. O que vocÃª vai fazer? Depois vocÃª vai ver em relaÃ§Ã£o Ã s telas essas primeiras telas. EntÃ£o eu estou utilizando aqui o figma. EntÃ£o pego aqui e comeÃ§o a construir ali, como eu mostrei mais Ã  frente, o
+
+JoÃ£o Pedro Rodrigues: fazendo o exemplo do Bruno.
+
+JoÃ£o Pedro Rodrigues: E eu estava construindo ali do zero. Mas acabou com aquele exemplo ali. Acredito que jÃ¡ fez sentido, caso nÃ£o ficou claro. AÃ­ eu posso voltar e a gente faz um aqui para vocÃªs verem
+
+JoÃ£o Pedro Rodrigues: aÃ­, depois dessa tela pronta e desse padrÃ£o, eu vou seguir essa tonalidade de fundo. Vou utilizar essa tipografia com essa disposiÃ§Ã£o. Eu jogo no Cloud Code ali,
+
+JoÃ£o Pedro Rodrigues: nessa referÃªncia, junto com o texto,
+
+JoÃ£o Pedro Rodrigues: e ele vai criar aqui para mim
+
+JoÃ£o Pedro Rodrigues: essa sessÃ£o. DaÃ­ eu analiso essa sessÃ£o.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ o que eu vou fazendo? Eu vou pedindo ele sessÃ£o por sessÃ£o para ele ir fazendo, porque eu jÃ¡ vou corrigindo em tempo real. Ele faz. Eu corrijo,
+
+JoÃ£o Pedro Rodrigues: passa para o prÃ³ximo. E assim sucessivamente, ele vai fazendo cada etapa ali.
+
+JoÃ£o Pedro Rodrigues: E isso aqui, Ã s vezes vai demorar
+
+JoÃ£o Pedro Rodrigues: uma hora e pouquinho para vocÃª fazer uma pÃ¡gina depois que vocÃª tem a estrutura do
+
+JoÃ£o Pedro Rodrigues: jÃ¡ tem uma ideia de como vai ser essa pÃ¡gina. E jÃ¡ estÃ¡ conversando com ele. EntÃ£o vocÃª vai ficar nessa interaÃ§Ã£o aqui durante uma hora. AÃ­ vem o passo que Ã© para vocÃª nÃ£o criar mais do mesmo que eu gosto de fazer isso.
+
+JoÃ£o Pedro Rodrigues: Para trazer uma certa diferenciaÃ§Ã£o, que sÃ£o micro interaÃ§Ãµes. EntÃ£o, quando, por exemplo, vocÃª rola a pÃ¡gina, acontece alguma coisa no botÃ£o ali. Eu quero que quando a pessoa passe o Mouse em cima, ele.
+
+JoÃ£o Pedro Rodrigues: Ele muda de cor e a cetinha, por exemplo, ela suba e aponte.
+
+JoÃ£o Pedro Rodrigues: Ã‰, Ã© diagonalmente pra cima. AÃ­ sÃ£o algumas interaÃ§Ãµes. Assim que eu vou fazendo.
+
+JoÃ£o Pedro Rodrigues: Depois vem essa parte das transiÃ§Ãµes e efeitos. Se eu quiser tambÃ©m incrementar. Ah, eu quero que quando a pessoa estÃ¡ rolando, as coisas vÃ£o aparecendo,
+
+JoÃ£o Pedro Rodrigues: e aÃ­ tem esse efeito tambÃ©m. AÃ­. Depois eu vou para a revisÃ£o final.
+
+JoÃ£o Pedro Rodrigues: E solta a pÃ¡gina. EntÃ£o, para vocÃªs, ter um panorama tambÃ©m, nÃ©? Dessa parte aqui
+
+JoÃ£o Pedro Rodrigues: do Cloud. Criando essa sessÃ£o. Eu atÃ© peguei uma pÃ¡gina hoje. Eu vou mostrar aqui uma pÃ¡gina que eu sÃ³ peguei e joguei na Skill. E ela trouxe para mim a
+
+JoÃ£o Pedro Rodrigues: a pÃ¡gina, porque eu ainda estou testando essa Skill que eu tenho para ver se realmente ela consegue ser instantÃ¢nea assim, nÃ©, beleza? Joguei a referÃªncia lÃ¡. Ela entendeu. E ela vai me devolver aqui o que eu quero.
+
+JoÃ£o Pedro Rodrigues: Vou pegar o link aqui para vocÃªs dar uma olhada.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ eu vou trabalhando isso de etapa por etapa, para eu ir incrementando isso.
+
+JoÃ£o Pedro Rodrigues: Deixa eu pegar aqui.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Tem coisa que vocÃª vai entregar aÃ­ depois para o pessoal ou Jp. Eu vi. VocÃª estÃ¡ fazendo um.
+
+JoÃ£o Pedro Rodrigues: Esse kill mesmo. DÃ¡ para entregar
+
+JoÃ£o Pedro Rodrigues: para vocÃªs terem ali esse processo. Porque tudo que eu expliquei ali dos padrÃµes que tÃªm que ser espaÃ§amento, tamanhos, hierarquia, tudo isso. AÃ­ ela vai estar.
+
+JoÃ£o Pedro Rodrigues: Vai dar.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Depois o pessoal estiver assistindo, vamos perguntar, inclusive esse texto. Mesmo vocÃª. Agora, hÃ¡ pouco na outra aba do navegador, vocÃª mostrou. Acho que foi vocÃª estÃ¡ fazendo no Feedmann, no
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Ã©? O pessoal vai pedir.
+
+JoÃ£o Pedro Rodrigues: TambÃ©m.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: TÃ¡ bom.
+
+JoÃ£o Pedro Rodrigues: Por exemplo.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Ã‰ exigente.
+
+JoÃ£o Pedro Rodrigues: Essa pÃ¡gina ali mesmo. Essa aqui, nÃ©? Que eu tava tava criando. Eu tÃ´ fazendo esse teste pra ver se a gente consegue ser mais rÃ¡pido, nÃ©? E aÃ­ eu fui. Peguei ela. Salvei Pdf. Joguei no Cloud Code.
+
+JoÃ£o Pedro Rodrigues: Ativei ali a Skill e pedi ela para criar. Ela criou isso aqui. Ã“
+
+JoÃ£o Pedro Rodrigues: o maior especialista em vendas e tal, jÃ¡ testando a primeira Headline, ela entendeu que isso seria a frase principal ali. EntÃ£o, testando ali como que seria. DaÃ­ ela foi trazendo aqui o texto.
+
+JoÃ£o Pedro Rodrigues: Ã“, e aÃ­ a gente tem um resultado bom.
+
+JoÃ£o Pedro Rodrigues: JÃ¡ ficou legal,
+
+JoÃ£o Pedro Rodrigues: sÃ³ que aÃ­, por exemplo, quando eu trago a referÃªncia e passo para ela, aÃ­, as coisas que comeÃ§am a ficar melhor. Sabe, aÃ­ a gente jÃ¡ tem um certo padrÃ£o ali. EntÃ£o, por exemplo, como que eu faria essa etapa aqui. A primeira coisa
+
+JoÃ£o Pedro Rodrigues: que eu vou falar se fosse uma pessoa leiga, nÃ©? EstÃ¡ muito grande
+
+JoÃ£o Pedro Rodrigues: o tamanho aqui do texto, entÃ£o diminuiria isso e aÃ­, pergunta para ela como que.
+
+JoÃ£o Pedro Rodrigues: Qual? Que Ã© o tamanho que ela estÃ¡ utilizando aÃ­? Ela vai falar que se eu nÃ£o me engano no tamanho desse aqui olhando, vai ser uns noventa e seis, eu acho pixels. Eu colocaria um tamanho de sessenta e quatro ou setenta e dois, usando os mÃºltiplos de oito ali, ela jÃ¡ ia ajustar.
+
+JoÃ£o Pedro Rodrigues: E aÃ­, Ã s vezes, por isso que eu gosto de fazer etapa por etapa, porque Ã© mais rÃ¡pido, porque eu jÃ¡ olho. JÃ¡ bato o olho e vou fazendo esses ajustes finos. EstÃ¡ muito grande a Headline. Qual que Ã© o tamanho que vocÃª tÃ¡ usando? Noventa e seis? Troco para setenta e dois. Trocou reviso ali todas as versÃµes, nÃ©? Tablet,
+
+JoÃ£o Pedro Rodrigues: tablet Mobile tambÃ©m.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ eu passo para o prÃ³ximo.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ vem a outra sessÃ£o. Essa sessÃ£o aqui, eu quero que o
+
+JoÃ£o Pedro Rodrigues: que eu tenho uma outra ideia diferente aÃ­. Se eu tivesse jÃ¡ passado a referÃªncia para ele, ele jÃ¡ conseguiria captar melhor. Eu quero uma que esse texto aqui.
+
+JoÃ£o Pedro Rodrigues: Ele pegaria metade da pÃ¡gina.
+
+JoÃ£o Pedro Rodrigues: Esse aqui. Ele passaria aqui para o lado.
+
+JoÃ£o Pedro Rodrigues: E esse texto aqui, ele passaria aqui para baixo
+
+JoÃ£o Pedro Rodrigues: e aÃ­, quando rolasse a pÃ¡gina, o.
+
+JoÃ£o Pedro Rodrigues: O problema ficaria na cabeÃ§a da pessoa.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ ele ia ficar fixo e ele ia fazendo a transiÃ§Ã£o aqui para baixo. EntÃ£o seria uma forma de eu utilizar o movimento tambÃ©m da pÃ¡gina. E aÃ­ eu.
+
+JoÃ£o Pedro Rodrigues: Ã‰ exatamente assim. Ã€s vezes eu gravo, eu falando e jogo para ela. Ela beleza. Entendi. AÃ­ faz esse padrÃ£o, revisa em todos os formatos.
+
+JoÃ£o Pedro Rodrigues: Bora pro prÃ³ximo aÃ­, beleza. Agora eu tenho essa. Eu tenho essa etapa aqui.
+
+JoÃ£o Pedro Rodrigues: Eu colocaria isso dentro de um bloco.
+
+JoÃ£o Pedro Rodrigues: E dentro desse bloco aqui jÃ¡ traria mais diferenÃ§a entre essa sessÃ£o e essa.
+
+JoÃ£o Pedro Rodrigues: E eu gosto de trabalhar com uma cor sÃ³ dentro do fundo tambÃ©m.
+
+JoÃ£o Pedro Rodrigues: Por isso que eu vou blocando as coisas, para eles mostrarem que isso faz parte de uma coisa sÃ³. E aÃ­ seria essa outra etapa.
+
+JoÃ£o Pedro Rodrigues: Usaria um fundo
+
+JoÃ£o Pedro Rodrigues: para dar um contraste. EntÃ£o aqui estÃ¡ o fundo escuro. Eu utilizaria no caso um cinzo. Um pouco mais claro. Uma tonalidade um pouco acima. DaÃ­ ele ia fazer isso mesma coisa. Vou revisando aqui.
+
+JoÃ£o Pedro Rodrigues: Na verdade, eu queria que Ã©
+
+JoÃ£o Pedro Rodrigues: o foco. Estaria na maior tÃ©cnica de vendas, nÃ£o Ã© vender, porque isso aqui, para mim
+
+JoÃ£o Pedro Rodrigues: Ã© o que vai chamar atenÃ§Ã£o. Que tipo assim. Como Ã© que a maior tÃ©cnica de vendas nÃ£o Ã© vender aÃ­, tipo, a pessoa jÃ¡ prestaria mais atenÃ§Ã£o nessa parte.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ eu fazia esse ajuste de cor. Reviso passo para o prÃ³ximo. EntÃ£o Ã© assim que eu faÃ§o na criaÃ§Ã£o, entendeu?
+
+JoÃ£o Pedro Rodrigues: E aÃ­, numa dessa aqui. Ã“,
+
+JoÃ£o Pedro Rodrigues: se eu estiver com as referÃªncias, melhor ainda. Mas eu consigo
+
+JoÃ£o Pedro Rodrigues: e interagindo com a Ia, e ela vai me devolvendo.
+
+JoÃ£o Pedro Rodrigues: E baseado no repertÃ³rio que vocÃª vai criando ali com as referÃªncias, vocÃª vai ver que vocÃª vai conseguindo trabalhar de umas formas diferentes com o texto. EntÃ£o tem como vocÃª dispor de uma melhor forma para ela nÃ£o chegar num padrÃ£o como esse aqui,
+
+JoÃ£o Pedro Rodrigues: muito igual, Ã s vezes com alguns erros aqui de espaÃ§amento que vai ocorrendo. Mas isso aqui com um comando rÃ¡pido vocÃª jÃ¡ resolveria. E aÃ­ uma pÃ¡gina dessa aqui. Eu levaria corrigindo. Conforme eu estou falando aqui, eu faria mais ou menos em uma hora.
+
+JoÃ£o Pedro Rodrigues: JÃ¡ com esse padrÃ£o.
+
+JoÃ£o Pedro Rodrigues: Deu para entender aqui
+
+JoÃ£o Pedro Rodrigues: e aÃ­, o que eu vejo tambÃ©m. SÃ³ para contextualizar, para trazer consciÃªncia para vocÃªs, o que faz a diferenÃ§a
+
+JoÃ£o Pedro Rodrigues: novamente, o estilo de design. Aqui,
+
+JoÃ£o Pedro Rodrigues: o estilo de design vai fazer a diferenÃ§a, porque a pÃ¡gina vai seguir um padrÃ£o. EntÃ£o Ã© interessante vocÃª falar para ela tambÃ©m. Qual que Ã© esse estilo que ela vai entender?
+
+JoÃ£o Pedro Rodrigues: O Grid
+
+JoÃ£o Pedro Rodrigues: nesse skill que eu vou passar. JÃ¡ estÃ¡ seguindo esses oito pontos ali, que ela vai conseguir padronizar. Ã€s vezes ela erra um pouco no tamanho que nem eu mostrei ali, mas isso Ã© um ajuste com o comando. VocÃª resolve e ela vai aprendendo atÃ© essa skill aqui Ã© uma skill nova que eu estou testando. EntÃ£o por isso que ela estÃ¡ dessa forma.
+
+JoÃ£o Pedro Rodrigues: As cores tambÃ©m, nÃ©? Se vocÃª jÃ¡ tem uma paleta de cores jÃ¡,
+
+JoÃ£o Pedro Rodrigues: e vocÃª passa espraiar, ela vai tender a
+
+JoÃ£o Pedro Rodrigues: a seguir isso, nÃ©? E vai ficar mais,
+
+JoÃ£o Pedro Rodrigues: mais harmÃ´nico tambÃ©m. A tipografia. Depois que vocÃª escolher, tambÃ©m ela vai seguir essa mesma tipografia em tudo. E aÃ­, o que eu uso aqui, para poder fazer a parte da criaÃ§Ã£o das imagens.
+
+JoÃ£o Pedro Rodrigues: Hoje, a gente tem aÃ­ a. Antigamente, a gente nÃ£o tinha. EntÃ£o eu usava muito banco demais. E dependendo do projeto, a gente
+
+JoÃ£o Pedro Rodrigues: montava as imagens, nÃ©? EntÃ£o ia para um estÃºdio e fazia toda a parte de fotografia ou a pessoa contrataria terceirizada. Eu uso esse aqui que Ã© um splash. EntÃ£o Ã© um banco de imagens que ele tem muitas imagens boas e gratuitas. EntÃ£o vou falar sobre negÃ³cios. E aqui pesquiso sobre
+
+JoÃ£o Pedro Rodrigues: business.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ eu vou achar uma imagem que seja
+
+JoÃ£o Pedro Rodrigues: que seja condizente com o que eu quero, nÃ©? EntÃ£o, por exemplo, essa aqui. Seria uma Ã³tima imagem para estar utilizando.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ tem uma forma diferente tambÃ©m. De escolher uma boa imagem e uma boa imagem para uma pÃ¡gina.
+
+JoÃ£o Pedro Rodrigues: VocÃªs lembram que a gente estava falando muito sobre essa questÃ£o, tanto do desktop quanto do Mobile ali. Essa imagem aqui, a gente conseguiria estar utilizando nos dois. Por quÃª? Ela tem um espaÃ§o aqui que a gente conseguiria explorar.
+
+JoÃ£o Pedro Rodrigues: As pessoas que estÃ£o aqui e aqui a gente conseguiria colocar um texto. E aqui em cima tambÃ©m, a gente tem espaÃ§o. EntÃ£o, se fosse uma forma vertical, a gente pedia IÃ¡ para ele alinhar essa imagem Ã  direita.
+
+JoÃ£o Pedro Rodrigues: Ele jÃ¡ usaria numa mesma imagem
+
+JoÃ£o Pedro Rodrigues: para as versÃµes. Ou a gente pode fazer imagens diferentes. EntÃ£o, quando a imagem nÃ£o se adapta ao contexto que eu quero, eu crio vÃ¡rias versÃµes. EntÃ£o tem a versÃ£o desktop, a tablet e a mobile.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o sÃ£o imagens assim que, se a gente quiser que ela fique na lateral e que o texto sobrepÃµe a imagem. A gente consegue estar utilizando. EntÃ£o aquela imagem que eu usei no projeto do Bruno Ã© essa aqui.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o o pessoal aqui,
+
+JoÃ£o Pedro Rodrigues: bem vestido, tÃ¡ vendo? Passando numa rua Ã© uma imagem mais conceitual. Mas que ela passa essa mensagem. JÃ¡.
+
+JoÃ£o Pedro Rodrigues: Isso aqui jÃ¡ estÃ¡ conversando com o pÃºblico. Quando vocÃª olha para essa imagem aqui, vocÃª jÃ¡ sabe para que pÃºblico Ã© esse? Se a pessoa bater o olho, se a pessoa entrar na pÃ¡gina. E estÃ¡ com essa imagem aqui,
+
+JoÃ£o Pedro Rodrigues: visualizando essa imagem. E a pessoa nÃ£o se encontrar nessa imagem, ele vai saber que o produto nÃ£o Ã© para ela. E Ã³timo. Que Ã© isso que a gente quer. TambÃ©m a pÃ¡gina. Ela tem esse ponto de filtrar as pessoas. EntÃ£o faz muito sobre isso tambÃ©m.
+
+JoÃ£o Pedro Rodrigues: E aÃ­? Aqui a gente tem vÃ¡rias referÃªncias. A outra referÃªncia que eu tenho Ã© o Magnific,
+
+JoÃ£o Pedro Rodrigues: que era o antigo Flipic aqui. Basicamente, esse site aqui a gente consegue muita coisa com ele. EntÃ£o tem objetos 3d Ã¡udio, vÃ­deo, design. Ele tem a parte de A agora. Mas antes era um banco tambÃ©m de
+
+JoÃ£o Pedro Rodrigues: de assets que a gente chama. EntÃ£o vou pesquisar sobre uma imagem aqui, que nas imagens que eu utilizei hoje, eu busquei aqui, por exemplo, eu quero um
+
+JoÃ£o Pedro Rodrigues: falar sobre visÃ£o. Vou colocar um olho. NÃ£o tem nada a ver com isso aqui, nÃ©? Mas.
+
+JoÃ£o Pedro Rodrigues: Mas eu posso ver as imagens que fazem sentido. Por exemplo, olho irritado. Por isso que deu isso aqui.
+
+JoÃ£o Pedro Rodrigues: Mas sÃ³ olho.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o. Ah, eu quero uma pessoa olhando para o computador,
+
+JoÃ£o Pedro Rodrigues: e aÃ­ as imagens vÃ£o ajudando a a compor essa cena.
+
+JoÃ£o Pedro Rodrigues: Por exemplo, uma pessoa mexendo no computador poderia estar usando essas imagens aqui. Uma imagem dessa como fundo. Ou uma imagem dessa que nem eu fiz no esquema do Bruno, que a imagem estÃ¡ fora de um bloco,
+
+JoÃ£o Pedro Rodrigues: mas como uma forma de conexÃ£o mesmo. Eu quero que aquela imagem fique nÃ­tida para a pessoa ver. E se enxergar naquela imagem,
+
+JoÃ£o Pedro Rodrigues: entÃ£o tudo Ã© pensado tambÃ©m de uma forma estratÃ©gica. E vem da referÃªncia. NÃ£o tem como vocÃª vai pesquisando
+
+JoÃ£o Pedro Rodrigues: e vai encontrando esses padrÃµes, e vai aplicando ali, e o seu repertÃ³rio vai conseguindo aumentar. EntÃ£o aqui tem essa parte de imagens. Tem a parte tambÃ©m de ilustraÃ§Ãµes. EntÃ£o, se vocÃª trabalha com esse.
+
+JoÃ£o Pedro Rodrigues: Com esse estilo. TambÃ©m funciona muito, porque aqui jÃ¡ vai ter as ilustraÃ§Ãµes para vocÃª estar utilizando.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ vocÃª consegue baixar esses vetores. Tem o vetor tambÃ©m, nÃ©?
+
+JoÃ£o Pedro Rodrigues: Porque basicamente, aqui no caso,
+
+JoÃ£o Pedro Rodrigues: pode ser ilustraÃ§Ãµes ou nÃ£o. Por exemplo, um logo dÃ¡ para buscar aqui alguma simbologia que nem na pÃ¡gina do Bruno. Mesmo
+
+JoÃ£o Pedro Rodrigues: eu usei esse.
+
+JoÃ£o Pedro Rodrigues: Esses vetores aqui, Ã³ tÃ¡ vendo?
+
+JoÃ£o Pedro Rodrigues: Para cada um mostrar uma questÃ£o.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o, mentalidade, o que estÃ¡ dentro aÃ­ Ã© abstrato, nÃ©? Mas eu busquei pensar dessa forma. Mas mentalidade Ã© o que estÃ¡ dentro, que Ã© o ouro. EntÃ£o a estrelinha aqui Ã© a mensagem que Ã© tudo que compÃµe ali, que vai fazer a construÃ§Ã£o. E aqui a imagem Ã© o que vai transmitir, o que vocÃª vai
+
+JoÃ£o Pedro Rodrigues: vai espelhar e que vai
+
+JoÃ£o Pedro Rodrigues: chegar antes. EntÃ£o, por isso que eu coloquei esses elementos, mas sÃ£o elementos abstratos. EntÃ£o, sÃ³ para trazer um dinamismo aqui,
+
+JoÃ£o Pedro Rodrigues: a imagem que eu utilizei dessa forma, que nem eu falei para gerar essa conexÃ£o.
+
+JoÃ£o Pedro Rodrigues: Ã‰
+
+JoÃ£o Pedro Rodrigues: daÃ­ aqui a gente tem essas opÃ§Ãµes. EntÃ£o a gente consegue vÃ­deo tambÃ©m. EntÃ£o vocÃª vai conseguir vÃ­deos aqui.
+
+JoÃ£o Pedro Rodrigues: Se vocÃª quiser um conteÃºdo com Ia ou sem Ia, tambÃ©m
+
+JoÃ£o Pedro Rodrigues: vocÃª consegue estar filtrando. EntÃ£o esse Ã© o principal site hoje que eu uso para eu conseguir estar utilizando aÃ­ de boas imagens. Agora, se eu quero gerar imagem,
+
+JoÃ£o Pedro Rodrigues: eu nÃ£o uso geminar e nÃ£o uso chÃ¡ de Ept diretamente. Eu uso por aqui porque aqui tem, nÃ©?
+
+JoÃ£o Pedro Rodrigues: E o resultado Ã© quase que instantÃ¢neo. EntÃ£o, antigamente, eu fazia vÃ¡rias versÃµes, vÃ¡rias versÃµes de de imagens.
+
+JoÃ£o Pedro Rodrigues: Agora tÃ¡ incrÃ­vel. Assim, praticamente a primeira versÃ£o jÃ¡ vai e Ã© uns prompt muito simples. Assim. Quando eu quero clonar uma pessoa, nÃ©? E quero colocar ela no contexto.
+
+JoÃ£o Pedro Rodrigues: Mesma coisa. Pego cenas que estÃ£o no Pinterest ali. Ã“, vou pegar aqui o o Pinterest aqui.
+
+JoÃ£o Pedro Rodrigues: E eu tenho jÃ¡ uma pasta com poses tanto masculina como feminina.
+
+JoÃ£o Pedro Rodrigues: Ã“ por exemplo, essa aqui,
+
+JoÃ£o Pedro Rodrigues: daÃ­ atÃ© se vocÃª quiser pegar uma pessoa que Ã© parecida. Melhor ainda. Porque, por exemplo, se eu quisesse fazer uma foto ali do Pereira, eu poderia pegar essa foto aqui, copiar, salvar essa imagem.
+
+JoÃ£o Pedro Rodrigues: Isso aqui Ã© a coisa mais fÃ¡cil de fazer. E aÃ­ eu venho aqui
+
+JoÃ£o Pedro Rodrigues: e aqui o prÃ³prio Freepick. VocÃª consegue criar os personagens.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ vocÃª pode adicionar aqui vÃ¡rias imagens aqui dentro,
+
+JoÃ£o Pedro Rodrigues: e vocÃª vai criando esse personagem. Mas tem um jeito tambÃ©m, que Ã© muito mais fÃ¡cil ainda, porque jÃ¡ Ã© mais instantÃ¢neo. Eu faÃ§o
+
+JoÃ£o Pedro Rodrigues: um prompt muito simples ali. Eu pego a imagem e carrego a imagem que eu quero.
+
+JoÃ£o Pedro Rodrigues: DaÃ­ eu pego a imagem da pessoa que eu quero clonar.
+
+JoÃ£o Pedro Rodrigues: Por exemplo, o Pereira ali.
+
+JoÃ£o Pedro Rodrigues: Deixa eu pegar aqui. Deixa eu ver onde que tÃ¡.
+
+JoÃ£o Pedro Rodrigues: Aqui.
+
+JoÃ£o Pedro Rodrigues: AÃ­ eu vou pegar uma imagem dele. Uma imagem que o rosto precisa estar evidente
+
+JoÃ£o Pedro Rodrigues: Ã© a Ãºnica coisa que precisa estar levando em consideraÃ§Ã£o aqui. Eu vou pegar essa aqui.
+
+JoÃ£o Pedro Rodrigues: Talvez ele estÃ¡ com o microfone. NÃ£o seja tÃ£o boa. E aÃ­ eu vou falar
+
+JoÃ£o Pedro Rodrigues: para ele somente trocar o rosto que nem eu fiz. Aqui. Ã“, troque o rosto da imagem. Um,
+
+JoÃ£o Pedro Rodrigues: apertar a roupa. Pega aqui, imagem um para a do.
+
+JoÃ£o Pedro Rodrigues: AÃ­ pego aqui a imagem dois.
+
+JoÃ£o Pedro Rodrigues: E aÃ­. Aqui, eu vou escolher a Ia que eu quero gerar. EntÃ£o tem vÃ¡rias aqui pelos meus testes,
+
+JoÃ£o Pedro Rodrigues: o Gpt estÃ¡ melhor e tem um nano banana tambÃ©m. Proxy, que Ã© muito bom. Mas eu vou usar o Gpt aqui mesmo. AÃ­ eu escolho aqui o formato. EntÃ£o imagina vocÃª criando a pÃ¡gina. Ah, eu quero um bloco quadrado que Ã© um por um. Eu quero uma versÃ£o trÃªsx4 enfim, aÃ­ tem todas as
+
+JoÃ£o Pedro Rodrigues: as formas aqui, vou colocar aqui um por um mesmo. E eu vou pedir aqui para gerar.
+
+JoÃ£o Pedro Rodrigues: DaÃ­ ele vai gerar essa imagem aqui. Para mim, entÃ£o Ã© uma forma muito simples de vocÃª pegar um bom cenÃ¡rio, tira uma foto do seu rosto mesmo nÃ­tido ali e usa aqui nos cenÃ¡rios que vocÃª quer.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o Ã© uma forma muito simples, tanto para homem quanto para mulher. AÃ­ eu vou salvando aqui imagens que
+
+JoÃ£o Pedro Rodrigues: que eu tenho como referÃªncia.
+
+JoÃ£o Pedro Rodrigues: E aÃ­, quando fizer sentido para um cliente ou outro, eu jÃ¡ pego ali a referÃªncia e jÃ¡ consigo fazer uma pÃ¡gina, caso ele nÃ£o tenha uma foto profissional. EntÃ£o Ã© uma forma que eu consigo
+
+JoÃ£o Pedro Rodrigues: que eu consigo fazer.
+
+JoÃ£o Pedro Rodrigues: Deixa eu ver o que seria.
+
+JoÃ£o Pedro Rodrigues: Acho que vai demorar um minutinho e meio aqui. Mas entÃ£o sÃ£o essas duas formas que eu utilizo para gerar imagem, porque no caso, se vocÃª for pegar uma referÃªncia hoje,
+
+JoÃ£o Pedro Rodrigues: voltando aqui em algumas algumas referÃªncias.
+
+JoÃ£o Pedro Rodrigues: Deixa eu ver isso aqui Ã© referÃªncia de minimal designer, que Ã© um design mais preto no branco.
+
+JoÃ£o Pedro Rodrigues: Imagina uma cena dessa aqui, nÃ©?
+
+JoÃ£o Pedro Rodrigues: Ela nÃ£o tem nada nessa imagem, tÃ¡? NÃ£o tem nada demais, nÃ©? E o que faz essa imagem ser tÃ£o atraente pra mim? Ã‰ a imagem ali,
+
+JoÃ£o Pedro Rodrigues: que Ã© muito bem construÃ­da. Ela tem a pegada minimalista. NÃ£o Ã© uma imagem que tenha muitas informaÃ§Ãµes. EntÃ£o, essa imagem aqui tambÃ©m, essa imagem, basicamente, ela compÃµe toda a
+
+JoÃ£o Pedro Rodrigues: a sofisticaÃ§Ã£o dessa etapa da pÃ¡gina.
+
+JoÃ£o Pedro Rodrigues: SÃ³ de ter essa imagem, o restante aqui, um terÃ§o do lado. SÃ³ entÃ£o isso
+
+JoÃ£o Pedro Rodrigues: faz muita diferenÃ§a. A boa escolha de imagens tambÃ©m.
+
+JoÃ£o Pedro Rodrigues: Que tem esse contexto. E hoje, com a Ia. TÃ¡ maravilhoso, porque aÃ­, antigamente vocÃª construir uma foto dessa. VocÃª tinha que ir lÃ¡ contratar um fotÃ³grafo e tudo mais. Hoje, vocÃª pega uma referÃªncia aqui no Pinter. E a gente faz exatamente aqui como eu fiz. AÃ­. Ã“, jÃ¡ pegou, jÃ¡ fez aqui o
+
+JoÃ£o Pedro Rodrigues: o Pereira, e assim eu vou explorando, nÃ©? No caso aqui, poderia pedir para trocar a mÃ£o tambÃ©m a tonalidade, nÃ©? EntÃ£o aqui foi um prompt mais rÃ¡pido. Na maioria das vezes funciona. Foi o que eu fiz com ela aqui. E funcionou muito bem.
+
+JoÃ£o Pedro Rodrigues: Mas Ã© uma alternativa aÃ­ para vocÃª estar.
+
+JoÃ£o Pedro Rodrigues: EstÃ¡ criando aÃ­ imagens para poder compor cada etapa da pÃ¡gina.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o essas duas sÃ£o as opÃ§Ãµes. Voltando aqui, deixa eu pegar o.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o. Escolha de boas imagens. Ã‰ o que vai fazer a diferenÃ§a. O oitenta a vinte da harmonia para vocÃªs sÃ£o os tamanhos
+
+JoÃ£o Pedro Rodrigues: que cada elemento vai ter. EntÃ£o pode utilizar ali o tamanho dos mÃºltiplos de oito. TambÃ©m
+
+JoÃ£o Pedro Rodrigues: o paging Ã© quando a gente fala de um espaÃ§amento interno. Esses sÃ£o alguns termos que sÃ£o tÃ©cnicos. Que se vocÃª falar isso aqui para Ia, isso tambÃ©m vai fazer com que vocÃª faÃ§a as coisas mais rÃ¡pido. EntÃ£o vamos supor que vocÃª criou.
+
+JoÃ£o Pedro Rodrigues: Criou ali, criou a pÃ¡gina e vocÃª quer aumentar o botÃ£o. AÃ­ vocÃª poderia falar, aumenta o botÃ£o estÃ¡ muito pequeno. Ele vai aumentar do jeito que ele quer. Agora, quando vocÃª for entendendo
+
+JoÃ£o Pedro Rodrigues: essas
+
+JoÃ£o Pedro Rodrigues: essas palavras tÃ©cnicas que fazem a construÃ§Ã£o do layout. Vai ficar mais fÃ¡cil. Que Ã© vocÃª falar? Aumenta o paging para mim em dois pixels.
+
+JoÃ£o Pedro Rodrigues: Aumenta o paging desse botÃ£o nas laterais para
+
+JoÃ£o Pedro Rodrigues: oito pixels. E aÃ­ ele jÃ¡ vai conseguir ir fazer esses ajustes mais rÃ¡pidos, porque vocÃª jÃ¡ deu o comando direto do que precisar interpretar e entender o que vocÃª estÃ¡ querendo. EntÃ£o paging Ã© a palavra para espaÃ§amento interno.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o, se eu estou dentro da. Se eu tenho o layout aqui,
+
+JoÃ£o Pedro Rodrigues: eu.
+
+JoÃ£o Pedro Rodrigues: Eu gosto de criar, por exemplo, um quadrado desse aqui, esse aqui vai ser o meu para ajudar na orientaÃ§Ã£o do meu grid. Esse quadrado. Ele tem cem pixels. TÃ¡ vendo? Vou colocar aqui duzentos e cinquenta e seis. EntÃ£o o meu paging dentro dessa sessÃ£o Ã© de duzentos e cinquenta e seis. AÃ­ eu vou pegar esse texto aqui.
+
+JoÃ£o Pedro Rodrigues: Deixa eu ver onde que tÃ¡ isso? Aqui.
+
+JoÃ£o Pedro Rodrigues: Chega isso. Mais para baixo,
+
+JoÃ£o Pedro Rodrigues: mito.
+
+JoÃ£o Pedro Rodrigues: Vamos fazer do zero aqui mais fÃ¡cil.
+
+JoÃ£o Pedro Rodrigues: Vou pegar ali em cima
+
+JoÃ£o Pedro Rodrigues: que a gente jÃ¡ tava fazendo esse Page aqui estÃ¡ de duzentos e cinquenta e seis. Aqui jÃ¡ ficou muito grande, porque jÃ¡ Ã© o tamanho real, mesmo de uma pÃ¡gina. EntÃ£o eu vou colocar aqui. Ã“ cento e vinte e oito pixels. Ã‰ um page que eu trabalho. E aÃ­ eu quero.
+
+JoÃ£o Pedro Rodrigues: Eu quero que esse texto fique
+
+JoÃ£o Pedro Rodrigues: nesse page. EntÃ£o, por exemplo, vamos supor que a Ia. Ela criou
+
+JoÃ£o Pedro Rodrigues: com um Pi de menor. VocÃª viu que o tamanho no olho mesmo vocÃª olhou que estÃ¡ muito pequeno. EstÃ¡ um Pi de
+
+JoÃ£o Pedro Rodrigues: oitenta.
+
+JoÃ£o Pedro Rodrigues: SÃ³ que vocÃª quer? Um espaÃ§amento interno dentro da seleÃ§Ã£o maior. EntÃ£o Ã© um paging. Eu quero um paging de cento e vinte e oito.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ ele vai
+
+JoÃ£o Pedro Rodrigues: vai fazer isso aqui pra vocÃª. VocÃª vai ver isso aqui, aÃ­, a mesma coisa de um botÃ£o, nÃ©?
+
+JoÃ£o Pedro Rodrigues: No botÃ£o internamente. Deixa eu pegar aqui o exemplo do Bruno.
+
+JoÃ£o Pedro Rodrigues: Ã“, esse botÃ£o aqui dentro,
+
+JoÃ£o Pedro Rodrigues: ele tem um page de vinte e quatro. TÃ¡ vendo. E aqui do lado, um page de trinta e dois.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o Ã© o espaÃ§amento interno. E dentro desses dois, aqui tem um page nessa parte em branco. Aqui tem um page de oito. Se eu nÃ£o me engano
+
+JoÃ£o Pedro Rodrigues: de quatro
+
+JoÃ£o Pedro Rodrigues: page in escreve assim.
+
+JoÃ£o Pedro Rodrigues: DaÃ­.
+
+JoÃ£o Pedro Rodrigues: Essa Ã© uma palavra interessante. Vai ser um dicionÃ¡rio de vocÃªs. Posso atÃ© colocar aqui depois que eu compartilhar.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ eu vou fazer assim, jÃ¡
+
+JoÃ£o Pedro Rodrigues: vou gerando aqui. Page, o que Ã© Page? EspaÃ§amento interno.
+
+JoÃ£o Pedro Rodrigues: AÃ­, aqui a gente tem o Gap e o margem.
+
+JoÃ£o Pedro Rodrigues: Antigamente com Html, a gente trabalhava sÃ³ com margem.
+
+JoÃ£o Pedro Rodrigues: SÃ³ que hoje a gente tem tambÃ©m o Flex. E aÃ­ a gente tem o Gap que ele faz um espaÃ§amento fora. EntÃ£o, se eu tenho aqui uma,
+
+JoÃ£o Pedro Rodrigues: se eu tenho aqui essas duas colunas aqui no meu, tem um gap,
+
+JoÃ£o Pedro Rodrigues: e esse Gap Ã© de sessenta e quatro ou uma margem,
+
+JoÃ£o Pedro Rodrigues: que Ã© a margem ao que estÃ¡ de fora, entÃ£o, Ah, eu quero. Vamos supor. Ele criou duas colunas lÃ¡. Criou duas sessÃµes. O espaÃ§amento entre as sessÃµes estÃ¡ muito grande. EntÃ£o sÃ³ pedir para ele. Quanto que estÃ¡ esse Gap. O Gap estÃ¡ de cento e vinte e oito. Ah, nÃ£o. Eu quero sessenta e quatro.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ vocÃª jÃ¡ vai fazendo esses ajustes finos aÃ­,
+
+JoÃ£o Pedro Rodrigues: que na maioria das vezes nÃ£o acerta cem. NÃ£o, e sÃ£o coisas que vÃ£o facilitando.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o vou colocar aqui o no dicionÃ¡rio lÃ¡.
+
+JoÃ£o Pedro Rodrigues: EspaÃ§amento externo,
+
+JoÃ£o Pedro Rodrigues: background Ã© o fundo.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o eu quero.
+
+JoÃ£o Pedro Rodrigues: Mude o. Se colocar, mude o fundo, ele vai mudar, tambÃ©m, nÃ©? Ã‰ atÃ© mais fÃ¡cil de escrever, mas Ã© o fundo. EntÃ£o eu quero mudar a cor do fundo de alguma coisa. Quero mudar a cor do fundo do botÃ£o, que seria background.
+
+JoÃ£o Pedro Rodrigues: E a gente tem o collor. Colocar aqui o colo. Ã‰ a cor.
+
+JoÃ£o Pedro Rodrigues: SÃ³ que aÃ­ Ã© a cor. Normalmente, o collor. A gente usa em elemento, nÃ©? EntÃ£o, o collor para mudar a cor do
+
+JoÃ£o Pedro Rodrigues: da letra seria colo,
+
+JoÃ£o Pedro Rodrigues: ou atÃ© no caso. Que fio. Mas, Phil, normalmente a Iala entende. E na programaÃ§Ã£o fio Ã© para alguns elementos especÃ­ficos que Ã© Svg
+
+JoÃ£o Pedro Rodrigues: colocar aqui fio ou colo,
+
+JoÃ£o Pedro Rodrigues: que Ã© a cor. E aÃ­ eu consigo mudar. Ah, eu quero a cola. O vermelho.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o vem aqui, ele muda para vermelho.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o por isso que Ã© interessante, Ã s vezes, ter tambÃ©m a identidade visual, porque Ã s vezes vocÃª tem uma tonalidade especÃ­fica que eu tenho muito isso. Ã€s vezes eu quero usar. Eu tenho trÃªs tipos de azul. Eu quero usar o azul dois. E aÃ­ eu vou e falo. Muda a collor para
+
+JoÃ£o Pedro Rodrigues: esse hexadecimal. Aqui e aÃ­. No caso, o hexadecimal Ã© o cÃ³digozinho da cor. EntÃ£o, no caso do vermelho aqui
+
+JoÃ£o Pedro Rodrigues: seria esse aÃ­. Cada cor vai gerando um hexadecimal. TÃ¡ vendo?
+
+JoÃ£o Pedro Rodrigues: EntÃ£o Ã© o dourado poxa azul. Enfim, aÃ­ tem.
+
+JoÃ£o Pedro Rodrigues: Ela segue esse padrÃ£o.
+
+JoÃ£o Pedro Rodrigues: Uma coisa tambÃ©m, que para mim, Ã© o que que um detalhe muda. Tudo Ã©
+
+JoÃ£o Pedro Rodrigues: border, que Ã© a aborda.
+
+JoÃ£o Pedro Rodrigues: Alguns chamam de Stroke tambÃ©m, mas na programaÃ§Ã£o Ã© Border Stroke. JÃ¡ Ã© mais pra espessura mesmo grossura ali.
+
+JoÃ£o Pedro Rodrigues: Aqui a gente tem uma borda.
+
+JoÃ£o Pedro Rodrigues: Eu quero uma borda de um pixel. Eu quero uma borda de dois pixels entÃ£o vocÃª chama de Border, que Ã© a borda
+
+JoÃ£o Pedro Rodrigues: e o rÃ¡dios que chama Border Radios. Ã‰ a.
+
+JoÃ£o Pedro Rodrigues: Ã‰ a curvatura que essa borda vai ter. EntÃ£o estou fazendo uma pÃ¡gina para um pÃºblico mais formal. Na maioria das vezes, nÃ£o tem borda, nÃ£o tem rÃ¡dios.
+
+JoÃ£o Pedro Rodrigues: Ã‰ uma estrutura mais direta, mas sem
+
+JoÃ£o Pedro Rodrigues: sem curvas. EntÃ£o a palavra nÃ£o faz. Ã‰ a mesma coisa. A palavra nÃ£o faz curva para eles. Um advogado, mesmo a gente utilizaria. NÃ£o sei se vocÃªs perceberam no site do Raul que estava assim? NÃ£o tinha curva. NÃ£o,
+
+JoÃ£o Pedro Rodrigues: porque Ã© um design mais sÃ³brio, mesmo mais direto, mais formal. A gente nÃ£o tem curva nesse tipo de design.
+
+JoÃ£o Pedro Rodrigues: E aÃ­, quanto mais a gente vai sofisticando, ou Ã s vezes, trazendo um certo modernismo. Acho que atÃ© a palavra melhor seria modernismo. A gente vai trazendo uma borda. EntÃ£o, normalmente eu vou utilizar ali uma border radios de
+
+JoÃ£o Pedro Rodrigues: sessenta e quatro pixels, por exemplo, ou trinta e dois pixels, dezasseis pixels. AÃ­ eu tenho essa do uso mÃºltiplo de oito. Eu gosto de padronizar. Sim,
+
+JoÃ£o Pedro Rodrigues: Ã©.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ a gente vai conseguindo.
+
+JoÃ£o Pedro Rodrigues: AtravÃ©s disso, vou colocar aqui essa palavra tambÃ©m. VocÃª vai conseguindo fazer esses ajustes finos
+
+JoÃ£o Pedro Rodrigues: para que o layout se comporte melhor.
+
+JoÃ£o Pedro Rodrigues: Isso aqui. No inÃ­cio, usa a colinha. Depois vai estar na ponta da lÃ­ngua e se quiser, vÃ£o saber.
+
+JoÃ£o Pedro Rodrigues: E a gente tem o Spacing tambÃ©m.
+
+JoÃ£o Pedro Rodrigues: O Space seria um certo espaÃ§amento. EntÃ£o, por exemplo, eu quero um espaÃ§amento entre as letras. Esse aqui Ã© o que eu menos uso. Mas eu quero um espaÃ§amento entre as letras. Eu quero um Space entre as letras. Eu venho aqui e coloco, por exemplo, trinta. AÃ­ ele vai dar um espaÃ§amento,
+
+JoÃ£o Pedro Rodrigues: ou eu quero um espaÃ§amento entre as linhas. Esse eu uso mais, porque isso dita o ritmo.
+
+JoÃ£o Pedro Rodrigues: Por exemplo, aqui, se eu for pegar isso, vou pegar ali.
+
+JoÃ£o Pedro Rodrigues: Esse aqui novamente. Ã“,
+
+JoÃ£o Pedro Rodrigues: eu estou utilizando aqui. Esse aqui. Eu acho que ele estÃ¡ com Space automÃ¡tico. EstÃ¡ assim a fonte peraÃ­.
+
+JoÃ£o Pedro Rodrigues: Esse aqui no caso estÃ¡ automÃ¡tico, aqui. Mas seria o espaÃ§amento entre as linhas, nÃ©? EntÃ£o, normalmente um padrÃ£o que eu uso
+
+JoÃ£o Pedro Rodrigues: pra ele nÃ£o ficar tÃ£o colado assim. Ã“ que Ã©
+
+JoÃ£o Pedro Rodrigues: o respiro nas coisas sÃ£o muito importantes, principalmente quando o texto Ã© muito longo. EntÃ£o eu sempre uso a regra de dezasseis. EntÃ£o estÃ¡ dezoito. Usa dezasseis a mais.
+
+JoÃ£o Pedro Rodrigues: SÃ£o dezoito aqui no Figma. Ã‰ interessante que vocÃª pode fazer dezoito mais dezasseis
+
+JoÃ£o Pedro Rodrigues: se for ruim de matemÃ¡tica que nem eu. AÃ­
+
+JoÃ£o Pedro Rodrigues: ele vai fazer para vocÃª se ficar muito grande aÃ­ vocÃª pode ir para oito colocar aqui menos oito,
+
+JoÃ£o Pedro Rodrigues: que, no caso, esse texto Ã© um pouco curto, entÃ£o daria para ser oito mesmo.
+
+JoÃ£o Pedro Rodrigues: E aÃ­, quando o texto Ã© muito longo, vocÃª vai entendendo e vai tendo esse feeling mesmo ir vendo esse Spaces ali.
+
+JoÃ£o Pedro Rodrigues: DaÃ­ a gente tem aqui.
+
+JoÃ£o Pedro Rodrigues: CadÃª Ã© aqui mesmo.
+
+JoÃ£o Pedro Rodrigues: DaÃ­ a gente tem esses esses termos aqui.
+
+JoÃ£o Pedro Rodrigues: O Space. EntÃ£o seria o espaÃ§amento entre trazido. Eu acho que Ã© Space com dois P. Se eu nÃ£o me engano.
+
+JoÃ£o Pedro Rodrigues: Se nÃ£o for com P com dois P s. E aÃ­ a gente vai
+
+JoÃ£o Pedro Rodrigues: para a Ãºltima etapa aqui para a gente finalizar. Quer sair do mais do mesmo. O que eu gosto de fazer. Ã€s vezes, quando
+
+JoÃ£o Pedro Rodrigues: numa pÃ¡gina de vendas para dar uma primeira impressÃ£o, ou
+
+JoÃ£o Pedro Rodrigues: que Ã© ter algo que dÃ¡ esse.
+
+JoÃ£o Pedro Rodrigues: Esse efeito. EntÃ£o, por exemplo, uma animaÃ§Ã£o de entrada ali, que
+
+JoÃ£o Pedro Rodrigues: tem que tomar muito cuidado Ã s vezes, porque se a pÃ¡gina demora muito tempo para carregar, a pessoa sai. EntÃ£o, Ã s vezes Ã© sÃ³ um efeito rÃ¡pido,
+
+JoÃ£o Pedro Rodrigues: tanto que nessa do Bruno. Eu utilizei o efeito muito rÃ¡pido. Ã€s vezes nÃ£o dÃ¡ nem para ver,
+
+JoÃ£o Pedro Rodrigues: mas Ã© um efeito, efetuou.
+
+JoÃ£o Pedro Rodrigues: Vou dar um refresh aqui, mas Ã© sÃ³ um efeito de entrada. Agora, por exemplo, para o meu caso,
+
+JoÃ£o Pedro Rodrigues: Ã©.
+
+JoÃ£o Pedro Rodrigues: Funcionou muito bem para minha mentoria que eu tenho efeito, ou as coisas vÃ£o aparecendo e
+
+JoÃ£o Pedro Rodrigues: tem esse efeito mais Apple mesmo. Por quÃª? Porque eu nÃ£o estou vendendo produto barato aqui. EntÃ£o Ã© pra trazer o efeito surpresa mesmo. NÃ£o estou falando nada. O que Ã©? E aÃ­, depois disso, a pessoa tem o efeito ou, tipo rolar a pÃ¡gina. Acontece alguma coisa. EntÃ£o sÃ£o alguns efeitos que.
+
+JoÃ£o Pedro Rodrigues: Que a gente consegue estar utilizando aÃ­
+
+JoÃ£o Pedro Rodrigues: tambÃ©m, nÃ©? Para dar esse efeito. Oo eu vou mostrar dois sites que podem ajudar nesse efeito Oo
+
+JoÃ£o Pedro Rodrigues: o efeito, ou, por exemplo, do site da academia.
+
+JoÃ£o Pedro Rodrigues: Deixa eu ver se ele estÃ¡ aberto aqui.
+
+JoÃ£o Pedro Rodrigues: Ele tem esse efeito. Conectou aqui,
+
+JoÃ£o Pedro Rodrigues: e ele tem esse efeito aqui,
+
+JoÃ£o Pedro Rodrigues: que a pessoa fica que nÃ£o atrapalha, nÃ©? Porque aqui, nesse caso, aqui a pessoa ficaria brincando, mas ela vai se movendo e ela pode atÃ© ajudar na leitura. EntÃ£o pode ser um efeito, mas Ã© algo que tem que ter cautela para poder estar utilizando ali.
+
+JoÃ£o Pedro Rodrigues: Outra coisa que eu utilizo tambÃ©m
+
+JoÃ£o Pedro Rodrigues: disposiÃ§Ã£o dos elementos que eu mencionei, para nÃ£o ser um negÃ³cio muito padrÃ£o. EntÃ£o as referÃªncias ajudam muito nisso. De como vai funcionar os elementos dentro da
+
+JoÃ£o Pedro Rodrigues: da pÃ¡gina.
+
+JoÃ£o Pedro Rodrigues: AÃ­ eu tenho os efeitos de transiÃ§Ã£o
+
+JoÃ£o Pedro Rodrigues: que conforme a pessoa vai rolando em algumas pÃ¡ginas. NÃ£o todas. Eu coloco isso que ela pode ir aparecendo. Pode ir fazendo alguns efeitos. E tem as micro interaÃ§Ãµes essas aqui. Eu acredito que traz o toque de.
+
+JoÃ£o Pedro Rodrigues: NÃ£o Ã© mais o mesmo.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o Ã© um botÃ£o normal. Quando vocÃª passa o Mouse nele, ele faz um efeito diferente. EntÃ£o essas micro interaÃ§Ãµes eu gosto
+
+JoÃ£o Pedro Rodrigues: e tÃ¡ utilizando porque isso aqui parece que quem fez sabe o que estÃ¡ fazendo. E aqui esses efeitos. Assim, com a transiÃ§Ã£o suave. Com a micro interaÃ§Ã£o, passei o Mouse aqui. Ele escureceu as demais.
+
+JoÃ£o Pedro Rodrigues: A micro interaÃ§Ã£o de passou, Mouse? Veio o risquinho. E aÃ­ essas prÃ³prias interaÃ§Ãµes Ã© interessante. Tem esse site aqui
+
+JoÃ£o Pedro Rodrigues: que Ã© o All Hearts, que sÃ£o os melhores sites do mundo estÃ¡ aqui.
+
+JoÃ£o Pedro Rodrigues: Esse aqui, eu utilizo. SÃ£o sites muito, muito conceituais. Eu nÃ£o acredito que isso aqui converte,
+
+JoÃ£o Pedro Rodrigues: sÃ³ que eles tÃªm muitas boas micro interaÃ§Ãµes.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o vou pegar esse aqui.
+
+JoÃ£o Pedro Rodrigues: Vamos ver, tipo um carregamento inicial. Ã€s vezes um site institucional funciona. Se o cara estÃ¡ vendendo experiÃªncia,
+
+JoÃ£o Pedro Rodrigues: entÃ£o sÃ£o algumas micro interaÃ§Ãµes que eu vou olhando, tipo essa questÃ£o de aparecer, da transiÃ§Ã£o do texto para aparecer. AÃ­ eu pego essas referÃªncias. Jogo tambÃ©m o link.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ a gente vai conseguindo
+
+JoÃ£o Pedro Rodrigues: a Ia consegue entender qual que Ã© essa interaÃ§Ã£o. EntÃ£o sÃ£o sites muito, muito animados assim.
+
+JoÃ£o Pedro Rodrigues: E.
+
+JoÃ£o Pedro Rodrigues: E aÃ­, pelo menos para mim, nunca deu certo. DÃ¡ um trabalhÃ£o e nÃ£o converte,
+
+JoÃ£o Pedro Rodrigues: mas para mim, com entrar aÃ§Ãµes. Eu acho interessante para olhar, tipo, quando eu abri o.
+
+JoÃ£o Pedro Rodrigues: O menu. Como Ã© que vai ser aÃ­, tipo, ele faz a essa
+
+JoÃ£o Pedro Rodrigues: essa transiÃ§Ã£o e repara como esse site aqui a gente sabe que isso aqui tem identidade. TÃ¡ vendo? Que olha o padrÃ£o dos blocos. Ã“, ele Ã© uma escadinha
+
+JoÃ£o Pedro Rodrigues: e comeÃ§a desde aqui. Ã“ o cara apropriou de uma estrutura de design para
+
+JoÃ£o Pedro Rodrigues: para estar utilizando na concepÃ§Ã£o. TambÃ©m
+
+JoÃ£o Pedro Rodrigues: Ã© um ponto que a gente vÃª que tem padrÃ£o.
+
+JoÃ£o Pedro Rodrigues: SÃ³ nÃ£o sou muito a favor de tanta animaÃ§Ã£o assim.
+
+JoÃ£o Pedro Rodrigues: Mas vocÃª consegue ver como sÃ£o essas interaÃ§Ãµes aqui. E daÃ­?
+
+JoÃ£o Pedro Rodrigues: Eu vou passar tambÃ©m dois sites para vocÃª. O primeiro Ã© esse aqui, React Bits.
+
+JoÃ£o Pedro Rodrigues: Ele. VocÃª vai conseguir ter.
+
+JoÃ£o Pedro Rodrigues: Ã‰ muitas muitas possibilidades aqui.
+
+JoÃ£o Pedro Rodrigues: Para poder trazer esse efeito. Alguma transiÃ§Ã£o. Por exemplo, o texto aparecendo. Essa aqui Ã© uma animaÃ§Ã£o que eu usei.
+
+JoÃ£o Pedro Rodrigues: AÃ­ tem o Blur.
+
+JoÃ£o Pedro Rodrigues: Para alguns, aÃ­ vocÃª vai conseguir tambÃ©m
+
+JoÃ£o Pedro Rodrigues: ajustar o cursor para algumas coisas.
+
+JoÃ£o Pedro Rodrigues: AÃ­ tem vÃ¡rias animaÃ§Ãµes. VocÃª consegue. Aqui ajustar a animaÃ§Ã£o. JÃ¡ vem pronta. Mas vocÃª pode ajustar alguma coisa. Tem os componentes tambÃ©m para botÃ£o.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o alguns elementos assim.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ esse vinte e um tambÃ©m Ã© muito bom.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ vocÃª vai conseguindo. Mas com a pÃ¡gina de alta conversÃ£o,
+
+JoÃ£o Pedro Rodrigues: eu usaria sÃ³ micro interaÃ§Ãµes e transiÃ§Ã£o, mesmo sem muito efeito. Assim sabe? EntÃ£o dÃ¡ uma olhada aqui. Ã€s vezes pro background. DÃ¡ para trazer que nem o da Academia lendÃ¡ria mesmo. Ã‰ daqui
+
+JoÃ£o Pedro Rodrigues: que Ã© o.
+
+JoÃ£o Pedro Rodrigues: Esqueci o nome dele, mas ele tÃ¡ aqui. Esse aqui. Eu jÃ¡ utilizei em algumas pÃ¡ginas tambÃ©m. TÃ¡ vendo? Ã‰ um efeito. Imaginava. PÃ¡gina com fundo preto
+
+JoÃ£o Pedro Rodrigues: que a academia tem a identidade assim, nÃ©? Tonalidade, sempre Dark no fundo e em alguns elementos, a gente trabalha com cor. EntÃ£o, no botÃ£o, a gente trabalha com cor para determinado produto. Mas aÃ­ vocÃª vai e adiciona. Quer trabalhar no modelo Dark
+
+JoÃ£o Pedro Rodrigues: do padrÃ£o Dark, como Ã© o da academia. E vocÃª adiciona isso aqui. JÃ¡ dÃ¡ um efeito totalmente diferente na pÃ¡gina do que um fundo somente escuro. EntÃ£o pode ser um.
+
+JoÃ£o Pedro Rodrigues: Pode ser uma possibilidade tambÃ©m. Que tem vÃ¡rios tem vÃ¡rios efeitos, e eu gosto de utilizar isso Ã s vezes, na primeira dobra da pÃ¡gina.
+
+JoÃ£o Pedro Rodrigues: Efeitos para evitar isso aqui, Ã³, ninguÃ©m vai ler o texto com isso aqui.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o Ã© uma coisa que tem que tomar muito cuidado mesmo. Ã‰ um detalhe, sabe, a gente trabalha sempre com trÃªs planos. O primeiro plano Ã© o texto e as informaÃ§Ãµes. Nada pode tirar isso.
+
+JoÃ£o Pedro Rodrigues: AtenÃ§Ã£o disso. EntÃ£o, se uma imagem atrapalha se, um vÃ­deo, atrapalha se. Um efeito atrapalha. Tira da pÃ¡gina.
+
+JoÃ£o Pedro Rodrigues: O segundo plano ajuda a evidenciar o primeiro plano. EntÃ£o o botÃ£o sem o fundo nÃ£o Ã© um botÃ£o. Um botÃ£o com um fundo diferente jÃ¡ Ã© um botÃ£o. EntÃ£o Ã© o segundo plano. E o terceiro plano Ã© o fundo mesmo da tela. EntÃ£o seria a imagem, o vÃ­deo.
+
+JoÃ£o Pedro Rodrigues: E daÃ­. A gente sempre tem que usar essa hierarquia.
+
+JoÃ£o Pedro Rodrigues: NÃ£o deixar.
+
+JoÃ£o Pedro Rodrigues: Ã‰ um efeito muito suave. DÃ¡ uma transiÃ§Ã£o, mas nÃ£o prejudica aqui a leitura do texto Ã© mais atÃ© um efeito mais estÃ©tico mesmo. Mas tem essas possibilidades aqui.
+
+JoÃ£o Pedro Rodrigues: Um site mais livre. Ã‰ esse aqui que eu gosto. TambÃ©m tem esse vinte e um aqui. Ã“
+
+JoÃ£o Pedro Rodrigues: que o FlÃ¡vio mandou. Ele Ã© bom tambÃ©m.
+
+JoÃ£o Pedro Rodrigues: E tem esse aqui que ele Ã© mais aberto. EntÃ£o as pessoas colocam aqui as criaÃ§Ãµes. EntÃ£o aqui vocÃª consegue trazer e buscar algumas coisas bem especÃ­ficas que nem aquele globo da academia. Eu achei aqui. E aÃ­ eu nÃ£o era exatamente daquela forma. E o Cloud Code foi. E
+
+JoÃ£o Pedro Rodrigues: deixou ele da forma que eu queria, que era um globo mais minimalista, com alguns pontos sÃ³ marcados, que sÃ£o as cidades onde tem a
+
+JoÃ£o Pedro Rodrigues: os hubs ali.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ eu fiz toda essa customizaÃ§Ã£o, mas eu achei aqui.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ eu tinha comeÃ§ado a primeira versÃ£o mesmo. Era sÃ³ uma imagem. AÃ­. Depois eu achei um vÃ­deo. AÃ­ depois eu fiz esse aqui.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o atÃ© para.
+
+JoÃ£o Pedro Rodrigues: Eu esqueci o nome do
+
+JoÃ£o Pedro Rodrigues: o cara que tinha falado mesmo sobre essa questÃ£o da rapidez. Isso aqui demorou um tempÃ£o para fazer. EntÃ£o, para soltar uma pÃ¡gina dessa. Sem isso, isso aqui nÃ£o Ã© oitenta e vinte? NÃ£o, isso aqui Ã© um efeito. EntÃ£o eu deixei isso para a Ãºltima parte. Soltamos a primeira etapa da pÃ¡gina primeiro,
+
+JoÃ£o Pedro Rodrigues: que jÃ¡ mostrava ali os hubs, que Ã© o que funciona. Depois eu consegui achar um vÃ­deo. Depois eu fiz essa animaÃ§Ã£o aqui quando eu tinha tempo. EntÃ£o sÃ£o coisas assim que vÃ£o melhorando, tambÃ©m, nÃ©? VocÃª pode fazer uma primeira versÃ£o. NÃ£o quer dizer que essa versÃ£o vai ser a
+
+JoÃ£o Pedro Rodrigues: a mais fiel e a oficial. VocÃª pode ir incrementando isso tambÃ©m. E fazendo
+
+JoÃ£o Pedro Rodrigues: fazendo os testes ali. E aÃ­ tem esse site aqui tambÃ©m, que Ã© muito bom.
+
+JoÃ£o Pedro Rodrigues: Tem um globo aqui parecido.
+
+JoÃ£o Pedro Rodrigues: Se eu nÃ£o me engano, eu peguei esse globo. Foi daqui, eu acho. E tirei essas coisas aqui. Parece muito ele.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ sÃ£o algumas
+
+JoÃ£o Pedro Rodrigues: alguns elementos que podem fazer uma certa diferenÃ§a. TambÃ©m. E jÃ¡ estÃ£o prontos. EntÃ£o vai facilitar a criaÃ§Ã£o.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ tem essas funcionalidades aqui.
+
+JoÃ£o Pedro Rodrigues: Vou deixar esse outro site ali tambÃ©m. Depois eu adicionei ele aqui.
+
+JoÃ£o Pedro Rodrigues: Mas para contextualizar para vocÃªs
+
+JoÃ£o Pedro Rodrigues: a criaÃ§Ã£o dessa lenda em peixe de alta conversÃ£o, pegando agora um resumo aqui bem rÃ¡pido para a gente recapitular. O design serve a Copy. O design nÃ£o vai fazer milagre e a gente estÃ¡ brigando o tempo todo. Com o tempo de tela. EntÃ£o foco Ã© o principal. Tudo que atrapalha o foco
+
+JoÃ£o Pedro Rodrigues: corta tudo que beneficia. VocÃª adiciona como um pilar. Ali o design vai ser se aliado para poder guiar o usuÃ¡rio ao objetivo. Se o objetivo da sua pÃ¡gina reconverter
+
+JoÃ£o Pedro Rodrigues: para uma venda direta. A pÃ¡gina tem que estar estruturada para levar com que,
+
+JoÃ£o Pedro Rodrigues: para esse objetivo, a gente precisa tratar tudo, com intencionalidade e harmonia. EntÃ£o tudo que for adicionar ali, ele tem um porquÃª para beneficiar nesse objetivo que a pÃ¡gina tem. E a harmonia traz
+
+JoÃ£o Pedro Rodrigues: traz essa parte estÃ©tica da beleza, mas tambÃ©m, atÃ© mesmo
+
+JoÃ£o Pedro Rodrigues: ajudando o foco, porque vai estar tudo encaixado ali, levando a pessoa para o objetivo final.
+
+JoÃ£o Pedro Rodrigues: Ã‰ interessante que tenha a identidade para ajudar nessa construÃ§Ã£o. Para ter uma padronizaÃ§Ã£o ali. TÃ£o bÃ¡sico. Uma assinatura, uma logo, as cores bem definidas. Outra coisa tambÃ©m. Cores Pinterest tambÃ©m
+
+JoÃ£o Pedro Rodrigues: trabalha com uma certa tonalidade de cor.
+
+JoÃ£o Pedro Rodrigues: Ã‰
+
+JoÃ£o Pedro Rodrigues: que vocÃª quer? Coloca essa cor ali, paleta de cores no laranja. Ele vai te dar algumas opÃ§Ãµes. Escolhe as opÃ§Ãµes ali que vocÃª quer
+
+JoÃ£o Pedro Rodrigues: e aplica isso no design, para ver se realmente isso vai ser funcional ou nÃ£o? Talvez tenha que ser um pouco mais.
+
+JoÃ£o Pedro Rodrigues: Tem que aumentar um pouco mais o contraste, diminuir um pouco para trazer a visibilidade, nÃ©? EntÃ£o Ã© uma coisa que vocÃª tem que tomar muito cuidado. Eu jÃ¡ vi muita coisa assim. Por exemplo, vou trabalhar com o fundo
+
+JoÃ£o Pedro Rodrigues: com esse fundo aqui, Ã³, e aÃ­ eu quero um texto.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ eu vou
+
+JoÃ£o Pedro Rodrigues: aÃ­. A pessoa cria uma paleta de cores. E quer usar esse verde aqui? Esse verde aqui. Imagina isso aqui no botÃ£o. Ã‰ um exemplo muito fora mesmo. Mas eu jÃ¡ vi muita coisa assim. Ã“
+
+JoÃ£o Pedro Rodrigues: que nÃ£o tem contraste. TÃ¡ vendo? EntÃ£o Ã© muito importante que as cores da pÃ¡gina tambÃ©m. Por mais que imagine se tem uma paleta de cores. E foi feita por um design. Mas Ã s vezes ela nÃ£o Ã© a melhor paleta para estar utilizando na pÃ¡gina tambÃ©m. Talvez vocÃª tenha que aumentar.
+
+JoÃ£o Pedro Rodrigues: Aumenta um pouquinho aqui. O contraste dela
+
+JoÃ£o Pedro Rodrigues: jÃ¡ Ã© outra coisa. Ã“, jÃ¡ nÃ£o tÃ¡ tÃ£o bom, mas tÃ¡ bom. Pelo menos jÃ¡ dÃ¡ pra jÃ¡. Ã‰ visÃ­vel. EntÃ£o, alguma coisa nesse sentido? A parede de cores. Ela pode se comportar para ela servir a pÃ¡gina tambÃ©m.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ a gente estÃ¡ focando em conversÃ£o e nÃ£o estÃ©tica, nÃ©? NÃ£o vou usar a cor porque Ã© a cor da paleta de cores. Vou usar a cor. Porque Ã© a cor que vai ajudar na leitura do usuÃ¡rio. Mesmo
+
+JoÃ£o Pedro Rodrigues: os tipos de fontes tambÃ©m.
+
+JoÃ£o Pedro Rodrigues: Para achar essas fontes. Eu tenho aqui o Google, fontes que seria a fonte gratuita Eita Google, fontes.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o aqui vocÃªs vÃ£o conseguir utilizar muitas fontes.
+
+JoÃ£o Pedro Rodrigues: Na maioria das vezes, na maioria dos projetos, eu uso Google fontes. Essa aqui, por exemplo, Ã© a fonte da academia, minha fonte que eu uso nos meus.
+
+JoÃ£o Pedro Rodrigues: Na minha identidade visual, mesmo a inter.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ tem vÃ¡rias. Ã“, se vocÃª quiser uma curadoria inter Monteserrat,
+
+JoÃ£o Pedro Rodrigues: sÃ£o as que eu mais uso.
+
+JoÃ£o Pedro Rodrigues: Roboto em alguns projetos, eu jÃ¡ usei. Tem uma muito famosa. Que Ã© essa Poppins aqui, um projeto que Ã© um pouco mais. Ã€s vezes um pouco atÃ© mais
+
+JoÃ£o Pedro Rodrigues: mais moderno, mais descontraÃ­do. Estranha essa fonte aqui.
+
+JoÃ£o Pedro Rodrigues: Mas Ã© uma fonte que.
+
+JoÃ£o Pedro Rodrigues: Que ela tambÃ©m Ã© bem usual. Bm Suns tambÃ©m Ã© uma Ã³tima fonte. EntÃ£o sÃ£o algumas fontes que eu utilizo.
+
+JoÃ£o Pedro Rodrigues: Essas fontes. Elas sÃ£o as sem serifa. EntÃ£o elas nÃ£o tÃªm aquela pontinha e as fontes serifadas tambÃ©m. A gente tem algumas
+
+JoÃ£o Pedro Rodrigues: aqui que daria para ser utilizadas.
+
+JoÃ£o Pedro Rodrigues: Vou colocar aqui. Ã“ Old Style.
+
+JoÃ£o Pedro Rodrigues: Deixa eu pegar aqui essa aqui.
+
+JoÃ£o Pedro Rodrigues: Essa Corman cormorante aqui. Eu jÃ¡ usei alguns projetos.
+
+JoÃ£o Pedro Rodrigues: Tem uma. Mesmo que eu gostei muito. Se eu me engano, Ã© Itx,
+
+JoÃ£o Pedro Rodrigues: eu nÃ£o me recordo o nome dela, mas alguma coisa Tx no final, Ã© uma fonte muito boa tambÃ©m, para.
+
+JoÃ£o Pedro Rodrigues: Para estar utilizando aqui.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ tem vÃ¡rias possibilidades para vocÃª explorar. A curadoria do Google Ã© muito boa. EntÃ£o pode.
+
+JoÃ£o Pedro Rodrigues: Pode ir sem medo. AÃ­ tem as fontes mono e mono tambÃ©m que sÃ£o as fontes mais
+
+JoÃ£o Pedro Rodrigues: mais techs, nÃ©?
+
+JoÃ£o Pedro Rodrigues: O Alan gosta muito dessas fontes. Aqui
+
+JoÃ£o Pedro Rodrigues: estÃ¡ estranha essa pesquisa aqui hoje, mas o
+
+JoÃ£o Pedro Rodrigues: eu acho que Ã© porque estÃ¡ com isso aqui.
+
+JoÃ£o Pedro Rodrigues: Mas tem algumas fontes que elas sÃ£o nesse formato mÃ´nua
+
+JoÃ£o Pedro Rodrigues: em Bourmon. Tem essa fonte um pouco mais
+
+JoÃ£o Pedro Rodrigues: tipo a da Ibm, que Ã© bem famosa.
+
+JoÃ£o Pedro Rodrigues: DaÃ­ tem esse site. Se vocÃª quer investir um pouco mais, aÃ­ a gente tem esse site aqui que Ã© Ã³timo. Pangram,
+
+JoÃ£o Pedro Rodrigues: Pangram, Pangram.
+
+JoÃ£o Pedro Rodrigues: JÃ¡ sÃ£o fontes licenciadas, mesmo que sÃ£o algumas fontes que eu jÃ¡ utilizei muito essa aqui.
+
+JoÃ£o Pedro Rodrigues: Os projetos tambÃ©m. EntÃ£o sÃ£o vÃ¡rias fontes que
+
+JoÃ£o Pedro Rodrigues: tem um valor agregado muito bom. SÃ³ de utilizar essa fonte Ã s vezes jÃ¡ sobe o nÃ­vel do
+
+JoÃ£o Pedro Rodrigues: da aplicaÃ§Ã£o tambÃ©m.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o aconselho tambÃ©m estar olhando esse site aqui. E tem o site. Se eu nÃ£o me engano Ã© fontes ou bifontes,
+
+JoÃ£o Pedro Rodrigues: que Ã© um outro site, tambÃ©m. Muito bom.
+
+JoÃ£o Pedro Rodrigues: Esse site aqui tambÃ©m tem. Ã“timo. NÃ£o, nÃ£o Ã© esse. NÃ£o, obrigado.
+
+JoÃ£o Pedro Rodrigues: Eu vou estar adicionando ali tambÃ©m o nome exato dele. Mas tambÃ©m vocÃª vai conseguir.
+
+JoÃ£o Pedro Rodrigues: EstÃ¡ encontrando muitas fontes para.
+
+JoÃ£o Pedro Rodrigues: Para estar compondo aÃ­.
+
+JoÃ£o Pedro Rodrigues: Estilo visual. Monta o quadra no Pinterest. Aconselho baixar o figma. Eu praticamente crio tudo aqui no figma. Hoje nÃ£o uso tanto mais Photoshop,
+
+JoÃ£o Pedro Rodrigues: outras ferramentas de design muito mais. SÃ³ o Illustrator por causa da vetorizaÃ§Ã£o. Mas o Figma jÃ¡ tem tambÃ©m. Mas quando eu vou criar um sÃ­mbolo, alguma coisa vetorial, tipo uma logo assim. Ã“,
+
+JoÃ£o Pedro Rodrigues: porque lÃ¡ dÃ¡, eu jÃ¡ tenho um processo criativo lÃ¡, nÃ©? Pra criaÃ§Ã£o. EntÃ£o eu uso lÃ¡.
+
+JoÃ£o Pedro Rodrigues: Mas o Figma Ã© muito bom para tudo para fazer esses protÃ³tipos. Esses esquemas,
+
+JoÃ£o Pedro Rodrigues: eu faÃ§o arte aqui. FaÃ§o tudo aqui.
+
+JoÃ£o Pedro Rodrigues: E daÃ­? A gente
+
+JoÃ£o Pedro Rodrigues: tem esses padrÃµes. EntÃ£o Ã© interessante adicionar o Adriano tambÃ©m colocou aqui o clarit tem o Hotjar tambÃ©m. Se vocÃª quer uma pesquisa muito aprofundada para entender o comportamento do usuÃ¡rio dentro da pÃ¡gina,
+
+JoÃ£o Pedro Rodrigues: vocÃª pode utilizar ele atÃ© para entender quais sÃ£o os principais elementos. O que vocÃª precisa trocar.
+
+JoÃ£o Pedro Rodrigues: E esses aqui sÃ£o as principais formas que o usuÃ¡rio navega. EntÃ£o, por isso que eu vou Ã s vezes concentrando alguns elementos ali
+
+JoÃ£o Pedro Rodrigues: nesses espaÃ§os, para poder compor isso.
+
+JoÃ£o Pedro Rodrigues: O Grid. Tudo isso aqui vai estar na Skill para vocÃªs estarem utilizando que sÃ£o os
+
+JoÃ£o Pedro Rodrigues: os grades de oito pontos.
+
+JoÃ£o Pedro Rodrigues: E aqui sÃ£o as
+
+JoÃ£o Pedro Rodrigues: as referÃªncias que eu vou estar passando para vocÃªs. EntÃ£o, se ficou alguma dÃºvida, tambÃ©m vamos
+
+JoÃ£o Pedro Rodrigues: jÃ¡ falar sobre elas agora, para a gente finalizar.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Bora Bora, pessoal. Puta vida, hein? TrÃªs horinhas aÃ­ jÃ¡ de.
+
+JoÃ£o Pedro Rodrigues: Ã‰ curto.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Virando trÃªs horinhas, hein?
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Esse Ã© o Jp. Gente, Ã© o artista.
+
+JoÃ£o Pedro Rodrigues: Muito conteÃºdo.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Matheus. Vai lÃ¡, Matheus.
+
+Matheus Oliveira: Boa noite.
+
+Matheus Oliveira: E aÃ­?
+
+Matheus Oliveira: TÃ¡ dando pra me ouvir? Tranquilo.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Sim, sim.
+
+JoÃ£o Pedro Rodrigues: Para o.
+
+Matheus Oliveira: Ã“timo. Bom, eu nÃ£o sou bom em design. E eu estava mais observando tudo aqui e anotando Ã³bvio. E me veio uma dÃºvida.
+
+Matheus Oliveira: Eu aqui organizando a minha cabeÃ§a. Achei que seria uma boa ideia para praticar. O que vocÃª trouxe.
+
+Matheus Oliveira: Fazer isso com o Claudio do lado. E, ao mesmo tempo, eu pensei, alguma parte desse seu processo criativo de junÃ§Ã£o das
+
+Matheus Oliveira: dos elementos das micro interaÃ§Ãµes ou a composiÃ§Ã£o de como vai ser a
+
+Matheus Oliveira: o design em si? VocÃª faz isso pelo Cloud design. E se sim, o que vocÃª prefere fazer lÃ¡ o que nÃ£o prefere. Como que vocÃª faz esse critÃ©rio de decisÃ£o
+
+Matheus Oliveira: para eu poder, de alguma forma, mimetizar e aprender a usar as tÃ©cnicas que vocÃª trouxe.
+
+JoÃ£o Pedro Rodrigues: Boa. EntÃ£o, para aprendizado? Acredito que sim. Funciona muito. O Cloud Design ali. Acredito que Ã© o mais evoluÃ­do para se fazer isso. Eu nÃ£o uso o Cloud design
+
+JoÃ£o Pedro Rodrigues: porque eu jÃ¡ tenho essa familiaridade. Eu jÃ¡ faÃ§o direto, mesmo. E eu consigo jÃ¡ ditar exatamente a micro interaÃ§Ã£o que eu quero fazer, mas como um teste, atÃ© para nÃ£o, Ã s vezes nÃ£o ser um retrabalho, fazendo vÃ¡rias e vÃ¡rias vezes. Ã‰ interessante,
+
+JoÃ£o Pedro Rodrigues: Sim, utilizar ali o Cloud Design tem o Stitch tambÃ©m, para vocÃª ter uma referÃªncia visual mesmo do que seria essa composiÃ§Ã£o?
+
+JoÃ£o Pedro Rodrigues: Respondi sua pergunta?
+
+Matheus Oliveira: Respondeu: Sim, muito obrigado.
+
+JoÃ£o Pedro Rodrigues: Imagina mais alguÃ©m
+
+JoÃ£o Pedro Rodrigues: Ã© o Gastom.
+
+JoÃ£o Pedro Rodrigues: Como faÃ§o para levar uma funcionalidade escolhida no vinte e um,
+
+JoÃ£o Pedro Rodrigues: por exemplo, para o Cloud. EntÃ£o aqui no deixa eu pegar aqui.
+
+JoÃ£o Pedro Rodrigues: Ele funciona como uma biblioteca, nÃ©? E aÃ­ vocÃª vai ter que baixar essa biblioteca.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o, por exemplo, eu peguei esse aqui, nÃ©?
+
+JoÃ£o Pedro Rodrigues: E aÃ­ ele tem essa opÃ§Ã£o de copiar. Pronto de copiar o cÃ³digo
+
+JoÃ£o Pedro Rodrigues: e o cÃ³digo Iademo. EntÃ£o Ã© vocÃª pegar isso aqui e adicionar lÃ¡ no caso.
+
+JoÃ£o Pedro Rodrigues: Por exemplo, essa outra aqui. Ã“,
+
+JoÃ£o Pedro Rodrigues: entÃ£o aqui jÃ¡ vem a parte toda de instalaÃ§Ã£o que ele mostra.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o tem como vocÃª instalar de forma anual. Tem como vocÃª instalar de forma do Sli. SÃ³ vocÃª jogar aqui. Ele bate essa biblioteca
+
+JoÃ£o Pedro Rodrigues: e ele vai adicionar lÃ¡ para vocÃª. DaÃ­. A partir disso, vocÃª pega o elemento que vocÃª quer. O nome dele aqui e pede ele para poder fazer. Mas tem toda a instalaÃ§Ã£o, assim mostrando como. Que Ã© no cloud, como que Ã©
+
+JoÃ£o Pedro Rodrigues: no Vs. Code esse aqui. Eu nÃ£o utilizo tanto. Eu nÃ£o me recordo. Mas se eu nÃ£o me engano, Ã© assim mesmo. Ã‰ sÃ³ pegar isso aqui e adicionar lÃ¡ que ele vai.
+
+JoÃ£o Pedro Rodrigues: Ele vai pegar o cÃ³digo beleza.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Boa no chat aqui. Eu jÃ¡ olhei. Eu acho que nÃ£o ficou nada.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Nada sem responder aÃ­.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: E aÃ­?
+
+PedagÃ³gico Academia LendÃ¡r[IA]: EntÃ£o, se tiver alguÃ©m aÃ­ a mais levantar a mÃ£o,
+
+PedagÃ³gico Academia LendÃ¡r[IA]: vou mandar aqui.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: E aÃ­ muito massa. Jp.
+
+JoÃ£o Pedro Rodrigues: Espero que tenha contribuÃ­do com vocÃªs tambÃ©m. Ã‰ muito conteÃºdo, nÃ©? AtÃ© eu conversando com o Igor hoje. Ã‰ um conteÃºdo que tem vÃ¡rias variÃ¡veis, nÃ©?
+
+JoÃ£o Pedro Rodrigues: E Ã s vezes teria que ser uma jornada, Ã s vezes comeÃ§ando da cÃ³pia da parte de identidade. AÃ­, depois dessa parte que eu foquei muito nos princÃ­pios. Porque se eu fosse ensinar mesmo a criar,
+
+JoÃ£o Pedro Rodrigues: sÃ³ isso, seria uma aula. Se fosse explicar cada elemento ali. DÃ¡ para se fazer uma aula. DÃ¡ para emergir,
+
+JoÃ£o Pedro Rodrigues: mas espero ter ajudado vocÃªs aÃ­ a clarear
+
+JoÃ£o Pedro Rodrigues: principalmente as possibilidades que a gente tem, nÃ©? E trazer esse lado do design tambÃ©m,
+
+JoÃ£o Pedro Rodrigues: de como que funciona esse lado. Para vocÃªs terem essa consciÃªncia, porque, a partir do momento que a gente tem a consciÃªncia
+
+JoÃ£o Pedro Rodrigues: que nem eu falo. Ferramenta pouca, importa se vocÃª. Eu jÃ¡ tive bons resultados fazendo em vÃ¡rias outras ias. EntÃ£o, Kulsor, o lovable e tudo mais. Hoje eu utilizo o cloud Code mesmo. Mas porque eu segui esses princÃ­pios. Eu sei.
+
+JoÃ£o Pedro Rodrigues: Ã‰ como se eu fosse o diretor da Ia. Eu sei dirigir muito bem a Ia. Para fazer o que eu quero fazer nesse lado do design. Eu tenho muito a aprender em outros lados
+
+JoÃ£o Pedro Rodrigues: dessa conduÃ§Ã£o, mas o design Ã© algo que eu domino muito bem. E aÃ­ nÃ£o
+
+JoÃ£o Pedro Rodrigues: tem ferramentas que sÃ£o mais eficientes que outras. E por isso eu utilizo o Cloud Code, que, para mim Ã© a mais eficiente. Mas com esses fundamentos, aÃ­ vocÃªs conseguem estar utilizando no cÃ³clex antigravity. O site da Academia LendÃ¡ria. Eu fiz no Anti Gravity. Aquele lÃ¡ que eu mostrei nem foi no Cloud Code.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o
+
+JoÃ£o Pedro Rodrigues: a ferramenta estÃ¡ aÃ­ para ajudar e facilitar a nossa vida. Mas eu acredito que o conceito por trÃ¡s ali Ã© o que vai fazer toda a diferenÃ§a no resultado final de vocÃªs. Beleza.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: NÃ£o Ã© isso o fato de vocÃª. Jp: mostrar isso, daÃ­
+
+PedagÃ³gico Academia LendÃ¡r[IA]: trazer. Olha, por exemplo, o site da Academia. Foi assim que eu fiz foi aqui, pegando essa referÃªncia, fazendo tal coisa. Essa tua visÃ£o de artista, trazer para a gente que
+
+PedagÃ³gico Academia LendÃ¡r[IA]: estÃ¡ usando o ia. Mas espera aÃ­. Por onde? Como quem faz de verdade quem tem experiÃªncia, como Ã© que estÃ¡ vivendo isso hoje? Todos aqueles pontos que a gente refletiu ali. E aÃ­ revolucionou a criaÃ§Ã£o de sites. NÃ£o precisa de mais ser humano para fazer. E a gente traz agora para todo esse viÃ©s artÃ­stico da coisa que traz para a gente um aumento de consciÃªncia.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: NÃ£o sei se a FranÃ§a aÃ­ ou Ã©rica? Rafael, tem mais alguma coisa aÃ­ para acrescentar? AÃ­.
+
+Fran Martins: NÃ£o tÃ¡ pronto.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Finalizando tranquilo.
+
+JoÃ£o Pedro Rodrigues: AtÃ© sÃ³ pegando esse gancho, seu gancho Adriano. Antigamente mesmo eu tinha uma dor muito forte com o
+
+JoÃ£o Pedro Rodrigues: com Wordpress, porque ele era limitado, mas ele me ajudava a fazer as coisas de uma forma eficiente e rÃ¡pida, nÃ©? SÃ³ que Ã s vezes tinha muitas coisas que eu queria fazer a mais
+
+JoÃ£o Pedro Rodrigues: que de repente, eu precisaria contratar um profissional tambÃ©m para me ajudar nisso. EntÃ£o, por exemplo, essa parte de animaÃ§Ã£o mesmo. Ã‰ uma parte complexa de se fazer. Tem pessoas que Ã s vezes sÃ³ fazem essa parte
+
+JoÃ£o Pedro Rodrigues: hoje, a gente tem, atÃ© na parte do vÃ­deo Mountain, design, essas micro interaÃ§Ãµes. Isso para vocÃª acertar Ã s vezes era muito difÃ­cil, sabe? E aÃ­ o projeto. Ã€s vezes ficaria custoso. E hoje, com o potencial que a Ia tem, ou eu consigo criar tambÃ©m muito melhor as coisas, e eu consigo
+
+JoÃ£o Pedro Rodrigues: dar vida Ã s minhas ideias.
+
+JoÃ£o Pedro Rodrigues: E Ã© tudo assim pra usar a Ia. Hoje eu uso de uma forma. Bem, pra mim ainda simplÃ³ria, porque eu converso com ela mesma. Ã‰ uma interaÃ§Ã£o. EntÃ£o eu vou. NÃ£o tem nada tÃ£o tÃ©cnico assim.
+
+JoÃ£o Pedro Rodrigues: SÃ£o coisas bÃ¡sicas que eu mostrei ali, que fazem a diferenÃ§a para vocÃªs serem mais rÃ¡pidos, mas sÃ³ de conversar assim. Ah, eu quero. Imagina um efeito que vocÃª quer e fala para desse jeito. Com que seria esse efeito? De uma forma descritiva? Ela vai chegar nesse ponto. Vai fazer umas duas, trÃªs tentativas ali. Ela vai trazer.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Legal. Ã‰.
+
+JoÃ£o Pedro Rodrigues: E de Conselho. AÃ­ hÃ¡ realmente como uma ferramenta, mas tambÃ©m fazendo coisas que
+
+JoÃ£o Pedro Rodrigues: um profissional muito, muito, com muita experiÃªncia faria, mas tambÃ©m gravaria muito, muito tempo. EntÃ£o Ã© o potencial que a gente tem aÃ­ nas mÃ£os hoje.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Legal.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Para finalizar. Jp: O pessoal estÃ¡ falando ali ainda da dificuldade da questÃ£o de precificar.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: EntÃ£o, trata como se fosse uma conversa de boteco. Cheguei ali e falei: Jp, preciso fazer um site para um cara.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Bom primeiro. Quem Ã© esse carro? Que tipo de empresa. Que tipo de negÃ³cio? Tamanho do negÃ³cio.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Mas se vocÃª puder compartilhar aÃ­
+
+PedagÃ³gico Academia LendÃ¡r[IA]: uma questÃ£o numÃ©rica. DimensÃµes. Como estÃ¡ esse mercado hoje. A gente sabe que um cara fazendo.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Eu lembro que uma vez,
+
+PedagÃ³gico Academia LendÃ¡r[IA]: uma vez nÃ£o faz muito tempo, eu via nos posts de uma plaquinha aqui na minha cidade, em Sorocaba, faÃ§o o seu site por R cinquenta reais.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: E aÃ­ tinha aquela plaquinha lÃ¡.
+
+JoÃ£o Pedro Rodrigues: E aÃ­?
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Agora. E daÃ­? Tem tambÃ©m as agÃªncias, as empresas. Claro que vendem a arte. EntÃ£o, com certeza, a pergunta do pessoal. Ã‰ esse equilÃ­brio
+
+PedagÃ³gico Academia LendÃ¡r[IA]: e esse tato, esse faro comercial de precificaÃ§Ã£o
+
+PedagÃ³gico Academia LendÃ¡r[IA]: dos serviÃ§os de talvez essa coisa mais artÃ­stica das vendages e sites. Vamos falar assim,
+
+PedagÃ³gico Academia LendÃ¡r[IA]: de seriedade dita pessoal ou atÃ© referÃªncia para buscar, procurar ou dar essa dimensÃ£o para eles. AÃ­.
+
+JoÃ£o Pedro Rodrigues: Uma coisa que eu aprendi para
+
+JoÃ£o Pedro Rodrigues: para a vida. Ã€s vezes nÃ£o sÃ³ para isso, nÃ©? Para negociar tudo. VocÃª tem que saber onde seu cliente estÃ¡. E isso dita muito o valor. NÃ£o sei quem jÃ¡ mostrou isso, mas aquele vÃ­deo da garrafa de Ã¡gua. Quanto que vale a garrafa de Ã¡gua no sinal? E quanto que vale a garrafa de Ã¡gua no
+
+JoÃ£o Pedro Rodrigues: no aeroporto? E Ã© a mesma garrafa. Ã‰ a garrafa de Ã¡gua Cristal Ã© a mesma, nÃ©? E aÃ­ a pessoa vai comprar por dois reais. Ou ela vai comprar por R oito,zero. EntÃ£o isso dita muito. Assim a
+
+JoÃ£o Pedro Rodrigues: de como vocÃª vai conseguir cobrar tambÃ©m o valor que vocÃª deseja. Isso para qualquer produto. Ã‰ vocÃª saber onde que esse cliente que tem esse potencial de pagar. O que vocÃª quer? Ele estÃ¡.
+
+JoÃ£o Pedro Rodrigues: Isso faz uma baita diferenÃ§a. Baseado nisso, eu procuro precificar bem essa.
+
+JoÃ£o Pedro Rodrigues: Esse meu trabalho,
+
+JoÃ£o Pedro Rodrigues: e atÃ© um trabalho, Ã s vezes atÃ© interno, de vocÃª reconhecer e valorizar o seu trabalho tambÃ©m, porque eu posso fazer tambÃ©m o mesmo trabalho. E posso cobrar valores diferentes. E eu sei que tem um potencial de pÃºblico que pode pagar isso. EntÃ£o vÃ¡ atrÃ¡s desse pÃºblico.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ a gente vai na etapa de posicionamento, que Ã© o que a gente vai ter que
+
+JoÃ£o Pedro Rodrigues: saber como que vocÃª precisa ser reconhecido. Para essa pessoa que vocÃª quer posicionar.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ esse posicionamento. Eu faÃ§o de uma linha muito,
+
+JoÃ£o Pedro Rodrigues: muito tÃªnue de como que eu vou me comportar como que eu vou estar, que para mim a imagem chega atÃ© primeiro, que Ã© a mensagem. EntÃ£o, para mim, hoje, como que eu fecho contratos,
+
+JoÃ£o Pedro Rodrigues: a principal forma que eu vejo hoje
+
+JoÃ£o Pedro Rodrigues: Ã© estar bem relacionado. EntÃ£o estar em eventos, estar conectado com pessoas que buscam
+
+JoÃ£o Pedro Rodrigues: algo semelhante, que eu estou buscando. EntÃ£o eu sou cristÃ£o, por exemplo. EntÃ£o essa questÃ£o de valores jÃ¡ vai funcionar muito bem, e eu vou em locais que essas pessoas tambÃ©m estÃ£o. EntÃ£o isso ajuda muito,
+
+JoÃ£o Pedro Rodrigues: beleza. VocÃª tÃ¡ no local, entrou nesse local. JÃ¡ conseguiu acessar
+
+JoÃ£o Pedro Rodrigues: de alguma forma ali, como convidado, pagando mesmo porque a gente Ã s vezes tem que pagar acesso para poder acesso a algumas coisas.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ vem esse ponto de conexÃ£o que o Adriano falou,
+
+JoÃ£o Pedro Rodrigues: que eu gosto de gerar ao ponto de, por exemplo, eu sou um cara que eu preciso mostrar
+
+JoÃ£o Pedro Rodrigues: esse lado mais tecnolÃ³gico, que Ã© um pouco mais disruptivo.
+
+JoÃ£o Pedro Rodrigues: E por isso eu preciso Ã s vezes me vestir de uma forma que transmita isso, sÃ³ que isso nÃ£o pode dar um contraste muito grande com a pessoa que eu estou falando.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o, por exemplo, eu posso fechar um site hoje com um advogado. Beleza.
+
+JoÃ£o Pedro Rodrigues: SÃ³ que imagina eu chegando de terno.
+
+JoÃ£o Pedro Rodrigues: NÃ£o faz sentido. O cara nÃ£o faz sentido. Um web designer vestir um terno na cabeÃ§a do advogado. O advogado faz
+
+JoÃ£o Pedro Rodrigues: nÃ£o Ã© distoante. SÃ³ que como que eu posso vestir de uma forma que seja sofisticada para chegar bem nesse lugar e mostrar que eu sou tambÃ©m disruptivo. EntÃ£o Ã© uma coisa que eu olho muito,
+
+JoÃ£o Pedro Rodrigues: sei lÃ¡, estou com a camisa agora posso vestir uma camisa de gola alta? Posso usar? NÃ£o preciso usar um blazer. Posso usar um terno? Sim, na verdade, um blazer, nÃ£o um terno jÃ¡ vai trazer algo um pouco mais disruptivo ali. E eu vou estar conversando visualmente com essa pessoa.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o, se eu chegar, tipo com a roupa. Muito nada a ver Ã© ruim. Mas se eu chegar tambÃ©m com a roupa que nÃ£o tem,
+
+JoÃ£o Pedro Rodrigues: que Ã s vezes Ã© muito parecida com ele, parecendo que ele estÃ¡ falando com uma pessoa que Ã© um advogado tambÃ©m. E ele nÃ£o quer fazer negÃ³cio com advogado ele estÃ¡ precisando de um site. EntÃ£o tem esses pontos, nÃ©? E aÃ­ a familiaridade comeÃ§a. EntÃ£o Ã© a mesma coisa. Eu estou num jogo de futebol. Quero me conectar ali. Sei que tem umas pessoas
+
+JoÃ£o Pedro Rodrigues: influentes naquele sentido.
+
+JoÃ£o Pedro Rodrigues: Ã€s vezes eu olho muito bem o local assim. E vejo como que essas pessoas se vestem. E eu vou nessa mesma linha. Mas com a minha identidade tambÃ©m, nÃ©? Identidade disruptiva e tudo mais ali.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o
+
+JoÃ£o Pedro Rodrigues: vai muito disso, tanto que essas coisas sÃ£o tÃ£o importantes que eu, por exemplo, troquei o Ã³culos que eu nÃ£o quero parecer um nerd. EntÃ£o jÃ¡ Ã© um cara tipo pega o Steve Jobs, que Ã© mais futurista. Ele usa um Ã³culos assim.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o tudo isso Ã s vezes comunica. Sabe, Ã© interessante buscar esses detalhes tambÃ©m, e aÃ­ a pessoa jÃ¡ tem essa certa abertura, porque vocÃª parece com ela. E aÃ­ vocÃª tem que entender de comunicaÃ§Ã£o, nÃ©? Conversar a mesma lÃ­ngua dessa pessoa. EntÃ£o chegar lÃ¡ com advogado, por exemplo.
+
+JoÃ£o Pedro Rodrigues: E aÃ­, mano? TÃ¡ ligado. Tudo bem com vocÃª?
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Ã‰ que.
+
+JoÃ£o Pedro Rodrigues: Cara e aÃ­, pegando sua mÃ£o e sai. NÃ£o Ã© o linguajar, deles conversar assim, nÃ©? EntÃ£o vai muito disso. E Ã s vezes tem uns caras tambÃ©m, que eu sei que tem muita grana.
+
+JoÃ£o Pedro Rodrigues: E que conversa dessa forma. E quer uma coisa no nÃ­vel de arte. Se vocÃª for trabalhar tambÃ©m com artista, imagina um mÃºsico.
+
+JoÃ£o Pedro Rodrigues: Imagina outras pessoas que trabalham assim. Ã€s vezes eles nÃ£o tÃªm um linguajar formal. EntÃ£o Ã© meio que vocÃª ser camaleÃ£o. Sabe, vocÃª tem que estar no local que tem o pÃºblico. VocÃª quer. VocÃª tem que estar com uma vestimenta condizente ali.
+
+JoÃ£o Pedro Rodrigues: E vocÃª tem que estar falando uma lÃ­ngua parecida, porque senÃ£o Ã© o conceito de tribo. Eles vÃ£o te cuspir. VocÃª nÃ£o vai entrar.
+
+JoÃ£o Pedro Rodrigues: Eles vÃ£o te tirar. VocÃª nÃ£o faz parte da tribo.
+
+JoÃ£o Pedro Rodrigues: EntÃ£o tem muito. Isso Ã© essa questÃ£o de posicionamento e postura. E aÃ­, baseado nisso, vocÃª consegue chegar e querendo ou nÃ£o, uma coisa que eu faÃ§o Ã© treinar muito, mesmo.
+
+JoÃ£o Pedro Rodrigues: Ã€s vezes, o discurso Ã s vezes cola. Ã€s vezes nÃ£o cola. Uma Ã©poca mesmo. Eu nÃ£o vendia site. Eu vendia vitrine digital porque tinha uma Ã©poca que todo mundo vendia site.
+
+JoÃ£o Pedro Rodrigues: AÃ­ eu falava: Ah, nÃ£o vendo site, nÃ£o, Ah, nÃ£o. Site, nÃ£o, beleza, site, site. Eu jÃ¡ fiz um dia. Mas isso aqui que eu tenho Ã© totalmente novo e disruptivo.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: EntÃ£o tÃ¡.
+
+JoÃ£o Pedro Rodrigues: AÃ­ tem muito essa questÃ£o. E vocÃª vai trocando. Eu jÃ¡ testei como vitrine. Eu testei como sede digital, que era para vender para o pessoal. Que Ã©
+
+JoÃ£o Pedro Rodrigues: que era do offline? VocÃª nÃ£o tem sua sede. VocÃª nÃ£o tem sua sede fÃ­sica, tenho. EntÃ£o. Mas eu te olhei e vocÃª nÃ£o estÃ¡ no Google, nÃ£o estÃ¡ em lugar nenhum. VocÃª estÃ¡ precisando de uma sede digital, entÃ£o Ã s vezes colou tambÃ©m. EntÃ£o vai muito disso. Sabe,
+
+JoÃ£o Pedro Rodrigues: pra vocÃª ter uma ideia como essas coisas fazem diferenÃ§a. Eu era um pouco apegado, nÃ£o tÃ£o apegado a essas questÃµes de tecnologia, mas para mim faz muito sentido. E aÃ­ eu estava fechando com o cara num evento ali e entregando coisas. Era corretor de imÃ³veis de alto padrÃ£o. Estava a conversa fluindo, beleza.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ eu falei: NÃ£o, beleza me passa seu contato. Imagina uma pessoa que estÃ¡ falando sobre algo disruptivo,
+
+JoÃ£o Pedro Rodrigues: e eu. NÃ£o sou essa pessoa. Tirar foto. NÃ£o me ligo tanto com o celular. EntÃ£o, na Ã©poca, eu tinha um iphone dez, e eu tava
+
+JoÃ£o Pedro Rodrigues: em dois mil e vinte, trÃªs, eu acho ali.
+
+JoÃ£o Pedro Rodrigues: E aÃ­ eu fui e falei: Deixa eu pegar seu contato aqui. AÃ­ eu fui e tirei, tipo, um iphone dez. Ã‰ como se eu tivesse ultrapassado, sabe? EntÃ£o, Ã s vezes, coisas assim
+
+JoÃ£o Pedro Rodrigues: fazem diferenÃ§a. E eu perdi o contrato ali. AÃ­, depois disso, eu comprei um celular novo. EntÃ£o sÃ£o coisas muito tÃªnues. Ã€s vezes que vocÃª tem que prestar atenÃ§Ã£o. E estÃ¡ sempre ligado. E novamente, na minha cabeÃ§a, intencionalidade, tudo que eu faÃ§o. Eu tenho um porquÃª. Se eu estou aqui, eu tenho um. PorquÃª tem um objetivo
+
+JoÃ£o Pedro Rodrigues: por trÃ¡s para estar fazendo, sabe, porque aÃ­ vocÃª vai alÃ§ando voos maiores, nÃ©? E vai aprendendo tambÃ©m. VocÃª vai testar, vai errar e.
+
+JoÃ£o Pedro Rodrigues: E vai seguindo.
+
+JoÃ£o Pedro Rodrigues: Fechou.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: O pessoal estÃ¡
+
+PedagÃ³gico Academia LendÃ¡r[IA]: e Ã© um grande vendedor tambÃ©m. Isso aÃ­. E tem a questÃ£o do Roy tambÃ©m, nÃ©? VocÃª, para cada situaÃ§Ã£o. VocÃª jÃ¡ consegue imaginar o Roy que, por exemplo, uma Landing Page, uma soluÃ§Ã£o vai trazer para aquele cara. EntÃ£o, baseado no Roy. VocÃª tendo essa empatia do negÃ³cio, vocÃª jÃ¡ comeÃ§a tambÃ©m a
+
+PedagÃ³gico Academia LendÃ¡r[IA]: a viabilizar para ele, para a empresa, para a pessoa.
+
+JoÃ£o Pedro Rodrigues: AtÃ© o Pereira Amorim. Mesmo que Ã© o meu cliente lÃ¡, ele Ã© especialista em vendas, nÃ©? Vendas humanizada. Ele me chama de JoÃ£ozinho. Ã” JoÃ£ozinho. Mas Ã© bom que vocÃª nÃ£o precisa vender pra ninguÃ©m
+
+JoÃ£o Pedro Rodrigues: que Ã© a forma que vocÃª apresenta o trabalho. Ele Ã s vezes prÃ³prios se vende. Sabe quem tem essa forma mais agressiva de tipo, quanto? Por exemplo? Se eu fosse vender uma pÃ¡gina. Quanto. Qual Ã© a taxa de conversÃ£o hoje da sua pÃ¡gina?
+
+JoÃ£o Pedro Rodrigues: EstÃ¡ em vinte. Se eu te mostrar uma forma de poder aumentar isso para quarenta. Faz sentido para vocÃª
+
+JoÃ£o Pedro Rodrigues: faz? EntÃ£o, quanto que vocÃª aumentaria mais na sua margem com isso? Ah, faÃ§o vinte mil. EntÃ£o, com quarenta jÃ¡ vai fazer muito mais. FaÃ§a essa conta ali, rÃ¡pido
+
+JoÃ£o Pedro Rodrigues: e aÃ­ jÃ¡ ancora. EntÃ£o, se eu cobrar um pouco abaixo disso
+
+JoÃ£o Pedro Rodrigues: e fazer essa conta no ano. Ele jÃ¡, fecha, mas tambÃ©m tem o outro lado de. Eu comeÃ§o a mostrar case. EntÃ£o eu tenho meus cases empacotados. JÃ¡ vem debaixo do braÃ§o, aqui. Quando eu vou no evento e aÃ­ chegou num certo evento lÃ¡, conectei com o advogado. JÃ¡ pego trÃªs cases
+
+JoÃ£o Pedro Rodrigues: e eu comeÃ§o a primeiro a fazer relacionamento ali com ele, que Ã© conversar, entender. AÃ­ chega sempre num certo momento da conversa que vem. O que vocÃª faz?
+
+JoÃ£o Pedro Rodrigues: VocÃª pensa num.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: NÃ£o sabe.
+
+JoÃ£o Pedro Rodrigues: AÃ­ vocÃª monta o discurso. Ah, trabalho com cria o vitinho e digital. E aÃ­, o que Ã© vitinho digital? E comeÃ§a aÃ­. Mostra a gente fala, eu quero um negÃ³cio desse.
+
+JoÃ£o Pedro Rodrigues: AÃ­ vai.
+
+JoÃ£o Pedro Rodrigues: Passa o.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Suas redes. AÃ­ o pessoal jÃ¡ perguntou aÃ­, e Ã© muito melhor. Quem quer falar com o Jp? Por onde acessa.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Passa suas redes aÃ­.
+
+JoÃ£o Pedro Rodrigues: Eu tÃ´ mais presente agora no Instagram. AtÃ© um convite para vocÃªs tambÃ©m.
+
+JoÃ£o Pedro Rodrigues: TÃ¡ me seguindo atÃ© para me motivar a criar mais conteÃºdo, porque eu sou mais da caverna. Assim faÃ§o mais trabalho no off mesmo.
+
+JoÃ£o Pedro Rodrigues: Mas eu quero estar aprofundando mais nisso, criando mais conteÃºdo nessa linha de design. Ali, meu Instagram Ã© JoÃ£opedro Vsr.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Manda uma inscriÃ§Ã£o. JoÃ£opedro Vsr.
+
+JoÃ£o Pedro Rodrigues: Isso.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: JoÃ£o Pedro Vsr.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Massa Maravilha. Obrigado, JoÃ£o.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Muito.
+
+JoÃ£o Pedro Rodrigues: AgradeÃ§o.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Obrigado.
+
+JoÃ£o Pedro Rodrigues: A oportunidade da Academia LendÃ¡ria.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Mais de trÃªs horas de conteÃºdo. AÃ­, pessoal. Legal, bacana. Mesmo a gente agradece. AÃ­, viu?
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Procurem o JoÃ£o. AÃ­ vamos seguir ele. Vamos dar uma forÃ§a. NÃ£o chegou aqui no chat. O seu Insta. Ah, chegou. NÃ£o.
+
+JoÃ£o Pedro Rodrigues: Entendeu?
+
+PedagÃ³gico Academia LendÃ¡r[IA]: NÃ£o, nÃ£o!
+
+PedagÃ³gico Academia LendÃ¡r[IA]: JoÃ£o, JoÃ£o, Pedro.
+
+JoÃ£o Pedro Rodrigues: Muito bom dia.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Ver essa ideia.
+
+JoÃ£o Pedro Rodrigues: Eu acho que eu respondi direto pro Marcelo.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: JoÃ£o Pedro. Ã‰ isso aÃ­ que eu anotei. AÃ­.
+
+JoÃ£o Pedro Rodrigues: Ã‰ isso. AÃ­ mesmo.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Ah, legal. Vamos dar uma forÃ§a para o JoÃ£o. EntÃ£o vamos todo mundo pedir conteÃºdo.
+
+Fran Martins: VÃ¡rios os eventos aqui da academia,
+
+Fran Martins: os Ã³culos, inclusive ele escolheu, cara, quantos Ã³culos esse ser humano ficou olhando. Ele olhava cada detalhe, cada coisa, gente, vocÃªs nÃ£o tÃªm ideia. Esses Ã³culos amarelos aÃ­, vocÃªs acham que Ã© simples, Jp: foi olhando cada detalhe, cada um, cada modelo.
+
+JoÃ£o Pedro Rodrigues: Foi em cada lugar lÃ¡ em SÃ£o Paulo, para achar essas coisas.
+
+JoÃ£o Pedro Rodrigues: E.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: A gente.
+
+Fran Martins: O Feldman mandou uns brindes pra um pessoal aÃ­ que ganhou no desafio. Aqueles brindes eram
+
+Fran Martins: detalhadamente escolhido. Nossa Senhora pensa num cara que Ã© excepcional e nasceu para isso. VocÃª vÃª que ele brilhava o olho fazendo isso foi nossa, que coisa chata ele tava lÃ¡ naquela paciÃªncia que vocÃªs viram aquilo. A aula toda Ã© sempre assim.
+
+JoÃ£o Pedro Rodrigues: E aÃ­?
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Agora vai chover no seu Instagram lÃ¡. Jp, analisa meu site.
+
+JoÃ£o Pedro Rodrigues: Acho.
+
+Fran Martins: Oh, isso aÃ­ dÃ¡ bom, hein.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Vende esse serviÃ§o, cara. Vende aÃ­ um snowboarder wall ticket aÃ­ de vocÃª. Na verdade.
+
+Fran Martins: Fazer um diagnÃ³stico do site, e aÃ­ depois jÃ¡ parte uma mentoria ou para uma implementaÃ§Ã£o.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Nossa!
+
+Fran Martins: JÃ¡ fiz o funil pra vocÃª. Viu?
+
+JoÃ£o Pedro Rodrigues: E aÃ­?
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Legal.
+
+JoÃ£o Pedro Rodrigues: Ã‰ o.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Beleza, gente. Um abraÃ§o aÃ­. Boa noite a todos. AÃ­ foi muito legal.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: AtÃ© a prÃ³xima aÃ­, gente maravilha! ObrigadÃ£o, Jp.
+
+JoÃ£o Pedro Rodrigues: AbraÃ§o. Boa noite. Com.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Valeu, valeu, valeu. AbraÃ§o para todos aÃ­.
+
+PedagÃ³gico Academia LendÃ¡r[IA]: Bom resto de noite de quinta feira.

@@ -1,0 +1,92 @@
+Aula 5 - Cohort Mkt
+
+Visão Geral
+
+Conduzido por: Rafael Costa. Participantes: Roberto Santos, Leonardo Damaceno, Leandro Gomes Soares, Renata Benetti, Harrison Leal, Matheus Oliveira, Rodrigo Conceição, André Mello, Glauco Freitas. Sessão extra de ~6h — demo completa do Marketing Studio ao vivo: atualização do repositório, novos comandos para Edge Creative Factory, subida de campanha via API Meta e organização de projetos em camadas.
+
+Atualização do repositório
+Novos commits subidos: Skills de tráfego completas adicionadas ao mapa visual (faltavam da Aula 03); comandos novos inseridos na Edge Creative Factory; Marketing Studio sendo migrado para repositório separado (não misturar com o restante — instalação via npm install próprio)
+
+Mapa visual de Skills (build): visualização navegável mostrando qual Skill alimenta qual outra, pré-requisitos e artefatos gerados por cada uma. Meramente didático — não precisa estar aberto para rodar; serve como guia de sequência e diagnóstico de etapa. Ao clicar numa Skill: ver o que ela depende, o que gera e o artefato esperado. Leonardo observou: também indica status (concluído/pendente) ao sincronizar
+
+Comandos disponíveis em português via aliases — não precisa memorizar em inglês
+
+Edge Creative Factory — novos comandos ao vivo
+Estrutura de arquétipos (demo):
+
+Arquétipos padrão: Editorial, Dark, Light, Clean, Personal, Church. Cada um tem um ID em inglês + Label personalizável
+
+Listar: catálogo list arquétipos — exibe todos os arquétipos disponíveis
+
+Criar arquétipo a partir de imagem: arrastar referência (Pinterest, print do Instagram) direto no terminal → cria um novo arquétipo com as regras visuais daquela referência. Integrado ao Brand Pack da marca
+
+Variações internas de arquétipo: mesmo estilo visual, materiais diferentes (ex.: dobradora em papel, metal, 3D) — não são novos arquétipos, são variações
+
+Gate de qualidade (percentual de cor): regra que limita, por exemplo, o dourado a máximo 8-18% da imagem — garante que nenhum criativo saia sem passar pelo critério de contraste/branding. Criativos reprovados não vão para a pasta final
+
+Outros comandos: persona, brand pack, hooks, cenas, variação, adicionar imagem de referência — todos com alias em português
+
+Composição determinística:
+
+GPT Image 2 gera o fundo/imagem base → script Python de composição posiciona o texto, logo e botão com cálculo exato de pixels → exporta PNG. Vantagem sobre difusão pura: posicionamento exato (logo sempre no mesmo lugar, espaçamento de linhas consistente)
+
+Roberto Santos observou: botão "Saiba mais" nos Stories é adicionado pela Meta no anúncio, não pelo criativo — se aparecer no criativo, é ajuste de arquétipo
+
+Skills de tráfego — sequência ao vivo
+Zelador (Skill de pré-voo):
+
+Audita a conta de anúncios antes de qualquer campanha: token válido, Business Manager ativo, conta de anúncios ativa, pagamento configurado
+
+Dois modos: manual (guia o usuário pela interface) e direto (faz tudo via API)
+
+Itens que exigem confirmação via navegador são sinalizados; o resto é executado automaticamente
+
+Estruturador de campanha:
+
+Sugere estrutura completa com base no objetivo (frio/morno/quente), orçamento e produto. Vai sugerindo interesses específicos com IDs via API (não "chuta" — busca o mais próximo do que foi solicitado)
+
+Exemplo ao vivo: campanha de R$30/dia para 7 dias, objetivo de cadastro → estrutura gerada com interesses, públicos e configurações
+
+Leitor de métricas e diagnóstico:
+
+Extrai dados de campanhas ativas → faz diagnóstico e sugere otimizações (novos criativos, atualização de públicos, fadiga de criativo etc.)
+
+Para campanhas pausadas: pode analisar períodos históricos. O período de análise varia com o volume de investimento — empresa de R$300/dia precisa de muito mais dias para comprar os mesmos dados que uma de R$3.000/dia. Sempre perguntar ao agente o período adequado para o cenário específico
+
+Organização de projetos em camadas (Renata Benetti)
+Estrutura recomendada (hierarquia):
+
+Layer 1 — DNA: identidade, missão, visão, valores, manifesto. Imutável; raramente muda
+
+Layer 2 — Estratégico: ICP, unidades de negócio, decisões estratégicas, governança, time
+
+Layer 3 — Tático: branding, cultura, design, processos
+
+Layer 4 — Produto: offerbook, currículo, mapeamento de produto
+
+Layer 5 — Operacional: campanhas, conteúdos, ferramentas de marketing
+
+Regra do projeto: mudar de avatar = criar novo projeto. O ICP é a raiz de onde tudo deriva; misturar avatares diferentes numa mesma base contamina os resultados das Skills de copy e criativos
+
+Renata (agência — campanha política): avatar de jingle/podcast político é completamente diferente dos demais serviços. Rafael orientou: criar projeto separado e adicionar formatos específicos para peças de campanha (banners físicos, santinho, posts de Facebook) via comandos de arquétipo
+
+Permissões de conta (Harrison + Renata + Leandro)
+Harrison (gestão de conta de cliente): com as permissões corretas no Business Manager do cliente, dá para usar a mesma Skill para agendamento de posts (além de campanhas). Pedir ao cliente para liberar tudo de uma vez — mais fácil que pedir por partes. Em casos extremos, pedir acesso à conta inteira e depois pedir para trocar a senha após configurar
+
+Renata (token expirado): não precisa criar novo System User se já existe um — usar o mesmo, ir em Aplicativos → Gerar Token → colocar "nunca" para expiração → selecionar todas as permissões. Token vai no .env (aceita tanto META_TOKEN quanto ACCESS_TOKEN)
+
+Leandro (conta limitada por excesso de requisições): Rafael explicou que o rate limit da API Meta é por minuto, não permanente. A Skill já sobe por etapas para respeitar os limites. Se um campo do payload está errado (ex.: faltando o CNPJ do pagador), o erro vai ocorrer toda vez até corrigir o payload padrão
+
+Appify (custo): Rafael confirma que é a melhor relação custo-benefício para scraping; Leandro compartilhou dica: usar apenas atores com 5 estrelas e pagos por uso (evitar atores caros). Com $50 de crédito, deu para raspar ~20 clientes
+
+Alternativas gratuitas ao Appify
+FT5 (GitHub — Twitter bookmarks): salva todos os bookmarks do X numa cron diária, só precisa estar logado no navegador. Rafael vai subir também o doft5
+
+Last Turn Days Skills: coleta conteúdo de Reddit, Google e outras fontes sem Appify. Repositório disponível para download
+
+Marketing Studio — status
+Integração completa entre terminal e painel visual: tudo que é gerado no terminal sincroniza no Marketing Studio (pasta final, legendas, arquétipos, personas, hooks)
+
+Ads Studio e Edge Studio unificados em Marketing Studio — repositório separado, instalação própria. Rafael vai subir quando o build terminar e mandar o link via WhatsApp (via agente — não é ele pessoalmente)
+
+Roberto Santos: já usou em produção desde sábado — custo por lead caindo desde ontem. "Funcionou"

@@ -1,0 +1,115 @@
+Aula 4 - Visão Geral
+
+Guia do Aluno
+https://files.curseduca.com/33272a5e-fcd1-4dc6-aabb-b738c3f51d43/f6b4b1a8.html
+
+
+
+Conduzido por: Aula ministrada por: Rafael Costa. Participantes: Harrison Leal, Leonardo Damaceno, Coronel Amaro, Matheus Oliveira, Roberto Santos, Rodrigo Conceição, Norma David, Flávio Júnior, Nelson Rodrigues (Angola). Aula longa (~4h) de execução ao vivo — foco em fundamentos de tráfego pago, Squad de agentes para Meta Ads e fábrica de criativos com IA.
+
+Filosofia da aula — fundamentos sobre ferramentas
+Premissa do Rafael: o Co-Host foi construído para que os alunos entendam o suficiente para resolver problemas novos, não só para instalar Skills prontas. Se surgir um desafio diferente, a pessoa tem condição de resolver — sem depender de um "comandinho" que não entende
+
+Foco no Meta (80/20): aula concentrada na Meta (Facebook/Instagram) por ser a plataforma mais usada pela turma. Os conceitos são os mesmos em qualquer plataforma — o que muda é o formato e os requisitos de criativos. Skills já são adaptáveis para Google, LinkedIn etc.
+
+Trajetória do Rafael: abriu agência de marketing digital em 2009, coproduz desde 2018 — experiência prática como base de tudo que foi construído
+
+Arquitetura geral do sistema de tráfego com IA
+O sistema é composto por etapas sequenciais integradas — cada etapa alimenta a seguinte com contexto:
+
+1. Viabilidade:
+
+Antes de qualquer campanha, o agente analisa: ticket, margem, verba disponível, CAC tolerável e ROI esperado
+
+Se o cenário for inviável, o sistema bloqueia o avanço — não deixa seguir para estrutura/briefing com uma oferta que não fecha matematicamente
+
+Dois ajustes simples (ex.: preço + margem) podem mudar completamente o cenário de inviável para viável
+
+Alerta: sem essa etapa, é possível rodar campanhas por semanas gastando dinheiro numa oferta que nunca será lucrativa
+
+2. Funil:
+
+Após viabilidade confirmada, o sistema sugere o tipo de funil adequado ao contexto (temperatura do público, objetivo da campanha, tipo de produto)
+
+Temperaturas: público frio (não me conhece) → estratégias de consciência; público morno → consideração; público quente → conversão direta
+
+Tipos de campanha: venda direta, lead magnet, venda consultiva (agendamento de reunião), funil de R$1 etc.
+
+3. Estrutura da campanha:
+
+O agente gera a estrutura sugerida: número de conjuntos de anúncio, número de criativos por conjunto, distribuição de verba
+
+Fase de teste: menos de 5 ângulos; fase de escala: expandir os que funcionam. Recomendação: nunca menos de 3 ângulos e nunca mais de 5 no início — dar amostragem suficiente para decidir o que escalar
+
+Estrutura muda conforme objetivo: campanha de teste vs. escala vs. funil — o sistema já vem pré-configurado para cada cenário
+
+4. Ângulos de criativo:
+
+Ângulo = perspectiva de abordagem da mesma mensagem (problema, desejo, objeção, prova social, urgência etc.)
+
+Tom de voz: treinado com transcrições e posts existentes da marca — o agente aprende a escrever como o especialista. Arquivos de vídeos/aulas são a melhor fonte para capturar o tom real
+
+Brand Pack: visual da empresa (cores, logo, tipografia) usado para garantir que os criativos tenham a cara da marca
+
+5. Hooks:
+
+O impacto inicial que vai parar o scroll nos 3 primeiros segundos
+
+Gerados com base no ICP + ângulos + tom de voz. Exemplos ao vivo: "Pare de consumir e começa a executar", "Você não precisa de mais aulas, precisa de campanhas no ar"
+
+O aluno aprova ou recusa cada hook antes de avançar para os criativos
+
+6. Fábrica de criativos (Edge Creative Factory):
+
+Conceito central: criativos precisam parecer diferentes — não basta serem diferentes. Se todos têm o mesmo rosto, fundo e posição de texto, o algoritmo aprende que é "o mesmo anúncio" e para de entregar
+
+Contraste em todos os ângulos: variação de cenário, ângulo de câmera, estilo visual, posição do texto, paleta — "se você tem 150 criativos todos iguais, o algoritmo os trata como 1"
+
+Fluxo: referência visual → arquétipo → geração → validação (aprova/recusa) → pasta final
+
+Arquétipos visuais: estilos predefinidos (Dark, Light, Editorial, etc.) — o aluno pode criar novos arrastando uma imagem de referência e pedindo ao agente para criar um novo arquétipo
+
+Saída: 15 imagens de feed (quadrado 1:1), 15 de Stories (9:16), arquivo .md com legendas vinculadas a cada criativo, prontos para subir
+
+Prompt negativo automático: o sistema bloqueia cores que fogem da identidade da marca antes de salvar na pasta final
+
+7. Integração Meta (CLI > MCP):
+
+Preferência pelo CLI oficial da Meta sobre o MCP — o CLI não carrega na janela de contexto, só é acionado quando usado. Menos consumo de tokens, mais performance
+
+Autenticação: via token do app aprovado na Meta — o mesmo processo do PS anterior (criar app, submeter vídeos de aprovação, pegar o token)
+
+O agente acessa a conta via CLI, puxa dados e executa ações diretamente pelo terminal — sem precisar abrir o gerenciador de anúncios
+
+Versionamento da API Meta: Rafael recomenda pegar a versão do meio (não a mais nova, não a mais antiga) — demora para ser descontinuada. Agente de monitoramento com dois crons: um para detectar novas versões, outro para detectar descontinuação da atual
+
+8. Painel de monitoramento:
+
+Busca dados da Meta uma vez por dia (ex.: às 7h, período fechado de ontem) → grava no banco de dados local → visualizações buscam no banco, não na Meta diretamente
+
+Benefício: não depende de estabilidade da Meta para visualizar histórico; requisições mínimas; dados históricos preservados
+
+Frequência de otimização proporcional à verba: R$300/mês → não precisa olhar mais de uma vez por dia; R$30.000/mês → monitoramento mais frequente e granular
+
+Interface vs. terminal: a interface do painel é para visualização de dados e tomada de decisão — não é necessária para executar as ações. Aprovações, recusas e comandos vão direto pelo terminal
+
+Pipeline de Live/YouTube (bônus — caso real do Rafael)
+Demonstração de um pipeline completo de produção de conteúdo semanal:
+
+Ideias de temas → Deep Research → roteiro → slides → thumbnail + título/descrição → agendamento → cópias de avisos (WhatsApp + e-mail) → após a live: download + transcrição → Drive → alimenta base de conhecimento dos agentes
+
+Thumbnail: mesmo processo da fábrica de criativos — referência visual, arquétipo, variações contrastantes, stop scrolling
+
+Marketing Studio (desenvolvimento em tempo real)
+Rafael demonstrou ao vivo o Marketing Studio — sistema em desenvolvimento que integra tudo (viabilidade, jornada, briefing, criativos, estados das etapas) em um único painel de projeto, com visão completa do funil de campanha
+
+Ainda não estava 100% pronto na data da aula — Rafael subiu a estrutura no repositório ao longo da sessão. Possível "parte 2" da aula para quando estiver completo
+
+Boas práticas consolidadas
+Dois terminais em paralelo: um rodando as Skills, outro com o Claude consultando a documentação e respondendo dúvidas sobre o que está acontecendo
+
+Adaptar Skills existentes: pegar a Edge Creative Factory e adaptar para Thumbnails, vídeos, carrosséis — o fluxo é o mesmo, só muda o output. Exemplo ao vivo: Rafael pediu ao Claude para guiar o processo de criar um "Thumb Factory" a partir da estrutura existente
+
+Skills se atualizam via GitHub: sempre fazer git pull após atualizações anunciadas. A co-host (via Fran) fez atualizações no repositório durante a semana — conferir o último commit antes de rodar
+
+Personalização é o diferencial: o sistema genérico já funciona bem, mas os resultados sobem exponencialmente quando alimentado com o tom de voz e o visual corretos da marca

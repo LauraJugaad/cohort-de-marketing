@@ -1,0 +1,156 @@
+Aula 5 - Cohort Mkt
+
+Chat da aula
+
+00:08:53	Igor Rover:	Boa Tarde Pessoal, vamos aguardar um pouco o Rafael chegar.
+00:15:54	Nelson Rodrigues:	OlÃ¡, estou transcrevendo esta chamada com minha extensÃ£o Tactiq AI. https://tactiq.io/r/transcribing
+00:24:33	Marcello Junqueira:	OlÃ¡, estou transcrevendo esta chamada com minha extensÃ£o Tactiq AI. https://tactiq.io/r/transcribing
+00:49:55	Jean G.:	nÃ£o sei se perdi, tem agora a possibilidade de roteiros nos criativos?
+00:51:58	Harrison Leal:	+/-
+00:52:27	Harrison Leal:	no Codex precisa configurar alguma coisa ai antes?
+00:53:39	Harrison Leal:	Para gerar os criativos?
+00:54:48	Igor Rover:	@Rafael Costa duas perguntas aqui!
+00:55:34	Igor Rover:	Acredito que esta com API GPT image 2, @Harrison Leal
+00:56:00	Igor Rover:	Quando baixar o repo, pergunta quais dependÃªncias tem para adicionar as api corretas.
+00:56:37	Igor Rover:	Replying to "nÃ£o sei se perdi,..."
+
+Pode abrir o mic Jean, acho que ele nÃ£o esta vendo aqui.
+01:01:10	Igor Rover:	Pessoal, tem mais dÃºvidas? Pode abrir o microfone, se nÃ£o pude chama aqui.
+01:01:25	Harrison Leal:	Separado por skills
+01:01:30	Rafael Costa:	Replying to "no Codex precisa con..."
+
+SÃ³ ter configurado no computador o codex cli
+01:01:32	Harrison Leal:	cada aula
+01:02:37	Harrison Leal:	melhor explicar o comando quando for chamar ele, nÃ£o?
+01:02:51	Harrison Leal:	pq ctz que eu vou esquecer, kkk
+01:03:18	Glauco Freitas:	Qual o procedimento recomendado quando tiver 2 clientes ou mais?
+01:03:52	Harrison Leal:	Replying to "Acredito que esta com API GPT image 2, @Harrison Leal"
+
+Imaginei msm, mas pelo o que entendi, da para mudar para outra tbm, nÃ©
+01:04:14	Glauco Freitas:	Ai duplica esses 2 packs?
+01:05:05	Glauco Freitas:	E ai ele vai criar as pastas separando por cliente com o brand pack e a persona
+01:05:06	Glauco Freitas:	?
+01:06:48	Igor Rover:	@Glauco Freitas o recomendaro seria sim separar por cliente nas pastas.
+01:07:47	Glauco Freitas:	Ai, pelo que entendi, os demais packs ficariam todos juntos independente do cliente que usa e apenas esses 2 packs ficariam separados por cliente, certo?
+01:14:31	Harrison Leal:	NÃ£o lembro se jÃ¡ tinha feito essa pergunta anteriormente, mas daria para utilizar algumas skills, para uma estratÃ©gia orgÃ¢nica? em vez de trÃ¡fego?
+01:15:12	Harrison Leal:	o sobre o studio, ele tbm apresenta as skills que jÃ¡ foram utilizadas, e quais ainda faltam, nÃ©
+01:18:34	Rafael Costa:	Replying to "o sobre o studio, el..."
+
+Isso
+01:18:55	AndrÃ© Mira:	Oi Rafael, sobre esse mapa visual onde podemos ter acesso ao mesmo?
+01:20:18	Matheus Oliveira:	Replying to "Oi Rafael, sobre esse mapa visual onde podemos ter acesso ao mesmo?"
+
+Ta no repositÃ³rio do cohort de marketing. Se nÃ£o tiver, faz um git pull
+01:20:37	AndrÃ© Mira:	Reacted to "Ta no repositÃ³rio do cohort de marketing. Se nÃ£o tiver, faz um git pull" with ðŸ™Œ
+01:23:42	Harrison Leal:	Reacted to "Isso" with ðŸ‘
+01:27:37	Glauco Freitas:	o briefista nÃ£o seria antes do estruturador?
+01:29:30	Glauco Freitas:	Fala um pouquinho sobre essas decisÃµes que vocÃª tomou agora pois hÃ¡ pessoas que nÃ£o sÃ£o da Ã¡rea gestÃ£o de trÃ¡fego
+01:30:32	Matheus Oliveira:	O que seria essa slug?
+01:31:00	Harrison Leal:	vc diz que ou faz pelo terminal, ou pela aplicaÃ§Ã£o, isso?
+01:34:20	Rafael Costa:	Replying to "vc diz que ou faz pe..."
+
+Isso. Sincronizado nos 2
+01:34:35	Harrison Leal:	Replying to "vc diz que ou faz pelo terminal, ou pela aplicaÃ§Ã£o, isso?"
+
+boa
+01:35:08	Harrison Leal:	sÃ³ bora
+01:35:16	Jean G.:	nÃ£o entendi se os criativo sÃ£o sempre em imagens ou foi adicionado a possibilidade de roteiros para videos como falamos na aula passada?
+01:36:26	Harrison Leal:	Percebo que muita gente aqui tem essa mesma dor, do orgÃ¢nico
+01:36:33	Jean G.:	Reacted to "Percebo que muita gente aqui tem essa mesma dor, do orgÃ¢nico" with ðŸ‘ðŸ»
+01:37:21	Harrison Leal:	se soltar uma pesquisa no grupo, vai mais de 80%
+01:37:22	Harrison Leal:	kkkkkkkk
+01:42:54	Leonardo Damaceno:	Designe MD trabalhando a todo vapor
+01:45:53	Harrison Leal:	manda bala
+01:46:25	Harrison Leal:	coloca ai que o negÃ³cio Ã© para um carrinho de vender picolÃ© para ver se vai mais rÃ¡pido
+01:53:15	Harrison Leal:	hora de tirar dÃºvidas galera
+01:53:17	Harrison Leal:	kkkkk
+01:53:28	Harrison Leal:	ta muito silÃªncio
+01:53:41	Harrison Leal:	enquanto isso estou agendando post aqui na unha ainda
+01:53:52	Harrison Leal:	me ajuda ai galera
+02:03:49	Igor Rover:	@Renata Benetti pode chamar no grupo depois que ajudamos vocÃª.
+02:03:53	Roberto Santos:	Eu sÃ³ uso o free. Era pra receber acesso ao PRO?
+02:04:09	Rafael Costa:	https://rapidapi.com/
+02:04:37	Igor Rover:	@Roberto Santos o AIOX Pro esta liberado para quem adquiriu a trÃ­ade no dia do lanÃ§amento da Live do Alan.
+02:04:54	Roberto Santos:	Replying to "@Roberto Santos o AI..."
+
+Entendi.
+02:07:37	Rafael Costa:	https://github.com/mvanhorn/last30days-skill
+02:08:36	Harrison Leal:	Manda o brinde, kkk
+02:08:58	Rafael Costa:	sim
+02:17:49	Leandro Gomes Soares:	Oi harrison
+02:17:52	Leandro Gomes Soares:	tava em uma outra aula
+02:18:05	Leandro Gomes Soares:	q o cara te guia  em vsl q os cara escala milhÃ£o
+02:18:06	Leandro Gomes Soares:	pera ai
+02:19:58	Leandro Gomes Soares:	https://drive.google.com/drive/folders/1b9BM4BVBpbxtnKSZBtTh7z61sFx3JWDv?usp=sharing
+02:20:12	Leandro Gomes Soares:	funil frio
+02:20:16	Leandro Gomes Soares:	de vsl
+02:20:22	Leandro Gomes Soares:	peguei da aula de mais cedo
+02:20:59	Leandro Gomes Soares:	ai seguinte
+02:21:02	Leandro Gomes Soares:	produto atÃ© 297
+02:21:26	Leandro Gomes Soares:	trafego direto para  pÃ¡gina de vendas
+02:22:05	Leandro Gomes Soares:	tem toda explicaÃ§Ã£o
+02:26:50	Harrison Leal:	Replying to "q o cara te guia  em vsl q os cara escala milhÃ£o"
+
+show, vou salvar aqui, brigadÃ£o @Leandro Gomes Soares
+02:34:00	Harrison Leal:	aqui tbm
+02:34:14	Eduardo Trindade:	deu uma travada mesmo
+02:34:35	Eduardo Trindade:	ele esta travando
+02:34:47	Igor Rover:	Vou avisar
+02:34:57	Eduardo Trindade:	haha
+02:35:25	Eduardo Trindade:	voltou
+02:35:58	Renata Benetti:	Reacted to "@Renata Benetti po..." with ðŸ‘
+02:36:10	Harrison Leal:	Vou precisar sair agora, para entrar em outra reuniÃ£o, mas depois assisto a gravaÃ§Ã£o
+02:36:16	Harrison Leal:	faÃ§am uma excepcional noite!
+02:39:21	Glauco Freitas:	Boa noite, galera. 
+TambÃ©m vou precisar sair.
+Depois vejo  a gravaÃ§Ã£o tambÃ©m.
+02:39:27	Matheus Oliveira:	Caiu de novo?
+02:39:46	Matheus Oliveira:	@Igor Rover, sabe dizer?
+02:40:28	Igor Rover:	Caiu, Ã© muita aba aberta .
+02:42:02	Eduardo Trindade:	Travou denovo
+02:42:19	Marcello Junqueira:	caiu novamente
+02:43:02	Matheus Oliveira:	Foi sÃ³ ele comeÃ§ar a falar kkkkkkkkkkk
+02:43:12	Eduardo Trindade:	Sim
+02:43:52	Roberto Santos:	Imagina acontecer isso em uma live de vendas? O filho chora e a mÃ£e nÃ£o vÃª. ðŸ™‚
+02:44:13	Eduardo Trindade:	Reacted to "Imagina acontecer isso em uma live de vendas? O filho chora e a mÃ£e nÃ£o vÃª. ðŸ™‚" with ðŸ¤£
+02:45:02	Roberto Santos:	Sua tela ainda nÃ£o veio, mas sua voz parou de picotar
+02:45:12	Roberto Santos:	Agora sim
+02:46:20	Roberto Santos:	Mostra os criativos que ele subiu
+02:46:35	Roberto Santos:	JÃ¡ que rodou do zero
+02:47:40	Igor Rover:	@Roberto Santos Boa, chama no microfone.
+03:01:07	Matheus Oliveira:	Ah, entÃ£o essas skills jÃ¡ estÃ£o adaptadas o suficiente para fazer criativos, roteiros (para vÃ­deos/reels), legendas para orgÃ¢nico?
+03:09:39	Marcello Junqueira:	Gosto sempre de ver isso no VsCode
+03:12:37	Marcello Junqueira:	Pode ser solicitado tbm a criaÃ§Ã£o do html para que vc veja de forma mais visual doque vc prefere, mas se vc faz commit vc pode acompanhar as modificaÃ§Ãµes no VsCode e ou Antigravity ou qualquer editor
+03:34:44	Roberto Santos:	Meu buraco ninguÃ©m preencheâ€¦lÃ¡ ele...
+03:34:50	Roberto Santos:	SÃ³ pra descontrairâ€¦
+03:34:51	Rafael Costa:	Replying to "Meu buraco ninguÃ©m p..."
+
+LÃ¡ ele pro max
+03:45:06	Marcello Junqueira:	https://www.hostinger.com/br/servidor-vps?was_new_account_created=0
+03:47:30	Roberto Santos:	Isso Ã© o meu sonho @Rafael Costa
+03:48:03	Roberto Santos:	VocÃª podia liberar um playbook pra gente fazer isso hein
+03:48:10	Roberto Santos:	Nunca te pedi nada ðŸ™‚
+03:48:45	Marcello Junqueira:	DA PARA USAR A kvm1 COM 1 NUCLEO E 4 gb D E RAM? OU TEM QUE SER MAIOR?
+03:49:40	Matheus Oliveira:	De 0 a 10, o quÃ£o complexo/avanÃ§ado Ã© fazer isso?
+03:55:27	Roberto Santos:	saquei
+03:59:11	Roberto Santos:	sim
+03:59:35	Renata Benetti:	ver e rever mais 1000 vezes
+03:59:51	Leonardo Damaceno:	Reacted to "https://www.hostinger.com/br/servidor-vps?was_new_account_created=0" with ðŸ˜†
+03:59:55	Leonardo Damaceno:	Reacted to "ver e rever mais 1000 vezes" with ðŸ˜†
+04:02:08	Marcello Junqueira:	Reacted to "ver e rever mais 1..." with ðŸ˜†
+04:07:46	Rafael Costa:	https://www.hostinger.com/support/11079316-hostinger-api-mcp-server/
+04:16:02	Marcello Junqueira:	Cupom Hostinger
+10% VPSHOSTINGREDDIT
+10% WPCUPID
+04:17:46	Marcello Junqueira:	TBM biblioteca Python
+04:19:10	Rodrigo ConceiÃ§Ã£o:	depois manda ai
+04:19:56	Marcello Junqueira:	Consulte sobre bibliotecas python que vai te dar varias bibliotecas que vc pode criar skills para fazer oque vc deseja
+04:20:52	Rodrigo ConceiÃ§Ã£o:	manda no grupo lÃ¡
+04:32:10	Eduardo Trindade:	Reacted to "INSTALAR-skill-transcrever-video.md" with ðŸ‘
+05:04:38	Rodrigo ConceiÃ§Ã£o:	eu faria desta forma
+05:22:02	Eduardo Trindade:	O negÃ³cio Ã© praticar
+05:23:28	Roberto Santos:	Danado!
+05:23:36	Rodrigo ConceiÃ§Ã£o:	boa
+05:23:40	Rodrigo ConceiÃ§Ã£o:	vale!!!
+05:23:42	Roberto Santos:	Boa noite a todos
+05:23:45	Eduardo Trindade:	AtÃ©

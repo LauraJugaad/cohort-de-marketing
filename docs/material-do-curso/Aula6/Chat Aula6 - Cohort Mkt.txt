@@ -1,0 +1,216 @@
+Aula 6 - Cohort Mkt
+
+Chat da Aula
+
+00:05:33	AndrÃ© Mira:	Boa noite a todos
+00:06:31	Renata Baldissara-Kunnela:	aiagentsprompt@gmail.com
+00:08:05	Stefano Roldo:	Boa noite turma!!!
+00:08:45	Harrison Leal:	FaÃ§am uma excepcional noite!
+00:08:50	Matheus Oliveira:	jÃ¡ foi liberado o git?
+00:09:00	Harrison Leal:	spoiler
+00:09:04	Stefano - innotel:	GALO
+00:09:56	Harrison Leal:	ta top viu
+00:11:20	Harrison Leal:	Renata estÃ¡ no Cohort de Marketing?
+00:11:44	Rafael Costa:	Daqui a pouco tÃ¡ assimâ€¦ Kime Claudex rodando no Grok CLI
+00:13:22	Harrison Leal:	Olha quem nos deu o ar da graÃ§a, kkk
+00:13:33	Fran Martins:	@JoÃ£o Pedro Rodrigues  ta on!
+00:14:18	JoÃ£o Pedro Rodrigues:	Boa Noite pessoal
+00:14:40	Stefano - innotel:	Eu revisei meu workspace com o fable e achei que os resultados depois melhoraram bastante na criaÃ§Ã£o das tarefas. NÃ£o sei se foi impressÃ£o ou realidade
+00:15:04	Fran Martins:	Bom que o alan gasta os tokens e traz mastigado pra ver se vale a pena kkkk
+00:16:01	Monica de Melo Sales:	Reacted to "Bom que o alan gasta os tokens e traz mastigado pra ver se vale a pena kkkk" with ðŸ˜‚
+00:16:05	Roberto Santos:	Pelo visto o Alan ta sentindo frio por ele e por todos nessa call ðŸ™‚
+00:16:28	Monica de Melo Sales:	Reacted to "Pelo visto o Alan ta sentindo frio por ele e por todos nessa call ðŸ™‚" with ðŸ‘
+00:17:22	Marllon Blando:	Replying to "Renata estÃ¡ no Co..."
+
+Estamos com os alunos do AIOX Enterprise tambÃ©m nessa aula.
+00:17:35	Harrison Leal:	Replying to "Pelo visto o Alan ta sentindo frio por ele e por todos nessa call ðŸ™‚"
+
+Aqui em SC ta um frio para cada ser humano, kkkk
+00:18:05	Alan Nicolas:	Replying to "Pelo visto o Alan ta..."
+
+Pior que nem to mt, mas sÄƒi pra buscar o filho e coloquei casaco kkk
+00:18:22	Harrison Leal:	Reacted to "Pior que nem to mt, mas sÄƒi pra buscar o filho e coloquei casaco kkk" with ðŸ˜‚
+00:18:42	Harrison Leal:	Replying to "Renata estÃ¡ no Cohort de Marketing?"
+
+ah sim, saquei, uma inspiraÃ§Ã£o ai, viu
+00:21:02	Marllon Blando:	Reacted to "ah sim, saquei, um..." with â™¾ï¸
+00:23:00	Roberto Santos:	sim
+00:23:05	Rogerio Chinen:	Tudo certo
+00:23:05	Marllon Blando:	Sim
+00:23:08	Rafael Costa:	Tranquilo
+00:23:10	Eduardo Trindade:	Sim
+00:23:12	Harrison Leal:	sim
+00:23:14	Bruno Galego:	s
+00:31:34	Roberto Santos:	sim
+00:36:51	Leonardo Damaceno:	Uma dÃºvida
+00:38:38	Leonardo Damaceno:	Levando em consideraÃ§Ã£o que mais de 70% dos usuÃ¡rios utilizam smartphones. Alguns conceitos do PC nÃ£o se aplicam.
+
+Consegue mostrar referencias no celular?
+00:39:35	Stefano - innotel:	JoÃ£o, vc tem algum dado sobre o quanto esses diferenciais de design retÃ©m mais o lead Vs site mais padrÃ£o?
+00:46:22	Betty Bonaparte:	OlÃ¡, estou transcrevendo esta chamada com minha extensÃ£o Tactiq AI. https://tactiq.io/r/transcribing
+00:46:25	Marcello Junqueira:	OlÃ¡, estou transcrevendo esta chamada com minha extensÃ£o Tactiq AI. https://tactiq.io/r/transcribing
+00:51:24	Roberto Santos:	E como descobrir esse â€œgostoâ€ do pÃºblico para aplicar esse equilÃ­brio em nossas LP?
+00:53:36	Harrison Leal:	Poderia mandar os links aqui pra gente?
+00:53:52	Harrison Leal:	ou vai ser disponibilizado algum material posteriormente?
+00:53:55	PedagÃ³gico Academia LendÃ¡r[IA]:	hotjar.com
+00:54:31	PedagÃ³gico Academia LendÃ¡r[IA]:	https://clarity.microsoft.com/lang/pt-br
+00:55:19	PedagÃ³gico Academia LendÃ¡r[IA]:	https://amplitude.com/pt-br
+00:56:05	cristina ruotolo:	Obrigada @PedagÃ³gico Academia LendÃ¡r[IA]
+00:57:37	Betty Bonaparte:	JP repete pfv o stack que voce usa. O site da minha empresa Ã© no wordpress, com blog tambÃ©m, mas estou querendo mudar
+00:59:15	Betty Bonaparte:	posso fazer tudo no claude code. entÃ£o eu devo desistir mesmo do wordpress ne?
+01:00:02	Betty Bonaparte:	ta sem som
+01:00:09	Betty Bonaparte:	pra mim ou Â´ra todos?
+01:00:17	MARCUS AUGUSTO EGITO BARBOSA:	sÃ³ para vocÃª
+01:00:21	MARCUS AUGUSTO EGITO BARBOSA:	som normal
+01:00:23	Glauco Freitas:	Som estÃ¡ normal aqui
+01:02:27	Luis Henrique Klein de Camargo:	Replying to "posso fazer tudo no ..."
+
+Betty, se vocÃª nÃ£o quiser deixar o Wordpress que trabalha na maioria das vezes com o Elementor, existe um repositÃ³rio nÃ£o oficial no Github de um MCP do Elementor. Segue o link: https://github.com/msrbuilds/elementor-mcp
+01:02:34	Roberto Santos:	Eu jÃ¡ desisti
+01:02:37	Roberto Santos:	SÃ³ uso o claude hoje
+01:02:51	Betty Bonaparte:	Reacted to "Betty, se vocÃª n..." with â¤ï¸
+01:02:51	Roberto Santos:	Claude Code + Cloudflare Pages
+01:03:05	Luis Henrique Klein de Camargo:	FaÃ§a o teste e veja se faz sentido pra vocÃª ðŸ˜‰
+01:04:17	Monica de Melo Sales:	JP na sua experiÃªncia jÃ¡ tem recomendaÃ§Ã£o de ter landing page estar visÃ­vel para ChatGPT, Claude, Gemini e Perplexity?
+01:05:22	Luis Henrique Klein de Camargo:	Replying to "posso fazer tudo no ..."
+
+Ainda assim, vale muito a pena vocÃª tomar um tempo para explorar as novas tecnologias, possibilidades e estruturas que temos atualmente, que torna mais pratico o processo de criaÃ§Ã£o e/ou gestÃ£o de landing pages.
+01:05:53	PedagÃ³gico Academia LendÃ¡r[IA]:	referenciaâ€¦ demos
+01:06:39	Gaston Krause:	JP, a seleÃ§Ã£o das melhores referÃªncias Ã© feita unicamente pelo seu julgamento? O que vocÃª recomenda para quem nÃ£o tem o mesmo â€œolharâ€?
+01:07:13	cristina ruotolo:	qual Ã© a melhor forma de precificar um projeto de desenvolvimento de site? Vc recomenda cobrar por horas trabalhadas, por escopo fechado, por valor percebido pelo cliente ou por outro mÃ©todo? Como vc costuma calcular um preÃ§o que seja justo para o cliente e sustentÃ¡vel para a empresa?â€
+01:08:27	Betty Bonaparte:	Reacted to "Eu jÃ¡ desisti" with â¤ï¸
+01:11:07	Harrison Leal:	Poderia falar um pouco sobre o stith?
+serve tbm para designer de aplicaÃ§Ãµes, nÃ©?
+01:11:45	Harrison Leal:	e para retirar de lÃ¡, como funciona?
+01:12:10	Nelson Rodrigues:	OlÃ¡, estou transcrevendo esta chamada com minha extensÃ£o Tactiq AI. https://tactiq.io/r/transcribing
+01:13:22	Harrison Leal:	Agora vamos colocar o preÃ§o no meio da pÃ¡gina, kkkkk
+01:14:31	Gaston Krause:	OlÃ¡, estou transcrevendo esta chamada com minha extensÃ£o Tactiq AI. https://tactiq.io/r/transcribing
+01:15:56	Gaston Krause:	Perfeito Adriano!
+01:22:49	Roberto Santos:	O mercado jÃ¡ fez issoâ€¦
+01:23:12	Jayadeva Braga:	Tem sempre um sobrinho que sabe fazer rs
+01:23:25	Roberto Santos:	Vende curso de criaÃ§Ã£o de lp com IA com essa promessa. FaÃ§a sites em 5 minutos e fature atÃ© 10k por site.
+01:23:37	cristina ruotolo:	Isso mesmo !!!
+01:24:08	Leonardo Damaceno:	Reacted to "Vende curso de criaÃ§Ã£o de lp com IA com essa promessa. FaÃ§a sites em 5 minutos e fature atÃ© 10k por site." with ðŸ˜‚
+01:24:27	PedagÃ³gico Academia LendÃ¡r[IA]:	Replying to "Vende curso de criaÃ§..."
+
+kkkk, boa
+01:24:28	Harrison Leal:	VocÃª tocou em um assunto sensÃ­vel viu @PedagÃ³gico Academia LendÃ¡r[IA], sobre valor de serviÃ§os com IA, como vcs se posicionam nessa questÃ£o? Como contornar essa objeÃ§Ã£o, ou no caso, mostrar o valor do nosso serviÃ§o?
+01:25:38	Leonardo Damaceno:	@Harrison Leal O processo Ã© exatamente o do cohort de marketing. 
+
+Mapear o publico alvo, antecipar objeÃ§Ã£o, mostrar valor e por ai vai.
+01:26:31	Monica de Melo Sales:	verdade. Essa semana mesmo vi no GitHub: o Prospector Agent, uma agÃªncia de uma pessoa sÃ³, no automÃ¡tico. Descobre negÃ³cios bem avaliados com site ruim, redesenha a pÃ¡gina,  publica e manda a proposta - orquestrador determinÃ­stico+IA sÃ³ onde precisa, operado pelo Telegram.
+01:28:50	Monica de Melo Sales:	esse foi o projeto: inematds/prospector-agent: Esteira semi-autÃ´noma de prospecÃ§Ã£o e venda de sites (orquestrador Python + IA, GitHub Pages, Resend, Telegram)
+01:31:56	Jayadeva Braga:	Reacted to "esse foi o projeto..." with ðŸ‘
+01:33:24	Harrison Leal:	Replying to "Poderia falar um pouco sobre o stith?
+serve tbm para designer de aplicaÃ§Ãµes, nÃ©?"
+
+e para retirar de lÃ¡, como funciona?
+01:33:34	Harrison Leal:	Replying to "Poderia falar um pouco sobre o stith?
+serve tbm para designer de aplicaÃ§Ãµes, nÃ©?"
+
+@JoÃ£o Pedro Rodrigues
+01:33:59	PedagÃ³gico Academia LendÃ¡r[IA]:	Replying to "Poderia falar um pou..."
+
+VocÃª tem tanto as opÃ§Ãµes de exportar em arquivos como tambÃ©m um handoff direto para ai studio
+01:34:19	PedagÃ³gico Academia LendÃ¡r[IA]:	Replying to "Poderia falar um pou..."
+
+mas se eu vou usar no claude code, exportaria para zip
+01:35:30	Harrison Leal:	Replying to "Poderia falar um pouco sobre o stith?
+serve tbm para designer de aplicaÃ§Ãµes, nÃ©?"
+
+A aplicaÃ§Ã£o que estou desenvolvendo Ã© no ai studio mesmo, mas alterar o designer por lÃ¡ estÃ¡ um desastre. Agora LP nÃ£o tentei fazer ainda por lÃ¡
+01:35:43	Monica de Melo Sales:	Reacted to "esse foi o projeto: inematds/prospector-agent: Esteira semi-autÃ´noma de prospecÃ§Ã£o e venda de sites (orquestrador Python + IA, GitHub Pages, Resend, Telegram)" with ðŸ‘
+01:36:08	Harrison Leal:	Replying to "Poderia falar um pouco sobre o stith?
+serve tbm para designer de aplicaÃ§Ãµes, nÃ©?"
+
+DaÃ­ eu estava lembrando dele essa semana msm, e fiquei na dÃºvida como que eu iria fazer isso lÃ¡. E mandar para uma aplicaÃ§Ã£o jÃ¡ existente
+01:41:27	Gaston Krause:	OlÃ¡, estou transcrevendo esta chamada com minha extensÃ£o Tactiq AI. https://tactiq.io/r/transcribing
+01:42:39	Harrison Leal:	NÃ£o fala em Squad mais nÃ£o, que da vontade de chorar
+01:43:05	Harrison Leal:	Pq a gente aqui nÃ£o tem acesso ðŸ¥º
+01:45:43	Harrison Leal:	isso mesmo
+01:45:45	Harrison Leal:	kkkkk
+01:46:29	Harrison Leal:	Replying to "NÃ£o fala em Squad mais nÃ£o, que da vontade de chorar"
+
+Estou na esperanÃ§a de ser liberado pra gente ainda, kkk, do cohort de marketing
+01:47:10	Harrison Leal:	E @JoÃ£o Pedro Rodrigues, se pudesse falar um pouco de como vc utiliza o Stith, para criaÃ§Ã£o de site
+01:49:48	Harrison Leal:	o Aguiari chama isso de inimigo em comum
+01:50:48	Roberto Santos:	Vou precisar sair para gerenciar outra liveâ€¦vejo o restante no replay depoisâ€¦boa aula para todos.
+01:50:53	Roberto Santos:	*sair
+01:52:05	Marcello Junqueira:	@JoÃ£o Pedro Rodrigues Sua visÃ£o de mÃ£o na massa Ã© fantÃ¡stica, muito obrigado por disponibilizar este vasto conhecimento conosco! GratidÃ£o
+01:53:47	Monica de Melo Sales:	JÃ¡ tem autoridade e posicionamento para essa escrita a mÃ£o, nÃ£o? Adriano.
+01:54:02	Marcello Junqueira:	Reacted to "JÃ¡ tem autoridade..." with ðŸ‘
+01:55:03	PedagÃ³gico Academia LendÃ¡r[IA]:	Replying to "JÃ¡ tem autoridade e ..."
+
+o objetivo do perfil Ã© justamente ser um anti-manual de social media
+01:55:21	Monica de Melo Sales:	Reacted to "o objetivo do perfil Ã© justamente ser um anti-manual de social media" with ðŸ‘
+01:55:27	PedagÃ³gico Academia LendÃ¡r[IA]:	Replying to "JÃ¡ tem autoridade e ..."
+
+manjou? inimigo comum: social media cagador de regra de como fazer...
+01:55:52	Monica de Melo Sales:	Reacted to "manjou? inimigo comum: social media cagador de regra de como fazer..." with ðŸ‘
+02:06:07	Fran Martins:	ðŸ‘
+02:06:14	Fran Martins:	Muito bom
+02:06:24	Monica de Melo Sales:	sim
+02:07:26	Marcello Junqueira:	@JoÃ£o Pedro Rodrigues A sua expertize e visÃ£o Ã© diferenciada... um "skill" humana fantÃ¡stica
+02:08:38	FLAVIO JUNIOR:	Agora nem precisa mais de banco de imagem nÃ©â€¦ Eu crio tudo com IA
+02:10:36	PedagÃ³gico Academia LendÃ¡r[IA]:	Replying to "Agora nem precisa ma..."
+
+Uma coisa legal Ã© vocÃª pegar imagem que gostou, e pedir para a IA fazer uma engenharia reversa com a imagemâ€¦ pegando tudo o que  Ã© caracterÃ­stica de camera, sombra, luz, lente etcâ€¦ e ai salva isso em um md e pede para a ia criar o que vocÃª quer baseado na extraÃ§Ã£o
+02:10:41	Fran Martins:	Isso Ã© muito importante, a pagina tem que filtrar e ta bem alinhada com o criativo
+02:11:39	Marcello Junqueira:	Reacted to "Uma coisa legal Ã©..." with ðŸ‘
+02:12:26	FLAVIO JUNIOR:	Replying to "Agora nem precisa ma..."
+
+Sim, o famoso prompt de â€œDescreva essa imagem como se fosse explicar ela para um deficiente visualâ€¦â€
+02:14:01	PedagÃ³gico Academia LendÃ¡r[IA]:	Replying to "Agora nem precisa ma..."
+
+putzâ€¦ ai zerou o game
+02:14:14	Gaston Krause:	vÃ¡rias imagens no Pinterest sÃ£o fÃ¡ceis de baixar e atÃ© sÃ£o de boa qualidade. Como checar/saber se Ã© de uso livre ou se demanda pagar direitos autorais? NÃ£o consigo ver isso lÃ¡.
+02:17:39	Monica de Melo Sales:	Reacted to "Uma coisa legal Ã© vocÃª pegar imagem que gostou, e pedir para a IA fazer uma engenharia reversa com a imagemâ€¦ pegando tudo o que  Ã© caracterÃ­stica de camera, sombra, luz, lente etcâ€¦ e ai salva isso em um md e pede para a ia criar o que vocÃª quer baseado na extraÃ§Ã£o" with ðŸ‘
+02:19:07	FLAVIO JUNIOR:	Replying to "vÃ¡rias imagens no Pi..."
+
+Baixa ela, joga em alguma IA e â€œFala refaÃ§a essa imagem mas mudeâ€¦â€ ai usa sua imaginaÃ§Ã£o
+02:23:11	Harrison Leal:	qual a escrita de paidin?
+02:23:19	JoÃ£o Pedro Rodrigues:	Padding
+02:23:24	Harrison Leal:	vlw
+02:23:34	Harrison Leal:	exatamente
+02:23:42	Harrison Leal:	vai mandando as nomeclaturas
+02:24:39	Bruno Galego:	sessÃµes sÃ£o cards?
+02:26:19	FLAVIO JUNIOR:	Replying to "sessÃµes sÃ£o cards?"
+
+SessÃµes no site Ã© so mudar para ingles Session
+02:30:11	Gaston Krause:	Replying to "vÃ¡rias imagens no Pinterest sÃ£o fÃ¡ceis de baixar e atÃ© sÃ£o de boa qualidade. Como checar/saber se Ã© de uso livre ou se demanda pagar direitos autorais? NÃ£o consigo ver isso lÃ¡."
+
+Boa!
+02:37:29	FLAVIO JUNIOR:	Tem o 21st que Ã© bom
+02:37:34	FLAVIO JUNIOR:	https://21st.dev/
+02:42:03	FLAVIO JUNIOR:	Mostrou o Refero?
+02:42:12	FLAVIO JUNIOR:	https://styles.refero.design/
+02:49:09	FLAVIO JUNIOR:	Fontes MONO sÃ£o tipografias onde todos os caracteres ocupam exatamente a mesma largura horizontal
+02:52:05	FLAVIO JUNIOR:	Vou mandar o Hack do Figma Free, Pesquisem Figma para estudantes no Youtube. Ai voces podem usar o Figma Pro Ã© bem melhor pois da para ativar o modo desenvolvedor
+02:54:10	Gaston Krause:	como faz para levar uma funcionalidade escolhida no 21st, por exemplo, para Claude?
+02:54:35	Monica de Melo Sales:	pessoal, talvez complemente tenho seguido - ServiÃ§os de Design de Landing Page que Convertem | ThrillX  - Projetamos e otimizamos mais de 400+ landing pages em 80+ nichos, nos dando uma visÃ£o profunda do que realmente converte. Cada landing page da ThrillX Ã© construÃ­da usando psicologia de design baseada em dados, redaÃ§Ã£o estratÃ©gica e frameworks comprovados de CRO que transformam cliques em clientes. Nossa equipe analisa o comportamento dos usuÃ¡rios, testa manchetes, layouts e CTAs, e refina continuamente cada elemento para alcanÃ§ar o desempenho mÃ¡ximo. O resultado Ã© uma landing page projetada nÃ£o apenas para parecer bonita, mas para impulsionar um retorno sobre a investidura mensurÃ¡vel por meio de clareza, confianÃ§a e experiÃªncia de usuÃ¡rio
+02:55:37	FLAVIO JUNIOR:	Eu copio o cÃ³digo jogo no Codex ou no Claude e pede para ele â€œUsa esse cÃ³digo aqui em tal lugarâ€Geralmente dÃ¡ certo
+02:55:41	Gaston Krause:	BOa! Valeu JP!
+02:55:50	Gaston Krause:	Reacted to "Eu copio o cÃ³digo..." with ðŸ‘
+02:56:30	Matheus Oliveira:	Os materiais que ele falou vÃ£o ser entregue onde mesmo?
+02:57:03	Mario Sousa:	Valeu por esse aulÃ£o.ðŸ™
+02:57:09	Matheus Oliveira:	Seria muito bom ter uma aula mostrando o processo acontecer na nossa frente. Mas ai jÃ¡ Ã© pedir de mais kkkkkk
+02:57:31	Gaston Krause:	Ajudou muito JP! ðŸ‘ðŸ‘ðŸ‘
+02:57:47	cristina ruotolo:	Eu nÃ£o consegui ter ideia de precificar
+02:58:21	Gaston Krause:	Replying to "Eu nÃ£o consegui t..."
+
+Verdade! Consegue explorar um pouco isso Adriano?
+03:07:49	Monica de Melo Sales:	tem a fÃ³rmula de valor do Hormozi (lembrando...)
+03:09:40	Mario Sousa:	Era mecanismo Ãºnico.
+03:10:29	Monica de Melo Sales:	Reacted to "Era mecanismo Ãºnico." with ðŸ‘
+03:11:19	Marcello Junqueira:	@JoÃ£o Pedro Rodrigues TÃº Ã© BRABO!!! AlÃ©m de um grande expert, tbm Ã© um grande vendedor!
+03:11:29	MARCUS AUGUSTO EGITO BARBOSA:	Reacted to "@JoÃ£o Pedro Rodrigues TÃº Ã© BRABO!!! AlÃ©m de um grande expert, tbm Ã© um grande vendedor!" with ðŸš€
+03:11:39	Marcello Junqueira:	Reacted to "@JoÃ£o Pedro Rodri..." with ðŸš€
+03:11:53	Gaston Krause:	JP, quais sÃ£o suas redes?
+03:13:20	Monica de Melo Sales:	portfÃ³lio ajuda tb rsrsrs
+03:14:42	Monica de Melo Sales:	JP parabÃ©ns!
+03:14:53	PedagÃ³gico Academia LendÃ¡r[IA]:	joaopedro.vsr
+03:14:57	JoÃ£o Pedro Rodrigues:	joaopedro.vsr
+03:15:47	Monica de Melo Sales:	brabo esse JP.
+03:15:50	Mario Sousa:	O jp viu os modelos todos primeiro. ðŸ˜„
+03:16:25	Mario Sousa:	Site nÃ£o, vitrine digital.
+03:16:35	Monica de Melo Sales:	Reacted to "Site nÃ£o, vitrine digital." with ðŸ˜‚

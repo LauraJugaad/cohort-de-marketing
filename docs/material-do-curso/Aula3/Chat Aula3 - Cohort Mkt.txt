@@ -1,0 +1,457 @@
+Chat Aula3 - Cohort Mkt
+
+00:15:26	Paulo Valente:	Bom dia
+00:16:44	Sergio Luis Rolemberg Farias:	BOM DIA
+00:17:02	ALUIZIO C JR:	Bomm Diaaa
+00:17:04	Sergio Luis Rolemberg Farias:	So terei crÃ©ditos a partir da 10:30
+00:17:50	AndrÃ© Mira:	hello a todos!
+00:18:19	NORMA DAVID:	Bom diaaaaaa!
+00:18:33	Sergio Luis Rolemberg Farias:	sonnet
+00:18:52	NORMA DAVID:	OlÃ¡, estou transcrevendo esta chamada com minha extensÃ£o Tactiq AI. https://tactiq.io/r/transcribing
+00:19:29	Sergio Luis Rolemberg Farias:	fis tudo no claude...tenho o cÃ³dex disponÃ­vel, como faco para transferir o offerbook pra o ocdex?
+00:20:00	Sergio Luis Rolemberg Farias:	fiz**    Codex**
+00:20:41	ALUIZIO C JR:	Esse Ã© o objetivo prestar atenÃ§Ã£o para avanÃ§ar em conteudo
+00:20:46	Coronel Amaro:	OlÃ¡, estou transcrevendo esta chamada com minha extensÃ£o Tactiq AI. https://tactiq.io/r/transcribing
+00:20:51	ALUIZIO C JR:	depois aplicamos
+00:21:37	Eduardo Trindade:	Bom dia pessoal!
+00:21:54	Paulo Valente:	@Leonardo Damaceno usas o AIOX ?
+00:22:49	Fernanda sussel:	Bom diaaa!!!
+00:22:52	Paulo Valente:	jÃ¡ estou cÃ¡
+00:23:23	ALUIZIO C JR:	Tudo certo por aqui
+00:23:44	Harrison Leal:	FaÃ§am um excepcional dia!
+00:24:24	ALUIZIO C JR:	Eu JÃ¡ tinha um Offerbook criado sem saber que era offerbook, quando subi a skill e pedi para agregar ao meu squad aqui ele me informou que jÃ¡ estava fazendo tudo aquilo que a Skill jÃ¡ fazia
+00:24:40	MariaHelena Garozzi:	Bom dia todosâ•
+00:25:30	Erica Souza:	Bom diaa
+00:25:44	Leonardo Damaceno:	Luiz
+00:26:28	Leonardo Damaceno:	@Sergio Luis Rolemberg Farias Aqui o prompt, copia e cola no cÃ³dex CLI
+00:27:09	Lucas CharÃ£o:	Reacted to "PROMPT-SETUP-COHOR..." with ðŸ‘
+00:27:27	Lucas CharÃ£o:	Boa @Leonardo Damaceno
+00:28:30	Erica Souza:	https://github.com/marketingLendario/cohort-de-marketing
+00:28:59	ALUIZIO C JR:	Tenho usado o Fable 5 para orquestracao, planejamento e analise e o Opus 4.8 na operaÃ§Ã£o, serviÃ§o mais pesado e tem durado bem aqui as janelas
+00:29:44	Sergio Luis Rolemberg Farias:	passe o comando por aqui
+00:29:54	Sergio Luis Rolemberg Farias:	cd ????
+00:29:55	ALUIZIO C JR:	A Skill foi criada no Fable ?
+00:30:02	Leonardo Damaceno:	@Sergio Luis Rolemberg Farias Aqui o prompt, copia e cola no cÃ³dex CLI
+Aqui
+00:30:09	ALUIZIO C JR:	Se nao foi podemos refatorar ?
+00:30:25	Sergio Luis Rolemberg Farias:	onde esta o prompt?
+00:30:27	Lucas CharÃ£o:	comando cd + o caminho da sua pasta
+00:30:49	Lucas CharÃ£o:	cd Ã© o comando pra acessar pastas pelo terminal
+00:30:53	Sergio Luis Rolemberg Farias:	fiz no cli e so tenho crÃ©ditos no codex
+00:31:21	Harrison Leal:	tem que fazer esse mesmo comando no cÃ³dex?
+00:31:36	ALUIZIO C JR:	Isso Ã© muito bom para refatorar para otimizar para-o Opus
+00:32:14	Lucas CharÃ£o:	voce diz o comando cd, @Harrison Leal ?
+00:32:26	Harrison Leal:	Replying to "voce diz o comando cd, @Harrison Leal ?"
+
+isso
+00:32:35	ALUIZIO C JR:	Vale a pena vcs falarem em alguma aula falar mais a fundo sobre trazer do Claude Design para o projeto
+00:32:55	Harrison Leal:	Ã‰ possÃ­vel pedir para ele adaptar o resultado da aula de hoje, posteriormente? para o designer system do cliente?
+00:33:16	Lucas CharÃ£o:	cd Ã© um comando do terminal do PC, nao dentro do chat do Codex, nem no chat do Claude...e sim no teminal
+00:34:07	Lucas CharÃ£o:	mas ele Ã© sÃ³ um atalho mesmo. Funciona do mesmo jeito, se clicar na pasta com o botÃ£o direito do mouse e selecionar abrir no terminal
+00:35:05	Harrison Leal:	Replying to "mas ele Ã© sÃ³ um atalho mesmo. Funciona do mesmo jeito, se clicar na pasta com o botÃ£o direito do mouse e selecionar abrir no terminal"
+
+ah sim, entendi, obg
+00:35:29	Paulo Valente:	sim
+00:35:36	Erica Souza:	Atuliazar esse projeto https://github.com/marketingLendario/cohort-de-marketing
+00:37:20	Rodrigo Feldman:	Abram a pasta no terminal do cohort e digitem git pull ante de abrir o code
+00:38:56	Caio Farias:	Eu jÃ¡ tinha, preciso revisar o meu?
+00:39:05	Jaya Roberta â™¾ï¸:	Eu fiz 2
+00:39:08	Caio Farias:	Sim.
+00:39:36	Harrison Leal:	No codex eu envio o link, e peÃ§o para atualizar os arquivos?
+00:39:53	Hergamenes Souza:	Skills instaladas
+00:40:20	Matheus Oliveira:	PerdÃ£o pelo atraso
+00:40:59	Harrison Leal:	esqueci de perguntar...
+[Full message cannot be displayed on this version]
+00:41:16	Matheus Oliveira:	Poderiam mandar aqui o que foi feito?
+00:42:41	Erica Souza:	Aqui Matheus, mas no inicio vc entra no teu terminal:
+
+Coloca cd pasta que estÃ¡ seu projeto
+
+Claude
+
+Atualizar os arquivos conforme estÃ¡ nesse projeto  https://github.com/marketingLendario/cohort-de-marketing
+[A mensagem completa nÃ£o pode ser exibida nesta versÃ£o]
+00:43:28	Matheus Oliveira:	Obrigado
+00:43:44	Jaya Roberta â™¾ï¸:	Tem os exemplos de design system no link do Alan
+00:44:39	Jaya Roberta â™¾ï¸:	https://design.aioxsquad.ai/
+00:46:07	Rodrigo ConceiÃ§Ã£o:	pode passar o link do design system?
+00:47:01	Erica Souza:	/metodo-funil
+00:47:35	Jaya Roberta â™¾ï¸:	@all Achei esse aqui tambÃ©m:
+https://designsystemsbrasileiros.com/
+00:47:35	Rafael Nicoletti:	Fran, Ã© porque tem vezes que nÃ£o aparece
+00:47:53	Harrison Leal:	nÃ£o apareceu ainda a skill
+00:49:26	Lucas CharÃ£o:	@Harrison Leal instalou ela ?
+00:49:35	Jaya Roberta â™¾ï¸:	https://github.com/VoltAgent/awesome-design-md
+00:50:01	Rafael Nicoletti:	VocÃªs tem que sair do Claude e acessar a pasta do marketing, depois abrir o Claude denovo
+00:50:14	Jaya Roberta â™¾ï¸:	https://github.com/google-labs-code/design.md
+00:50:30	Rodrigo ConceiÃ§Ã£o:	fazendo aqui
+00:50:45	Erica Souza:	/copy-funil
+00:50:50	Jaya Roberta â™¾ï¸:	https://github.com/oalanicolas/claude-design-premium
+00:53:00	Rodrigo ConceiÃ§Ã£o:	ainda terminando o primeiro
+00:53:29	Rodrigo ConceiÃ§Ã£o:	Acho melhor vc ir fazendo junto
+00:53:48	Eduardo Trindade:	criar junto
+00:53:57	Mario Sousa:	Ã‰ preferivel seguir um fluxo.
+00:54:52	Harrison Leal:	Depois vou precisar organizar bem essas pastas, pq ele instalou na pasta .claude, e nÃ£o no .codex. kkk
+00:56:19	Harrison Leal:	consegui puxar o funil agora
+00:56:19	Rafael Nicoletti:	Vou fazer agora
+00:56:25	Coronel Amaro:	ainda nÃ£o
+00:56:33	Harrison Leal:	metodofunil
+00:56:35	Rodrigo ConceiÃ§Ã£o:	Ainda nÃ£o, o meu esta terminando o funil.
+00:57:05	Daniel Bergoce:	Eu estava sem internet e nÃ£o consegui pegar o comeÃ§o da aula
+00:57:35	Coronel Amaro:	Mas daÃ­ as skills sÃ£o chamadas em sequÃªncia nÃ©?
+00:58:11	Daniel Bergoce:	NÃ£o peguei oque devo fazer alguÃ©m pode me ajudar por favor
+00:59:02	Harrison Leal:	Abri em outra conver...
+[Full message cannot be displayed on this version]
+00:59:43	Bruno Gentil:	Replying to "{81F60F8F-727F-459D-B17E-F3C239764C7B}.png"
+
+@Harrison LealÂ depois vamos fazer uma copia dessa .claude/skills para um .agents/skills
+00:59:54	Bruno Gentil:	Replying to "{81F60F8F-727F-459D-B17E-F3C239764C7B}.png"
+
+Isso vai ajudar o reconhecimento do CODEX
+01:00:17	Daniel Bergoce:	Aqui estava sem internet
+01:00:54	Daniel Bergoce:	Ok muito obrigado
+01:00:54	Erica Souza:	Coloca cd pasta que estÃ¡ seu projeto
+
+Claude
+
+Atualizar os arquivos conforme estÃ¡ nesse projeto  https://github.com/marketingLendario/cohort-de-marketing
+01:00:58	Harrison Leal:	Replying to "{81F60F8F-727F-459D-B17E-F3C239764C7B}.png"
+
+blz
+01:02:11	Marcelo Mafra:	eu acionei o comando do /metodo-funil e ele jÃ¡ buscou  oferbook direto e estÃ¡ trabalhando sem parar, Ã© isso mesmo?
+01:02:14	ALUIZIO C JR:	Tem que pedir para refatorar as skills para o Codex
+01:02:29	Harrison Leal:	Tem algum comando que eu poderia fazer no inicio, para ele adaptar os materiais futuros?
+01:02:36	Bruno Gentil:	Replying to "eu acionei o comando do /metodo-funil e ele jÃ¡ buscou  oferbook direto e estÃ¡ trabalhando sem parar, Ã© isso mesmo?"
+
+Normal, ele ta executando a skill
+01:03:05	Marcelo Mafra:	Replying to "eu acionei o coman..."
+
+Beleza, obrigado
+01:03:17	ALUIZIO C JR:	Tem que gerar contraste no botao
+01:03:21	ALUIZIO C JR:	Ficou bom
+01:03:40	Coronel Amaro:	NÃ£o gosto de botÃ£o redondo
+01:03:49	Paulo Valente:	o prÃ³ximo passo diz:
+
+ðŸŽ¯ PrÃ³ximo passo: rode /pagina-vendas-funil â€” monta a estrutura da pÃ¡gina de vendas (headline â†’ sub â†’ prova â†’ oferta â†’ garantia â†’ CTA) lendo diretamente este copy.md, com o bloco de prova marcado [SEM PROVA NOMEADA AINDA] atÃ© o primeiro depoimento real chegar.
+
+SÃ³ que nÃ£o tenho esse /pagina-vendas-funil
+01:04:02	Paulo Valente:	somente o /pagina-vendas
+01:05:40	Bruno Gentil:	Replying to "Tem algum comando que eu poderia fazer no inicio, para ele adaptar os materiais futuros?"
+
+Na linha do que o Aluizzio trouxe.
+
+Como vocÃª sabe que as SKILLS estÃ£o em .claude/skills, peÃ§a para o CODEX pegar essas skills,  e instalar no .agents/skills do CODEX.
+01:06:04	Harrison Leal:	Reacted to "Na linha do que o Aluizzio trouxe.
+
+Como vocÃª sabe que as SKILLS estÃ£o em .claude/skills, peÃ§a para o CODEX pegar essas skills,  e instalar no .agents/skills do CODEX." with ðŸ‘
+01:06:09	Erica Souza:	/metodo-funil
+01:06:24	Bruno Gentil:	Replying to "Tem algum comando que eu poderia fazer no inicio, para ele adaptar os materiais futuros?"
+
+Sobre refatorar, nem sempre se faz necessÃ¡rios. Mas vou deixar pra alguÃ©m que executou o processo no CODEX comentar.
+01:07:16	Paulo Valente:	Excelente novidade
+01:07:31	Jean:	muito bom
+01:07:32	Paulo Valente:	Quando serÃ¡ isso?
+01:07:39	Mario Sousa:	Isso Ã© Ã‰rica Delivery.
+01:08:28	Roberto Santos:	Por mim pode ser domingo Ã s 3h da manhÃ£ um conteÃºdo desse ðŸ™‚
+01:08:37	Paulo Valente:	Reacted to "Por mim pode ser domingo Ã s 3h da manhÃ£ um conteÃºdo desse ðŸ™‚" with ðŸ˜‚
+01:08:38	Harrison Leal:	Reacted to "Por mim pode ser domingo Ã s 3h da manhÃ£ um conteÃºdo desse ðŸ™‚" with ðŸ˜‚
+01:08:54	Mario Sousa:	Reacted to Por mim pode ser dom... with "ðŸ˜‚"
+01:09:09	Fernanda sussel:	Reacted to "Por mim pode ser domingo Ã s 3h da manhÃ£ um conteÃºdo desse ðŸ™‚" with ðŸ˜‚
+01:09:13	Fran Martins:	Reacted to "Por mim pode ser dom..." with ðŸ˜‚
+01:09:54	Mario Sousa:	Ã‰ aproveitar para clonar cerebro dele.
+01:10:16	Harrison Leal:	agora estou na /Copy Funil
+01:10:18	Paulo Valente:	eu
+01:10:44	Erica Souza:	/copy-funil
+01:10:58	Paulo Valente:	neste momento estou a ler o leads de US$100 milhÃµes
+01:13:23	Paulo Valente:	o mÃ©todo dele estÃ¡ mais que validado
+01:14:39	Fernanda sussel:	e mesmo com equipe, acredito que nÃ£o conseguirÃ­amos ter essa potencia de resultado
+01:14:56	Coronel Amaro:	a minha copy saiu tambÃ©m
+01:16:27	Hergamenes Souza:	Quiz funil
+01:16:34	Harrison Leal:	/quis-funil agora
+01:16:36	Rodrigo ConceiÃ§Ã£o:	quiz
+01:16:37	Harrison Leal:	quiz*
+01:16:47	Roberto Santos:	Webinario/ao vivo
+01:17:15	Coronel Amaro:	meu deu /quiz e /webinario-funil
+01:17:17	Harrison Leal:	ele adapta para a estratÃ©gia gerada
+01:17:48	Coronel Amaro:	ele gerou arquivo de pendencias
+01:18:37	Coronel Amaro:	porque sÃ£o dois tipos diferentes de serviÃ§o
+01:19:38	Harrison Leal:	o design.md entra antes ou depois da aula2?
+01:19:51	Hergamenes Souza:	Erica, faria sentido ativar um prompt/skills ou comando que executasse toda a pipeline de forma automÃ¡tica? Chamando de forma automÃ¡tica etapa por etapaâ€¦
+
+Para agilizar o processo e sÃ³ revisar ao final de tudo?
+01:20:03	Coronel Amaro:	o quiz ficou pronto
+01:20:58	Rodrigo ConceiÃ§Ã£o:	@Erica Souza a minha empresa Ã© B2B ( consultoria de dados, Supplly chain e IA para grandes empresas ), aqui cheguei no quis, mas como vc vÃª esses funis funcionando para B2B, que Ã© bem diferente do que B2C.
+01:21:12	Bruno Gentil:	Lembrando que esse Ã© um programa educacional, a idÃ©ia Ã© que vocÃªs entendam o que a SKILL faz em cada etapa, se fosse tudo automatico vocÃª iria sÃ³ executar sem aprrender o que estÃ¡ acontecendo
+01:21:28	Bruno Gentil:	A SKILL ir pausando Ã© proposital nesse quesito
+01:21:40	Paulo Valente:	excelente @Erica Souza
+01:21:47	Harrison Leal:	Reacted to "A SKILL ir pausando Ã© proposital nesse quesito" with ðŸ‘
+01:22:00	Matheus Oliveira:	Confesso que isso estÃ¡ bem empolgante....
+01:22:08	Harrison Leal:	Reacted to "Confesso que isso estÃ¡ bem empolgante...." with ðŸŽ‰
+01:22:21	Paulo Valente:	Replying to "Lembrando que esse Ã© um programa educacional, a idÃ©ia Ã© que vocÃªs entendam o que a SKILL faz em cada etapa, se fosse tudo automatico vocÃª iria sÃ³ executar sem aprrender o que estÃ¡ acontecendo"
+
+muito bom
+01:22:41	Luis Henrique Klein de Camargo:	Deu vontade de comer pudim agora @Erica Souza hahaha
+01:23:35	Mario Sousa:	Isso nÃ£o se faz... Pudim...ðŸ¤¤
+01:23:47	Coronel Amaro:	Ã‰ pra testar o quiz agora?
+01:23:57	Harrison Leal:	ele gerou as pendÃªncias, e pediu para chamar o /pagina-vendas-funil
+
+Posso gerar o Design.md aqui em outra conversa, e depois enviar aqui na conversa? para ele adaptar ao da empresa?
+01:24:28	Bruno Gentil:	Pessoal, se vocÃªs estÃ£o gostando da aula... Comente "PUDIM"
+01:24:36	Harrison Leal:	PUDIM
+01:24:36	Luis Henrique Klein de Camargo:	Reacted to "Pessoal, se vocÃªs estÃ£o gostando da aula... Comente "PUDIM"" with ðŸ˜‚
+01:24:38	AndrÃ© Mira:	PUDIM
+01:24:41	Jean:	Reacted to "Pessoal, se vocÃªs estÃ£o gostando da aula... Comente "PUDIM"" with ðŸ˜‚
+01:24:46	Harrison Leal:	Reacted to "Pessoal, se vocÃªs estÃ£o gostando da aula... Comente "PUDIM"" with ðŸ˜‚
+01:25:00	Lucas CharÃ£o:	Reacted to "Pessoal, se vocÃªs..." with ðŸ˜‚
+01:25:07	Fernanda sussel:	Pudim
+01:25:11	Paulo Valente:	pudim â¤ï¸â€ðŸ”¥â¤ï¸â€ðŸ”¥
+01:25:20	Erica Souza:	Reacted to "Pessoal, se vocÃªs estÃ£o gostando da aula... Comente "PUDIM"" with ðŸ˜‚
+01:25:34	FLAVIO JUNIOR:	PUDIM (hoje ta melhor, sem muito interrupÃ§Ã£o rssss)
+01:25:43	Vilmar Fernandes Bressan:	ðŸ®
+01:25:55	Sergio Luis Rolemberg Farias:	PUDIM, BOLO DE CHOCOLATE, QUINDIM, COCADA..
+01:26:28	Harrison Leal:	Posso gerar o Design.md aqui em outro chat, e depois enviar aqui na conversa? para ele adaptar aos da empresa?
+antes de chamar a skil /pagina-vendas-funil
+01:28:37	Coronel Amaro:	pediu agora pra rodar o /emai-funil
+01:28:49	Fran Martins:	Replying to "Posso gerar o Design..."
+
+Pode mas cria na mesma pasta pra dps quando acessar nao ficar bagunÃ§ada as pastas design num lugar e funil no outro
+01:28:57	Fran Martins:	Reacted to "pediu agora pra roda..." with ðŸ‘
+01:29:50	Erica Souza:	/pagina-vendas-funil
+01:30:18	Harrison Leal:	Replying to "Posso gerar o Design.md aqui em outro chat, e depois enviar aqui na conversa? para ele adaptar aos da empresa?
+antes de chamar a skil /pagina-vendas-funil"
+
+blz
+01:32:09	Coronel Amaro:	O meu quiz pediu o telefone
+01:32:11	AndrÃ© Mira:	e a oferta de "Ãudios guiados + workbook + bÃ´nus" tambÃ©m vÃ£o ser criados?
+01:33:56	AndrÃ© Mira:	muito bom
+01:35:03	AndrÃ© Mira:	exato
+01:35:12	Sergio Luis Rolemberg Farias:	aparentemente esta tudo certo aqui. Testei o Quis. Como posso me certificar que tudo esta certo?
+01:36:37	Jaya Roberta Almeida:	erica tem a opÃ§Ã£o lÃ¡ n F12
+01:36:53	Jaya Roberta Almeida:	de ver mobile
+01:37:14	Erica Souza:	/email-funil
+01:38:49	Sergio Luis Rolemberg Farias:	nÃ£o estou no  email
+01:39:30	Coronel Amaro:	jÃ¡ rodei o /email-funil, agora indo para o /whatsapp-funil
+01:39:57	Paulo Valente:	estou no /conteudo-funil
+01:40:40	Harrison Leal:	agora fiquei curioso pra ver o da Fran
+01:40:59	AndrÃ© Mira:	DÃºvida: a especialista pode nÃ£o ter possibilidade de criar esse Ebook ou outra oferta ou podemos querer lanÃ§ar rapidamente uma oferta e/ou Lead Magnet (por exemplo). Nesse caso se pedir para o claude pode ficar algo genÃ©rico, vamos ter algo sobre como criar uma Oferta TOP (skill, etc) tal como estamos a ver da importÃ¢ncia do Offerbook, copy, funil, etc. Mesma da criaÃ§Ã£o da Oferta/Produto em si ou isso sera no futuro no cohort de Produto ou no de Vendas?
+01:43:45	Rodrigo ConceiÃ§Ã£o:	@Fran Martins mas isso consolidado aparece em qual parte?
+01:44:20	Rodrigo ConceiÃ§Ã£o:	O meu esta ficando tudo meio solto, estava tentandojuntar tudo.
+01:44:24	Rodrigo ConceiÃ§Ã£o:	Ok.
+01:44:32	Paulo Valente:	Replying to "@Fran Martins mas isso consolidado aparece em qual parte?"
+
+sÃ£o os html gerados durante a jornada
+01:44:55	Rodrigo ConceiÃ§Ã£o:	Sim, mas isso de juntar a Aula 1 com a aula 2 e as fases.
+01:44:59	Rodrigo ConceiÃ§Ã£o:	Ã“timo.
+01:47:51	Erica Souza:	/conteudo-funil
+01:48:16	AndrÃ© Mira:	Reacted to "/conteudo-funil" with â¤ï¸
+01:48:31	Glauco Freitas:	DÃ¡ para exportar essa esteira de e-mails direto para algum sistema de envio de e-mails ou tem que cadastrar 1 por 1?
+01:49:45	Harrison Leal:	nas aulas do cohort fundamentals, fala mais sobre MCP e API?
+01:50:02	Harrison Leal:	top
+01:50:05	Roberto Santos:	Ã‰ sÃ³ pedir o claude pra criar o prompt para a IA do active campaign e ele vai criar a automaÃ§Ã£o toda, depois voce sÃ³ altera o conteÃºdo dos emails ðŸ™‚
+01:50:09	Harrison Leal:	qual deles? nÃ£o entendi
+01:50:14	Harrison Leal:	a voz de vcs estÃ¡ baixa
+01:50:30	ALUIZIO C JR:	Depois falem mais sobre ferramentas para nÃ³s
+01:50:32	Rodrigo ConceiÃ§Ã£o:	Para mim esta ok.
+01:50:36	FLAVIO JUNIOR:	Pra mim ta normal a voz
+01:50:40	Harrison Leal:	Reacted to "Ã‰ sÃ³ pedir o claude pra criar o prompt para a IA do active campaign e ele vai criar a automaÃ§Ã£o toda, depois voce sÃ³ altera o conteÃºdo dos emails ðŸ™‚" with ðŸ‘
+01:50:42	FLAVIO JUNIOR:	Ta bem audivel
+01:50:44	ALUIZIO C JR:	Quais as que vcs usam
+01:51:31	Harrison Leal:	Terminou o Design.md aqui, agora chamei a /pagina-vendas
+01:51:54	Coronel Amaro:	Agora quer parar para resolver as pendÃªncias... Creio que Ã© melhor resolver isso antes de seguir. O que pensam a respeito?
+01:52:04	Harrison Leal:	agora ficou show
+01:52:06	Rodrigo Feldman:	Caramba que diferenÃ§a! Bom esse mic hein
+01:52:46	Coronel Amaro:	/recuperacao-funil saude-mental-luciana antes de rodar essa parte ele sugiriu que parasse
+01:52:49	Harrison Leal:	agora sÃ³ trocar a cÃ¢mera fixada pela da Ã‰rica
+01:53:07	Rodrigo Feldman:	top!
+01:53:15	Coronel Amaro:	Alegou que jÃ¡ haviam muitas peÃ§as pendentes
+01:53:20	Harrison Leal:	kkkkkkkkk
+01:53:23	Sergio Luis Rolemberg Farias:	Reacted to "/conteudo-funil" with â¤ï¸
+01:53:51	ALUIZIO C JR:	Cohort de Live tb
+01:54:02	Harrison Leal:	Reacted to "Cohort de Live tb" with ðŸ˜‚
+01:55:31	Harrison Leal:	manda, pfv
+01:55:56	Harrison Leal:	franmartins.lima
+01:56:36	Erica Souza:	academialenaria
+01:56:38	Erica Souza:	ericaecls
+01:57:15	ALUIZIO C JR:	Falem sobre ferramentas que vcs usam, quais as mais indicadas para e-mail e publicaÃ§Ã£o
+01:57:34	ALUIZIO C JR:	Nao conheÃ§o
+01:57:50	Sergio Luis Rolemberg Farias:	da para enviar o arquivo hormozi-8oox.zip    aqui?
+01:57:54	ALUIZIO C JR:	explica mais sobre isso, pois nao sou do meio
+01:58:15	FLAVIO JUNIOR:	Go hight level tem se nÃ£o me engano um CRM tambem White label
+01:58:18	Fernanda sussel:	bem top essa estrutura
+02:02:15	Bruno Gentil:	Replying to "da para enviar o arquivo hormozi-8oox.zip    aqui?"
+
+Bom dia, Sergio.
+
+Eu acabei de reenviar no grupo do WP da turma.
+02:03:38	Erica Souza:	/recuperacao-funil
+02:04:37	Roberto Santos:	Fran, GHL tem limite de disparo por e-mail igual o AC?
+02:05:06	Rodrigo ConceiÃ§Ã£o:	o meu ainda esta terminando o funil
+02:07:08	Jean:	em relaÃ§Ã£o a copy, tem algum squad trabalhando nelas ou alguma forma de pedir variaÃ§Ãµes de estilo para depois prosseguir? quero tentar evitar ao mÃ¡ximo a copy estilo IA
+02:08:19	Jean:	Ã³timo, obrigado
+02:08:29	ALUIZIO C JR:	Squad Storytelling e Copy vcs vÃ£o mandar pra gente ?
+02:11:18	Harrison Leal:	ele jÃ¡ cria atÃ© o fluxo, kkkk mds
+02:12:24	Fran Martins:	Replying to "Fran, GHL tem limite..."
+
+Cobra por disparo, mas Ã© bem baratinho, nem se compara com o active, nao tenho ctza se tem limite
+02:13:17	Paulo Valente:	ðŸŽ‰ Aula 02 concluÃ­da. O funil completo
+02:13:27	Paulo Valente:	Reacted to "ðŸŽ‰ Aula 02 concluÃ­da. O funil completo" with ðŸš€
+02:14:33	Erica Souza:	/backend-funil
+02:14:55	Erica Souza:	Reacted to "ðŸŽ‰ Aula 02 concluÃ­da. O funil completo" with ðŸš€
+02:19:46	Bruno Gentil:	@Sergio Luis Rolemberg FariasÂ ve se consegue agora ðŸ‘†
+02:20:32	Erica Souza:	/cro-funil
+02:20:41	Sergio Luis Rolemberg Farias:	agora sim, Obrigado, Gentil
+02:21:00	Harrison Leal:	Reacted to "hormozi-800x.zip" with ðŸ‘
+02:21:47	Sergio Luis Rolemberg Farias:	Reacted to "@Sergio Luis Rolemberg FariasÂ ve se consegue agora ðŸ‘†" with ðŸ‘
+02:22:30	Leonardo Damaceno:	Todos trabalhando no...
+[Full message cannot be displayed on this version]
+02:23:28	Erica Souza:	Reacted to "Todos trabalhando no..." with ðŸ‘
+02:24:16	Jean:	Replying to "Todos trabalhando no..."
+
+opa Leonardo, por onde fez isso?
+02:24:19	Jean:	Reacted to "Todos trabalhando no..." with ðŸ‘
+02:25:01	Harrison Leal:	DÃšVIDA
+02:25:57	FLAVIO JUNIOR:	A voz do especialista Ã© para uma pessoa. E quando nÃ£o tem especialista? No meu caso vai ser um aplicativoâ€¦ Ã© um produto nÃ£o uma pessoa
+02:28:29	Bruno Gentil:	Replying to "A voz do especialista Ã© para uma pessoa. E quando nÃ£o tem especialista? No meu caso vai ser um aplicativoâ€¦ Ã© um produto nÃ£o uma pessoa"
+
+Tenta explorar a "voz do cliente" exemplo... Antes de conhecer esse APP eu demorava "X horas" pra fazer tal coisa... Agora faÃ§o em minutos
+02:29:17	Bruno Gentil:	Replying to "A voz do especialista Ã© para uma pessoa. E quando nÃ£o tem especialista? No meu caso vai ser um aplicativoâ€¦ Ã© um produto nÃ£o uma pessoa"
+
+SÃ©ria ao invÃ©s de exercer autoridade, gerar empatia... se posicionar como alguÃ©m como o cliente que vocÃª quer atingir.
+02:29:28	Erica Souza:	Reacted to "SÃ©ria ao invÃ©s de exercer autoridade, gerar empatia... se posicionar como alguÃ©m como o cliente que vocÃª quer atingir." with â¤ï¸
+02:29:53	Matheus Oliveira:	Como faria para documentar o que deu bom e o que nÃ£o deu bom dos resultados para rodar as prÃ³ximas vezes e otimizar? Um .md com tudo, as mÃ©tricas e tal e o claude resolve?
+02:30:20	Matheus Oliveira:	Acho que isso entra na parte de dados nas aulas posteriores ne?
+02:31:37	Fran Martins:	Replying to "Como faria para docu..."
+
+Vai ter aqui na skill KPI
+02:31:44	Fran Martins:	Replying to "Acho que isso entra ..."
+
+Sim tbm
+02:32:02	Matheus Oliveira:	Replying to "Como faria para documentar o que deu bom e o que nÃ£o deu bom dos resultados para rodar as prÃ³ximas vezes e otimizar? Um .md com tudo, as mÃ©tricas e tal e o claude resolve?"
+
+Beleza, vlw
+02:33:50	Erica Souza:	/mockup-produto-funil
+02:34:21	Leonardo Damaceno:	Replying to "Todos trabalhando no..."
+
+Foi um app flutuante que eu crie pra medir os usos, janela, ctx modelo e operaÃ§Ã£o.
+02:34:41	ALUIZIO C JR:	Para os clientes o melhor Ã© usar o mesmo projeto e trabalhar com pastas por cliente dentro do mesmo projeto ? ele consegue nao misturar os clientes ?
+02:34:42	Leonardo Damaceno:	Replying to "Todos trabalhando no..."
+
+e quantas CLIS estÃ£o ativas mesmo se forem sub agentes
+02:37:52	Jean:	Reacted to "Foi um app flutuante que eu crie pra medir os usos, janela, ctx modelo e operaÃ§Ã£o." with ðŸ‘ðŸ»
+02:42:29	Harrison Leal:	top, isso Ã© legal pra nos entendermos melhor o fluxo
+02:42:31	Harrison Leal:	faz sentido
+02:42:56	Harrison Leal:	concordo
+02:46:40	Harrison Leal:	foi enviado esse mapa mental tbm?
+02:46:57	Mario Sousa:	O objetivo tb nÃ£o Ã© virar um Fran ou uma Ã‰rica.
+02:47:12	ALUIZIO C JR:	Isso Ã© bem importante conhecer o conceito
+02:47:41	Bruno Galego:	Ã© possÃ­vel partilhar o link desse map
+02:47:47	Harrison Leal:	isso
+02:47:54	Bruno Gentil:	Uma coisa que eu gosto bastante de fazer Ã© pedir pra IA me explicar o fluxo ou o SQUAD, e ai podemos atÃ© direcionar... Explique para um leigo... Explique como se eu tivesse 12 anos... Monte um roteiro de estudos para que eu apreenda o suficiente para fazer minhas prÃ³prias SKILLS
+02:48:10	Bruno Gentil:	Use esse SQUAD como ponto de partida
+02:49:16	ALUIZIO C JR:	Reacted to "Uma coisa que eu gosto bastante de fazer Ã© pedir pra IA me explicar o fluxo ou o SQUAD, e ai podemos atÃ© direcionar... Explique para um leigo... Explique como se eu tivesse 12 anos... Monte um roteiro de estudos para que eu apreenda o suficiente para fazer minhas prÃ³prias SKILLS" with ðŸ‘ðŸ¼
+02:49:25	Harrison Leal:	Reacted to "Uma coisa que eu gosto bastante de fazer Ã© pedir pra IA me explicar o fluxo ou o SQUAD, e ai podemos atÃ© direcionar... Explique para um leigo... Explique como se eu tivesse 12 anos... Monte um roteiro de estudos para que eu apreenda o suficiente para fazer minhas prÃ³prias SKILLS" with ðŸ‘
+02:49:30	Diogo Rocha:	Bom dia pessoal! SÃ³ consegui chegar agoraâ€¦ tem aquele html maroto com o plano da aula?
+02:49:43	Marcelo Mafra:	pode compartilhar o link do figma?
+02:49:54	Erica Souza:	https://www.figma.com/board/CaMQd6pvtHXOh1DnV07jiq/COHORT-MARKETING?node-id=745-827&p=f&t=lCLRoLCmbkHpQQuB-0
+02:50:05	Marcelo Mafra:	Reacted to "https://www.figma...." with ðŸ‘
+02:50:28	ALUIZIO C JR:	Ajuda bastante
+02:51:58	Fran Martins:	Replying to "Bom dia pessoal! SÃ³ ..."
+
+Ã‰ o guia do aluno
+02:52:17	Matheus Oliveira:	Obrigado pelas respostas
+02:53:35	Harrison Leal:	da para atualizar isso na skill, nÃ£o?
+02:53:38	Diogo Rocha:	onde estao as skills da aula de hj?
+02:53:41	Harrison Leal:	show
+02:54:04	Harrison Leal:	Replying to "onde estao as skills da aula de hj?"
+
+https://github.com/marketingLendario/cohort-de-marketing
+02:54:18	Rodrigo Feldman:	Replying to "onde estao as skills..."
+
+Na pasta do github. Da git pull antes de iniciar na pasta que usou semana passada
+02:54:21	Paulo Valente:	Excelente
+02:54:26	Harrison Leal:	Replying to "onde estao as skills da aula de hj?"
+
+sÃ³ pedir para ele atualizar as pÃ¡ginas, foi adicionado no repositÃ³rio a aula 2
+02:54:31	Diogo Rocha:	Replying to "onde estao as skills..."
+
+ah tem que atualizar o repo ne?
+02:55:19	Matheus Oliveira:	Replying to "onde estao as skills da aula de hj?"
+
+@Diogo Rocha tem, sim
+02:57:17	Erica Souza:	https://www.figma.com/board/CaMQd6pvtHXOh1DnV07jiq/COHORT-MARKETING?node-id=745-827&p=f&t=lCLRoLCmbkHpQQuB-0
+03:02:08	ALUIZIO C JR:	Trabalhand com varios clientes no mesmo projeto como fica a questÃ£o do design md, imagina se cada cliente tiver um design diferente ele consegue se virar nessa questÃ£o ?
+03:03:32	Rodrigo ConceiÃ§Ã£o:	@Fran Martins isso mesmo.
+Tenho a captura em eventos patrocinados tb.
+03:04:16	Rodrigo ConceiÃ§Ã£o:	ah beleza.
+03:05:00	Paulo Valente:	@Erica Souza o seu som estÃ¡ baixo
+03:14:18	Paulo Valente:	ou serviÃ§o
+03:17:43	Harrison Leal:	top
+03:20:23	Paulo Valente:	manda o linnk
+03:22:38	Marcelo Mafra:	o funil de vendas Ã© dependente da jornada de compra do cliente
+03:25:00	Harrison Leal:	JÃ¡ fizeram o aprimor...
+[Full message cannot be displayed on this version]
+03:25:32	Harrison Leal:	Nem parece que Ã© uma conta Plus, GPT nÃ£o ta ajudando
+03:30:54	Harrison Leal:	o que eu ia falar agora, o projeto acredito que esteja configurado para quem vai iniciar um projeto do zero, mas percebi nas etapas se ele pergunta o que a empresa jÃ¡ faz, ou jÃ¡ fez, testou, etc..
+03:31:10	Erica Souza:	Sim sim, ele vai perguntando se tem
+03:33:22	Leonardo Damaceno:	Replying to "JÃ¡ fizeram o aprimor..."
+
+SessÃ£o pra fazer o processo inteiro sem falha tem que ser de 100 dÃ³lares com a janela vazia. Muita pesquisa e muito documento. Ãˆ um processo super longo.
+03:33:26	ALUIZIO C JR:	Vc pode adaptar para seu prÃ³prio uso
+03:33:51	Leonardo Damaceno:	Replying to "JÃ¡ fizeram o aprimor..."
+
+E tambÃ©m se tu tem otimizaÃ§Ãµes do teu claude e cÃ³dex isso diminui o uso ao usar a skiill
+03:33:55	Erica Souza:	Reacted to "Vc pode adaptar para seu prÃ³prio uso" with ðŸ‘
+03:34:12	Roberto Santos:	Sim, esttÃ¡
+03:36:14	Fran Martins:	Reacted to "Sim, esttÃ¡" with â¤ï¸
+03:37:16	Fran Martins:	Reacted to "o que eu ia falar ag..." with ðŸ‘
+03:40:45	Harrison Leal:	Diego
+03:46:19	Leonardo Damaceno:	Replying to "JÃ¡ fizeram o aprimor..."
+
+No caso o uso de tokens.
+03:47:26	Luis Henrique Klein de Camargo:	NinguÃ©m fica pra trÃ¡s Anibal ðŸ«¶
+03:47:38	Erica Souza:	Reacted to "NinguÃ©m fica pra trÃ¡s Anibal ðŸ«¶" with â™¾ï¸
+03:48:52	Rodrigo ConceiÃ§Ã£o:	legal isso @Fran Martins, depois compartilha isso conosco.
+03:48:53	Leonardo Damaceno:	Replying to "Trabalhand com varios clientes no mesmo projeto como fica a questÃ£o do design md, imagina se cada cliente tiver um design diferente ele consegue se virar nessa questÃ£o ?"
+
+Avaliando o processo que foi enviado lÃ¡ no Allan, tu consegue criar um Design.md em 30 minutos com o claude designe. Bem rÃ¡pido.  E se for algo mais simples, a skiil do designe MD suga entre aspas o designe md de algum lugar que tu acredite que Ã© interessante.
+03:49:58	Leonardo Damaceno:	Replying to "Trabalhand com varios clientes no mesmo projeto como fica a questÃ£o do design md, imagina se cada cliente tiver um design diferente ele consegue se virar nessa questÃ£o ?"
+
+O ideal Ã© ter um portfolio de MDS  com cores e paletas pra agilizar os clientes, nÃ£o tem atalho, e como fazer trafego ou conteÃºdo. Quanto mais material pronto @ALUIZIO C JR mais rÃ¡pido Ã© o processo~.
+03:50:14	Leonardo Damaceno:	Replying to "JÃ¡ fizeram o aprimor..."
+
+@Harrison Leal
+03:52:05	ALUIZIO C JR:	Goias
+03:52:25	Harrison Leal:	Reacted to "SessÃ£o pra fazer o processo inteiro sem falha tem que ser de 100 dÃ³lares com a janela vazia. Muita pesquisa e muito documento. Ãˆ um processo super longo." with ðŸ¥²
+03:52:53	Harrison Leal:	vc tbm precisa ser um bom comprador tbm, nÃ©
+03:53:06	Fran Martins:	Reacted to "Goias" with â¤ï¸
+03:54:15	Harrison Leal:	JÃ¡ serve de aprendizado tbm
+03:54:32	ALUIZIO C JR:	ahh ok, obrigado
+03:54:54	ALUIZIO C JR:	Bussiness Ã© interessante
+03:55:19	ALUIZIO C JR:	@Anibal Coelho Lima estou em Brasilia se precisar de ajuda estou por aqui
+03:55:22	Harrison Leal:	ah, dÃºvida @Erica Souza sobre a produÃ§Ã£o de criativos serÃ¡ em uma aula extra separada?
+03:55:31	Fran Martins:	Replying to "ah, dÃºvida @Erica So..."
+
+Aula 03
+03:55:44	Harrison Leal:	Reacted to "Aula 03" with ðŸ‘
+03:56:02	Erica Souza:	Replying to "ah, dÃºvida @Erica So..."
+
+O Rafa vai mostrar Harrison, mas tem ali tambÃ©m a skill do funil que faz criativos com design.md
+03:56:53	Harrison Leal:	Replying to "ah, dÃºvida @Erica Souza sobre a produÃ§Ã£o de criativos serÃ¡ em uma aula extra separada?"
+
+@Erica Souza show, no guia do aluno fala qual delas chamar?
+03:57:03	Harrison Leal:	ganhou o coraÃ§Ã£o da @Fran Martins agora
+03:57:21	ALUIZIO C JR:	SÃ³ nao teve Pro de queijo hoje
+03:57:24	ALUIZIO C JR:	PAo
+03:58:01	Harrison Leal:	Replying to "SÃ³ nao teve Pro de queijo hoje"
+
+vdd, kkk 
+comeram antes da aula e nem dividiram
+03:58:15	Fran Martins:	Replying to "ah, dÃºvida @Erica So..."
+
+/conteudo-funil
+03:58:49	MariaHelena Garozzi:	VocÃªs da academia sÃ£o muito maravilhosos
+03:59:42	Mario Sousa:	fazer o stories e nÃ£o publicarâ€¦ =)
+04:00:52	ALUIZIO C JR:	Muito Boa Aula, parabÃ©ns meninas
+04:01:10	Glauco Freitas:	Obrigado, meninas
+04:01:15	ALUIZIO C JR:	Valeu pessoal
+04:01:17	Fernanda sussel:	orbigada meninas

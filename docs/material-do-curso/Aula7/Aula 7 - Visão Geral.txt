@@ -1,0 +1,59 @@
+Aula 7 - Cohort de Mkt
+
+Visão Geral
+
+Conduzido por: Bruno Gentil.
+
+1. Setup técnico das 5 Skills
+
+5 Skills principais trabalhadas na aula, incluindo reaproveitamento do "zelador" (verificação de ambiente) da aula anterior.
+
+Claude Code lê as Skills em .claude/, Codex em .agents/ — mantidos sincronizados a partir da 2ª/3ª aula.
+
+O analista de dados verifica automaticamente se o .env já tem as credenciais da Meta configuradas.
+
+2. Configuração detalhada da API Meta (passo a passo ao vivo)
+
+Fluxo: criar conta no Meta for Developers (cria o app) + no Meta Business Suite (vincula usuário e ativos) — as duas plataformas precisam estar sincronizadas.
+
+Necessário gerar múltiplos tokens: token de usuário do sistema (para dados de anúncio), token de usuário via Graph Explorer (para engajamento orgânico — curtidas/comentários), e o App Secret.
+
+"Casos de uso" na API da Meta = permissões atreladas aos grafos (Facebook, Instagram e WhatsApp têm caminhos diferentes mesmo sendo tratados como "a mesma coisa").
+
+Reconhecido como o processo mais complicado da configuração — Bruno chamou de "chatinho", mas reforçou que essa fricção é o preço da segurança da Meta (difícil dar acesso indevido sem querer).
+
+3. Lógica de integração com Checkout
+
+A Skill não usa o checkout nativo da Meta — foi criada lógica própria: se o aluno tiver checkout configurado (ex.: Hotmart), o agente usa esses dados; senão, permite configurar outro checkout.
+
+Boa parte do trabalho do "analista de dados" é justamente construir essas lógicas de associação quando a integração direta não existe (ex.: inferir vendas por links de checkout, mesmo sem 100% de precisão).
+
+4. Funcionamento do painel e das Skills em cadeia
+
+O analista de dados segue etapas em sequência: verificação de ambiente (via "zelador") → coleta de dados via API (janela de 90 dias) → geração de painel → análise de sentimento dos comentários.
+
+Problemas técnicos ao vivo: painel não atualizou automaticamente porque uma sub-Skill (subagente) rodou antes da anterior terminar — travamento no processo de handoff entre Skills.
+
+A Aula 4 retroalimenta a Aula 1 (estratégia/funis), mas não é uma dependência técnica direta — é uma dependência de planejamento.
+
+5. Análise de frequência e comportamento do lead
+
+Insight prático: um lead pode ser impactado 2-3 vezes até "aquecer" e clicar, mas dificilmente clica mais de uma vez — repetir frequência para aquecimento é válido, mas não gera múltiplos cliques da mesma pessoa.
+
+Quando há checkout da Meta conectado, o indicador da própria plataforma já traz valor de venda e adição ao carrinho — dado que Bruno prefere remover da própria análise por não considerar referência confiável.
+
+Sobre segmentação por gênero: a Academia direciona pouco por esse parâmetro, preferindo outros critérios de perfil que a Meta não fornece diretamente.
+
+6. Feedback dos alunos sobre o cohort (parte final, bem extensa)
+
+Roberto Santos (que executou tudo "em campo de batalha", rodando um produto real): elogiou a entrega, mas apontou "gaps" — comparou a uma "Ferrari sem combustível", faltando só ajustes finais.
+
+Flávio Junior (Advanced T1) sugeriu liberar acesso às gravações/atualizações futuras para turmas anteriores, citando como um cohort de IA parecido (do "Ala") melhorou muito da T1 para a T2 ao fazer isso.
+
+Bruno Gentil recebeu os feedbacks de forma aberta, reforçando a cultura da Academia de valorizar críticas construtivas em vez de "métricas de vaidade" (elogios vazios que escondem insatisfação real — o "desligamento silencioso").
+
+7. Encerramento
+
+Grupo seguirá ativo nos PS de terça e sexta; pontos de calibragem contínuos entre entregas e feedbacks dos alunos.
+
+Possibilidade de aula adicional do Rafa (especialista em tráfego) aprofundando mais a parte de dados.

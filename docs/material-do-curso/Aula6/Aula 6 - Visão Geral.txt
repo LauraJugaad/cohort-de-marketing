@@ -1,0 +1,76 @@
+Aula 6 - Cohort Mkt
+
+Visão Geral
+
+onduzido por: Adriano De Marqui, Marllon Blando e Alan Nicolas. Apresentação de: João Pedro Rodrigues (JP) — designer e desenvolvedor com +10 anos de experiência em LPs. Participantes: Rafael Costa, Leonardo Damaceno, Renata Baldissara-Kunnela, Marllon Blando, Matheus Oliveira, Fran Martins. Aula bônus do Co-Host de Marketing — processo criativo de LP de alta conversão: princípios, identidade visual, estrutura por blocos e construção com Claude Code.
+
+Princípios fundamentais de LP de alta conversão
+Design serve a copy: sem copy forte, design não faz milagre. O design potencializa a mensagem, não a substitui
+
+Intencionalidade: cada elemento (cor, imagem, efeito, fonte) precisa ter um "porquê" claro. Se não tem motivo forte, não está na página
+
+Harmonia: a página deve guiar o usuário do início ao fim de forma fluida, sem caos visual
+
+Domínio do tempo de tela: o objetivo é ditar o ritmo de leitura — se o usuário controla o ritmo, pula direto para o preço. Cada bloco deve capturar a atenção e manter a pessoa no fluxo
+
+Mobile-first obrigatório: +65% dos usuários acessam pelo celular. Texto centralizado e estrutura vertical funcionam melhor no mobile. Efeitos de desktop (backgrounds elaborados, animações horizontais) frequentemente prejudicam a legibilidade mobile
+
+Design sofisticado não é universal: público de ticket alto (R$12.000, R$500.000) exige design limpo, sóbrio, sem excesso. Público de massa funciona melhor com páginas mais diretas e até "amadoras" — parece mais orgânico. Testar com o público específico é a única forma de saber
+
+Etapas do processo criativo (metodologia JP)
+1. Identidade visual (3 pilares):
+
+Tipografia: cada estilo de fonte transmite um sentimento. Serifadas remetem a tradição/autoridade; sem serifa a modernidade. Exemplo: site de advogado com público premium → tipografia sóbria; advogado para gamers → tipografia mais dinâmica
+
+Paleta de cores: cores específicas por nicho e persona. Advogado premium → azul marinho, verde escuro, dourado. Não existe uma cor universal — o público define
+
+Referências visuais: pesquisar no Pinterest, Awwwards e sites de concorrentes de alto volume de tráfego. Entender o padrão que funciona para aquela audiência específica antes de criar
+
+2. Estrutura por blocos (mapeamento antes de construir):
+
+JP mapeia a copy em um documento primeiro: headline, sub-headline, CTA, seção de problema, agitação, transição, solução, prova social, objeções, oferta. Cada bloco vira uma seção da página
+
+A cada transição de bloco temático → mudar o fundo (claro para escuro ou vice-versa) para criar o ritmo visual e sinalizar que a narrativa avançou
+
+Grid e espaçamento: múltiplos de 8px para gaps entre elementos. No mobile, o espaçamento é o que cria a "respiração" e impede que o usuário confunda sessões
+
+3. Micro interações e efeitos:
+
+Botão com pulsação (CTA principal) — chama atenção sem tirar foco da copy
+
+Efeito hover (mouse over) com setas ou bordas animadas — sutil, não distrai
+
+Animação de entrada dos cards (cards sobem ao entrar no viewport) — cria dinamismo sem ruído
+
+Mudança de cor de fundo ao rolar — reforça a transição narrativa (ex.: começa escuro → solução = claro)
+
+Regra: excesso de efeitos retira o foco da copy. Cada efeito deve ter função, não ser decoração
+
+4. Mobile-first na prática:
+
+Verificar sempre se o background e as animações do desktop funcionam no mobile antes de publicar
+
+Padrão vertical (um elemento abaixo do outro) + centralização do texto = melhor performance mobile na maioria dos casos
+
+Texto muito longo → coluna mais estreita (estilo blog) para leitura mais rápida
+
+Testes A/B e otimização
+Micro ajustes: trocar uma variável por vez (headline, cor do botão, layout do hero) — senão não dá para saber o que gerou a mudança
+
+Período mínimo de 3 dias por teste para ter dados suficientes
+
+Ferramentas de mapa de calor: Hotjar (referência) e Microsoft Clarity (gratuito, já usado na Academia Lendária) — mostram onde o usuário clica, até onde rola, onde abandona
+
+Construção com Claude Code vs. WordPress
+JP migrou do WordPress para o Claude Code — e não voltaria. Todo o escopo que o WordPress cobria, o Claude Code entrega com mais flexibilidade e controle
+
+Abordagem de JP: vai bloco por bloco, sessão por sessão, baseado na copy e no mapeamento. Não usa IA para "jogar tudo e receber a página pronta" — usa para executar cada decisão criativa que já tomou. O repertório e a intencionalidade são humanos; a execução é da IA
+
+Animações com IA: JP criou animações (ex.: frame único animado com efeito de globo para a Academia Lendária) gerando a imagem com IA e pedindo para animar
+
+Alan Nicolas — contexto de modelos (abertura da sessão)
+Setup atual: Fable (análise de base de código e ideias) + Grok (execução, 3-4x mais rápido que o Codex em tarefas de implementação) + Codex (revisão, testes e casos com dependências muito amarradas)
+
+Quime: Alan vai testar nos próximos dias e trazer feedback (benchmarks "maravilhosos" circulando)
+
+Rafael Costa: sessão extra de 6h foi a continuação da Aula 3 — repositório atualizado com o Marketing Studio

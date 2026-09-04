@@ -1,0 +1,465 @@
+Aula 7 - Cohort Mkt
+
+Chat da Aula
+
+00:16:47	Caio Farias:	Bom dia.
+00:17:12	Bruno Gentil:	Vamos dar aqueles 5/10 min pra todo mundo entrar
+00:18:47	Rodrigo ConceiÃ§Ã£o:	BrunÃ£o sÃ³ diz algo para eu ver se o som esta ok, por favor.
+00:19:15	Rodrigo ConceiÃ§Ã£o:	obrigado, funcionou
+00:19:30	Coronel Amaro:	Bom dia
+00:20:45	Caio Farias:	Bom dia, Bruno. Posso enviar o link para duas pessoas do meu time ou sÃ³ o meu e-mail tÃ¡ liberado?
+00:20:58	Nelson Rodrigues:	OlÃ¡, estou transcrevendo esta chamada com minha extensÃ£o Tactiq AI. https://tactiq.io/r/transcribing
+00:21:31	Caio Farias:	Faz sentido. Beleza.
+00:22:00	FLAVIO JUNIOR:	E tambem para entrar nas call o e-mail tem que estar cadastrado nÃ©?
+00:22:08	Harrison Leal:	FaÃ§am um excepcional dia!
+00:22:23	PedagÃ³gico Academia LendÃ¡r[IA]:	Reacted to "FaÃ§am um excepcio..." with ðŸ‘Š
+00:23:37	FLAVIO JUNIOR:	Quem fala que e-mail morreu nÃ£o ta no meio corporativo.
+00:23:49	PedagÃ³gico Academia LendÃ¡r[IA]:	Exato FlÃ¡vio
+00:24:43	Eduardo Trindade:	Bom dia pessoal!
+00:24:56	Marcelo Mafra:	Bom dia!
+00:25:28	Marcello Junqueira:	Bom dia LendÃ¡rios
+00:25:54	Luis Henrique Klein de Camargo:	Vai ter hackathon esse ano Bruno?
+00:26:03	Luis Henrique Klein de Camargo:	Hahahaha
+00:26:07	Luis Henrique Klein de Camargo:	Saudades do bom hackathon
+00:26:11	Lucas CharÃ£o:	Estamos sedentos por um evento presencial kkkk
+00:26:20	Harrison Leal:	pescou sem isca, kkk
+00:26:24	Luis Henrique Klein de Camargo:	Exatamente @Lucas CharÃ£o hahahaha
+00:26:25	Marcello Junqueira:	OlÃ¡, estou transcrevendo esta chamada com minha extensÃ£o Tactiq AI. https://tactiq.io/r/transcribing
+00:26:26	Matheus Oliveira:	Bom dia
+00:26:35	Luis Henrique Klein de Camargo:	Reacted to "Estamos sedentos por um evento presencial kkkk" with ðŸ˜‚
+00:26:38	Lucas CharÃ£o:	Reacted to "Exatamente @Lucas ..." with ðŸ˜‚
+00:26:38	Luis Henrique Klein de Camargo:	Reacted to "Estamos sedentos por um evento presencial kkkk" with â¤ï¸
+00:26:49	Luis Henrique Klein de Camargo:	Replying to "pescou sem isca, kkk"
+
+Peixe faminto Ã© assim hahaha
+00:26:54	Luis Henrique Klein de Camargo:	Reacted to "pescou sem isca, kkk" with â¤ï¸
+00:26:58	Luis Henrique Klein de Camargo:	Reacted to "pescou sem isca, kkk" with ðŸ˜‚
+00:27:54	Coronel Amaro:	OlÃ¡, estou transcrevendo esta chamada com minha extensÃ£o Tactiq AI. https://tactiq.io/r/transcribing
+00:34:07	Nelson Rodrigues:	pull
+00:34:16	Eduardo Trindade:	Reacted to "pull" with ðŸ‘
+00:34:53	Harrison Leal:	push ou pull?
+00:35:08	Bruno Gentil:	git pull -u main
+00:35:46	Harrison Leal:	estou localizando aqui o git da academia
+00:36:02	Bruno Gentil:	https://github.com/marketingLendario/cohort-de-marketing#
+00:37:03	RENATA BENETTI:	Depois gostaria de dar um depoimento
+00:37:07	Nelson Rodrigues:	Feito, jÃ¡ tenho
+00:37:13	Lucas CharÃ£o:	Reacted to "Depois gostaria de..." with â¤ï¸
+00:37:49	Paulo Valente:	@Bruno Gentil coloca o comando completo p.f.
+00:38:55	Paulo Valente:	Replying to "@Bruno Gentil coloca o comando completo p.f."
+
+Ok
+00:38:56	Leandro Gomes Soares:	Instalei
+00:39:42	Paulo Valente:	Replying to "@Bruno Gentil coloca o comando completo p.f."
+
+jÃ¡ instalei
+00:42:21	Harrison Leal:	Replying to "git pull -u main"
+
+no codex deu erro, e sugeriu usar git pull origin main
+00:43:22	Harrison Leal:	Ainda nÃ£o, mas enviaram um doc para seguirmos, poderia abordar um pouco sobre API
+00:49:57	Leandro Gomes Soares:	api Ã© como uma ferramenta se comunica para outra
+00:50:04	Leandro Gomes Soares:	para ninguÃ©m ver eles tem uma chave
+00:50:13	Leandro Gomes Soares:	q ai pode comunicar uma com a outra
+00:50:23	Leandro Gomes Soares:	ai vc envia dados  ou solicita dados
+00:54:19	Harrison Leal:	estou tentando logar, fala que vai chegar um sms, mas nunca chegou
+00:55:10	Fran Martins:	Replying to "estou tentando logar..."
+
+Tem o autenticador/ email
+00:57:12	Harrison Leal:	Replying to "estou tentando logar, fala que vai chegar um sms, mas nunca chegou"
+
+Quando eu clico em comeÃ§ar, ele jÃ¡ me joga direto para essa pÃ¡gina, nÃ£o consigo voltar para outra funÃ§Ã£o, a nÃ£o ser que seja por outro link msm
+00:59:07	Harrison Leal:	Fique em paz, pode seguir aÃ­
+00:59:16	Harrison Leal:	kkkkkkkkkkk
+01:01:50	AGNALDO PEREIRA DA SILVA:	OlÃ¡, estou transcrevendo esta chamada com minha extensÃ£o Tactiq AI. https://tactiq.io/r/transcribing
+01:09:53	Matheus Oliveira:	E se tiver mais de uma conta de anÃºncio?
+01:10:03	Harrison Leal:	nada ainda
+01:10:15	Roberto Santos:	Replying to "E se tiver mais de u..."
+
+Ele vai te perguntar qual vocÃª quer usar
+01:10:35	Harrison Leal:	estou acessando por outro perfil do chrome, para ver se ele me permite outra forma de acesso
+01:10:35	Fran Martins:	Replying to "nada ainda"
+
+Vc ta com sinal no celular?
+01:11:33	Harrison Leal:	entendi, ok
+01:14:12	Matheus Oliveira:	Mas se eu quiser que ele tenha acesso a mais de uma, ele consegue tranquilo tambÃ©m nÃ©? OU e melhor fazer esse processo por conta?
+01:24:52	Roberto Santos:	Replying to "Mas se eu quiser que..."
+
+Na permissÃ£o do usuÃ¡rio de sistema e do app, basta selecionar os ativos que voce quer, e ele vai enxergar todos.
+01:26:50	Diogo Rocha:	Se nÃ£o fosse nÃ£o seria Meta kkk
+01:27:02	NAUM MESQUITA:	OlÃ¡, estou transcrevendo esta chamada com minha extensÃ£o Tactiq AI. https://tactiq.io/r/transcribing
+01:28:35	Roberto Santos:	O MCP deles Ã© ultra limitado
+01:32:16	Eduardo Trindade:	Boa
+01:34:46	Diogo Rocha:	Gasto e CPM estÃ£o caindo com cor indicando crescimentoâ€¦ bugzinho ali
+01:35:24	Diogo Rocha:	aaaaah entendi
+01:35:39	Harrison Leal:	Essa Ã© a mesma aplicaÃ§Ã£o do Rafa? ou Ã© outra? sÃ³ para eu entender
+01:35:47	Harrison Leal:	Blz
+01:38:33	NAUM MESQUITA:	Bom dia, uma pergunta. 
+Estou perdido porque nÃ£o faÃ§o trÃ¡fego. Nunca fiz. 
+
+Ao mesmo tempo, eu perdi uma implementaÃ§Ã£o anterior. 
+
+@Fran Martins vocÃª recomenda eu sair e ver a gravaÃ§Ã£o para trilhar a na ordem desenhada por vocÃªs e tentar entender melhor?
+01:39:05	NAUM MESQUITA:	sim, estou na sequÃªncia dos demais
+01:41:07	Harrison Leal:	Afiliado
+01:42:34	Harrison Leal:	Como diria CapitÃ£o AmÃ©rica - Entendi a referÃªncia
+01:42:45	Harrison Leal:	jÃ¡ operei Forex e B3, kkkk
+01:42:59	Fran Martins:	Replying to "Bom dia, uma pergunt..."
+
+Nao precisa sair agora, mas sim Ã© importante ver a sequencia
+01:44:01	Diogo Rocha:	impressÃ£o na verdade Ã© quantas vezes o anuncio imprimiu (apareceu) numa telaâ€¦ pode imprimir varias vezes pro mesmo usuÃ¡rio.
+01:44:44	Diogo Rocha:	sim, a frequencia
+01:48:27	Roberto Santos:	Mas esse mapa nÃ£o Ã© do trÃ¡fego pago?
+01:49:21	Harrison Leal:	Ã‰ possÃ­vel adaptar este painel tbm para o orgÃ¢nico, com esses mesmos acessos?
+01:56:04	Diogo Rocha:	vcs ainda estao usando segmentacao manula nas campanhas? ou deixando o Andromeda entregar?
+01:56:09	Diogo Rocha:	manual*
+01:58:04	Rodrigo ConceiÃ§Ã£o:	NÃ£o
+01:58:05	Harrison Leal:	36
+01:58:06	Diogo Rocha:	nao
+01:58:10	NAUM MESQUITA:	47
+01:58:13	FLAVIO JUNIOR:	52
+01:58:14	Rodrigo ConceiÃ§Ã£o:	46
+01:58:32	Harrison Leal:	mulher que nÃ£o gosta de falar a idade, pra homem idade Ã© sÃ³ um nÃºmero
+01:58:43	Diogo Rocha:	Mulherada da terceira idade bombando!!
+01:58:47	Roberto Santos:	44
+01:59:07	Rodrigo ConceiÃ§Ã£o:	Exatamente.
+02:01:26	Diogo Rocha:	NÃ£o so poder aquisitivoâ€¦ faz uma solucao de tecnologia pro agro pra ver um negocio rsrs
+02:01:35	Diogo Rocha:	sobe MT, GO...
+02:02:00	NAUM MESQUITA:	NÃ£o sei como vou instalar isso ainda, mas vou gostar muito dessas infrmaÃ§Ãµes ðŸ¥°
+02:02:11	NAUM MESQUITA:	Naum
+02:02:20	Diogo Rocha:	Era o Herisson
+02:02:22	Harrison Leal:	Eu, e atÃ© agora nada, kkk
+02:02:32	Diogo Rocha:	Harrison, perdao
+02:02:41	Harrison Leal:	Replying to "Harrison, perdao"
+
+Fique em paz, kkk
+02:02:50	Diogo Rocha:	Reacted to "Fique em paz, kkk" with ðŸ˜
+02:04:42	Diogo Rocha:	Impulsionado pelo boost do perfil direto? Ou criando campanha mesmo?
+02:08:16	Diogo Rocha:	show, obrigado.
+02:14:43	Leonardo Damaceno:	Envia aqui de novo o link do git da aula
+02:15:43	Matheus Oliveira:	Replying to "Envia aqui de novo o link do git da aula"
+
+Ã© o mesmo repo: https://github.com/marketingLendario/cohort-de-marketing
+02:15:44	Jean G.:	Replying to "Envia aqui de novo o link do git da aula"
+
+https://github.com/marketingLendario/cohort-de-marketing#
+02:15:48	Bruno Gentil:	https://github.com/marketingLendario/cohort-de-marketing
+02:15:49	Marcello Junqueira:	@Bruno Gentil Ele pode ir no chrome e clicar em inspensionar e ir no HTML e pegar o elemento do html e solicitar ao claude para atualizar os dados
+02:16:24	Diogo Rocha:	Replying to "@Bruno Gentil Ele po..."
+
+hummâ€¦ funciona assim? aÃ­ Ã© lindo.
+02:16:56	NAUM MESQUITA:	A Skill para instalar estÃ¡ nesse link do Github, certo?
+Que tento ir instalando enquanto acompanho. 
+Devo digitar aquele UP ou algo assim, certo?
+02:17:18	Diogo Rocha:	Replying to "A Skill para instala..."
+
+tudo ali na pasta da aula 4
+02:17:35	NAUM MESQUITA:	Reacted to "tudo ali na pasta ..." with ðŸ‘
+02:18:43	FLAVIO JUNIOR:	Agora eu to ficando igual ao Roberto Santos na ultima aula, ta parando tanto a aula que ja me perdi na sequÃªncia do que deve ser a sequÃªncia correta
+02:19:22	FLAVIO JUNIOR:	Fica mais fÃ¡cil seguir e ter paradas pontuais
+02:22:03	Roberto Santos:	Replying to "Agora eu to ficando ..."
+
+Diferente da ultima aula, onde as intervenÃ§Ãµes eram sobre outros assuntos ou implementaÃ§Ãµes avulsas a aula, eu estou pontuando problemas especÃ­ficos da implementaÃ§Ã£o do que estÃ¡ sendo ensinado e reportando a situaÃ§Ã£o. NÃ£o desvirtuando do tema da aula.
+02:22:22	Leandro Gomes Soares:	como valido o avanÃ§ado
+02:24:09	Diogo Rocha:	Vai ficar somente em cima de Meta ou vamos passar depois por Google/YT e TikTok?
+02:24:39	NAUM MESQUITA:	Replying to "Vai ficar somente ..."
+
+Linkdin ðŸ™
+02:25:17	Leandro Gomes Soares:	ainda vai pro google tambÃ©m nÃ©
+02:25:30	Jean G.:	Reacted to "ainda vai pro google tambÃ©m nÃ©" with ðŸ‘ðŸ»
+02:26:27	FLAVIO JUNIOR:	Replying to "Agora eu to ficando ..."
+
+Sim, eu entendo mas ja pensou se todos aqui forem ficar reportando cada desvio que acontece? Aqui tambem teve divergÃªncias mas eu tento resolver sozinho (pergunto ao propino Calude ou Codex) pois sei que o que eles fazem na academia pode realmente mudar de maquina para maquina e esses erros vÃ£o sempre acontecer.
+EntÃ£o o que eu acho melhor (opiniÃ£o minha) segue sem interrupÃ§Ãµes e nas pausas o Bruno tenta atender a todos.
+02:27:14	Leandro Gomes Soares:	mas pq vc n usa user token?
+02:28:54	Leandro Gomes Soares:	sÃ³ meta com hotmart?
+02:33:09	Harrison Leal:	Na minha opiniÃ£o, esse seu repertÃ³rio de anÃ¡lise de dados, Ã© o mais importante da aula
+02:33:40	NAUM MESQUITA:	Que aplicativo Ã© esse que vocÃª lÃª a skill ?
+02:33:56	Harrison Leal:	lÃ³gico que pra isso tudo precisa estar funcionando nÃ©, mas isso podemos resolver no ps. exceto obrigar a meta a enviar o meu sms ðŸ˜–
+02:34:14	NAUM MESQUITA:	Reacted to "lÃ³gico que pra is..." with ðŸ˜‚
+02:37:40	Diogo Rocha:	Esse dash Ã© ouro. Pensem que a Meta tem trocentas mil metricas e lÃ¡ no ads manager vc tem que ficar customizando colunaâ€¦ aqui vc pode puxar sÃ³ os dados que vc quer (similar o que se faz la com as colunas) e pega o que Ã© importamte pra vc
+02:38:15	Diogo Rocha:	Replying to "Que aplicativo Ã© ess..."
+
+Como assim â€œle a skillâ€?
+02:38:23	NAUM MESQUITA:	Reacted to "Esse dash Ã© ouro...." with â¤ï¸
+02:39:37	Leandro Gomes Soares:	cara 80x10x10
+02:40:09	Diogo Rocha:	Replying to "Que aplicativo Ã© ess..."
+
+Ta falando do GitHub? https://github.com/marketingLendario/cohort-de-marketing/blob/main/aula-04/docs/fluxo-da-aula-04.md
+02:40:44	Diogo Rocha:	Mesma coisa que colocar pra abrir o arquivo que ta nessa pasta no cursor tbâ€¦ Ã© um arquivo .md que tÃ¡ lÃ¡â€¦ era isso @NAUM MESQUITA ?
+02:41:38	Rodrigo ConceiÃ§Ã£o:	Bruno, Nesta mesma linha 
+
+A analise dos dados granulares da campanhas e orgÃ¢nicos acho que conseguimos ver. 
+
+No fim vÃª se consegue ver este fechamento de arco.
+
+Como vocÃªs hoje usam esses dados para alimentarem e tomares as decisÃµes de estratÃ©gias de conteÃºdo, alinhadas om o offerbook e os funis, com isso fechar o ciclo lÃ¡ com a aula da Fran e Erica? 
+NÃ£o sei se a Fran ou Erica estÃ£o ai participando.
+02:41:39	Leandro Gomes Soares:	qual mudanÃ§a de publico e criativo vc fez?
+02:42:02	Leandro Gomes Soares:	mudo a oferta
+02:42:44	Leandro Gomes Soares:	isso Ã© mentoria em grupo
+02:43:23	Matheus Oliveira:	Nessa parte de anÃ¡lise, eu fiquei pensando "e se tiver dado resultado em outro lugar fora do objetivo determinado?" Porque se isso ocorre, eu posso pegar essas informaÃ§Ãµes para melhorar outros objetivos
+02:43:41	Leandro Gomes Soares:	cara UTM
+02:43:58	Leandro Gomes Soares:	tu tem q saber de onde veio essa pessoa e registrar no banco de dados e no CRM
+02:44:10	Diogo Rocha:	Replying to "Nessa parte de anÃ¡li..."
+
+entra na skill e muda pra puxar as mÃ©tricas que vc quer verâ€¦ pode expandir esse dash
+02:45:34	Diogo Rocha:	Exatamente. Lembrar que as skills nÃ£o sÃ£o escritas em pedra. SÃ£o totalmente personalizaveis
+02:46:27	Harrison Leal:	Isso que eu ia te perguntar @Bruno Gentil, quando essas skills forem atualizadas, pois pelo o que eu entendi, vcs tbm as utilizam, vocÃªs vÃ£o atualizar o Git para que tbm tenhamos acesso a essas atualizaÃ§Ãµes? ou sÃ³ teremos "direito" ao que foi entregue atÃ© a Ãºltima aula deste cohort?
+02:46:54	Leandro Gomes Soares:	mas isso tem na meta
+02:47:01	Diogo Rocha:	Eu particularmente sempre leio os docs das skills antes de comeÃ§ar a usar (ao inves de so instalar e rodar) isso faz vc entender como tudo funcionaâ€¦ e ai vocÃª pode mexer. Cria uma v2 sua e faz teste, brinca com elaâ€¦
+02:47:21	Marcello Junqueira:	Reacted to "Eu particularmente..." with ðŸ‘
+02:48:12	Harrison Leal:	Foi por causa dele que eu cheguei aqui, kkk DSPC
+02:48:18	Marcello Junqueira:	Replying to "Isso que eu ia te ..."
+
+Com o tempo vc vai melhorando e personalizando as skill para vc, da melhor forma como vc gosta de usar
+02:48:27	Diogo Rocha:	Reacted to "Com o tempo vc vai melhorando e personalizando as skill para vc, da melhor forma como vc gosta de usar" with âœ…
+02:49:20	Leandro Gomes Soares:	esteira de produto gente
+02:49:33	Eduardo Trindade:	Reacted to "Eu particularmente sempre leio os docs das skills antes de comeÃ§ar a usar (ao inves de so instalar e rodar) isso faz vc entender como tudo funcionaâ€¦ e ai vocÃª pode mexer. Cria uma v2 sua e faz teste, brinca com elaâ€¦" with ðŸ‘
+02:49:33	FLAVIO JUNIOR:	Replying to "Eu particularmente s..."
+
+E se nÃ£o entender direito, instala e depois pÃµe pra rodar e pergunta para o proprio Claude ou Codex explicar como funciona?
+02:50:05	Diogo Rocha:	Replying to "Eu particularmente s..."
+
+Exato!! Usa a prÃ³pria IA pra entender e iterar, expandir, etc
+02:50:09	Leandro Gomes Soares:	eu comprei da head
+02:50:10	Leandro Gomes Soares:	kkkkkkkkkkkk
+02:50:21	Diogo Rocha:	Replying to "Eu particularmente s..."
+
+conversa com a IA tendo a skill e seu objetivo como contexto
+02:50:26	Leandro Gomes Soares:	Depende
+02:50:33	Leandro Gomes Soares:	10% tipo
+02:50:37	Diogo Rocha:	Replying to "Eu particularmente s..."
+
+Usa a skill como o â€œstarting point"
+02:50:45	Leandro Gomes Soares:	envia os dados via API
+02:50:50	Harrison Leal:	Replying to "Isso que eu ia te perguntar @Bruno Gentil, quando essas skills forem atualizadas, pois pelo o que eu entendi, vcs tbm as utilizam, vocÃªs vÃ£o atualizar o Git para que tbm tenhamos acesso a essas atualizaÃ§Ãµes? ou sÃ³ teremos "direito" ao que foi entregue atÃ© a Ãºltima aula deste cohort?"
+
+NÃ£o digo de personalizaÃ§Ã£o, mas justamente do que ele abordou, correÃ§Ãµes e aprimoramentos feitos pela prÃ³pria academia
+02:51:10	Marcello Junqueira:	Replying to "Eu particularmente..."
+
+Essa Ã© uma das formas, pedir para ele analisar e te explicar sobre determianda skill, para que vc possa apreender e atÃ© personalizar elas com ajuda do claude ou codex, e assim por diante
+02:51:24	Marcello Junqueira:	Reacted to "Exato!! Usa a prÃ³..." with ðŸ‘
+02:51:27	Diogo Rocha:	Reacted to "Essa Ã© uma das formas, pedir para ele analisar e te explicar sobre determianda skill, para que vc possa apreender e atÃ© personalizar elas com ajuda do claude ou codex, e assim por diante" with âœ…
+02:51:27	FLAVIO JUNIOR:	Replying to "Eu particularmente s..."
+
+Se pedir para explicar para uma pessoa leiga, sem palavras tÃ©cnicas de modo fÃ¡cil ajuda mais ainda
+02:51:53	Diogo Rocha:	Reacted to "Se pedir para explicar para uma pessoa leiga, sem palavras tÃ©cnicas de modo fÃ¡cil ajuda mais ainda" with âœ…
+02:52:46	Marcello Junqueira:	Reacted to "Se pedir para expl..." with âœ…
+02:55:37	Paulo Valente:	Reacted to "Se pedir para explicar para uma pessoa leiga, sem palavras tÃ©cnicas de modo fÃ¡cil ajuda mais ainda" with âœ…
+02:55:50	Leandro Gomes Soares:	mas tu n tem braÃ§o
+02:58:00	Harrison Leal:	Replying to "Isso que eu ia te perguntar @Bruno Gentil, quando essas skills forem atualizadas, pois pelo o que eu entendi, vcs tbm as utilizam, vocÃªs vÃ£o atualizar o Git para que tbm tenhamos acesso a essas atualizaÃ§Ãµes? ou sÃ³ teremos "direito" ao que foi entregue atÃ© a Ãºltima aula deste cohort?"
+
+@Bruno Gentil
+02:59:54	Leonardo Damaceno:	Ãˆ que na realidade sempre que aumentar a impressÃµes, o ctr vai mudar. JÃ¡ que o CTR e a taxa de impressÃµes vs a taxa de cliques.
+
+Um CTR acima de 1.5% Ã© zero bala
+Mas um taxa de impressÃ£o acima de 3.5x comeÃ§a a saturar.
+03:00:23	Leandro Gomes Soares:	mas pra que painel se vc pode olha na meta
+03:00:33	Leandro Gomes Soares:	e usar metrica personalizada
+03:00:45	Leandro Gomes Soares:	o board Ã© interessamente mas as campanhas etcc n
+03:01:07	FLAVIO JUNIOR:	Replying to "e usar metrica perso..."
+
+Pelo que eu entendo para ajudar quem nÃ£o entende tanto. A ideia Ã© facilitar para os leigos
+03:01:24	Harrison Leal:	Show, pq na verdade, estamos trabalhando todos juntos nessa, nÃ©. Vcs desenvolvendo o produto, e todos nos testando e identificando os erros. EntÃ£o vira uma via de mÃ£o dupla
+03:01:35	Diogo Rocha:	Reacted to "Ãˆ que na realidade sempre que aumentar a impressÃµes, o ctr vai mudar. JÃ¡ que o CTR e a taxa de impressÃµes vs a taxa de cliques.
+
+Um CTR acima de 1.5% Ã© zero bala
+Mas um taxa de impressÃ£o acima de 3.5x comeÃ§a a saturar." with ðŸ‘
+03:01:39	Harrison Leal:	para melhorar ainda mais o produto de vcs
+03:01:41	Marcello Junqueira:	Replying to "Eu particularmente..."
+
+A Ideia Ã© que vc nÃ£o fique dependendo de ninguÃ©m ao longo do tempo, e use seus conhecimento atuias e futuros para personalizar e adaptar.
+03:02:22	Diogo Rocha:	Replying to "mas pra que painel s..."
+
+Filtragem e convergÃªnciaâ€¦ adiciona Google, YouTube, TikTok, etcâ€¦ dash para um guarda chuva sÃ³
+03:02:34	Rodrigo ConceiÃ§Ã£o:	Sim, mas o que fizeram Ã© basicamente os dados retro alimentando o processo inteiro. 
+
+Um novo offerbook, funil, estratÃ©gia e  criativos precisaram ser refeitos.
+
+A mnha dÃºvida Ã© como hoje vcs fazer isso.,existe um workflow ou Ã© mais humano em reuniÃµes e discussÃµes.
+03:10:00	Harrison Leal:	@Bruno Gentil 
+NÃ£o lembro se jÃ¡ comentou, mas como Ã© que fica esse painel para mÃºltiplos clientes?
+03:11:45	Leandro Gomes Soares:	ela n te fala  resultado do concorrente
+03:12:22	Bruno Gentil:	Replying to "@Bruno Gentil 
+NÃ£o lembro se jÃ¡ comentou, mas como Ã© que fica esse painel para mÃºltiplos clientes?"
+
+Ainda nÃ£o faz, vamos fazer na V2
+03:13:41	Harrison Leal:	Replying to "@Bruno Gentil 
+NÃ£o lembro se jÃ¡ comentou, mas como Ã© que fica esse painel para mÃºltiplos clientes?"
+
+show
+03:21:01	Rodrigo ConceiÃ§Ã£o:	perfeito. isso fecha o ciclo
+03:21:04	Leonardo Damaceno:	Ali no dast board, em vez de vendas poderia ser CPA (custo de aquisiÃ§Ã£o) porque a nÃ£o ser que a campanha seja de venda direta mas uma captaÃ§Ã£o de leads, pÃ¡gina de captura, venda de serviÃ§os etc.
+
+O CPA faz mais sentido. JÃ¡ que ele nos da o dado do custo do objetivo, seja ela vendas ou captaÃ§Ã£o de leads.
+
+EntÃ£o faltaria:
+CPA
+CVR (taxa de conversÃ£o) que Ã© mais importe do que o CTR.
+03:21:27	Bruno Gentil:	Reacted to "Ali no dast board, em vez de vendas poderia ser CPA (custo de aquisiÃ§Ã£o) porque a nÃ£o ser que a campanha seja de venda direta mas uma captaÃ§Ã£o de leads, pÃ¡gina de captura, venda de serviÃ§os etc.
+
+O CPA faz mais sentido. JÃ¡ que ele nos da o dado do custo do objetivo, seja ela vendas ou captaÃ§Ã£o de leads.
+
+EntÃ£o faltaria:
+CPA
+CVR (taxa de conversÃ£o) que Ã© mais importe do que o CTR." with ðŸ’¡
+03:22:41	Roberto Santos:	Compartilhar esses feedbacks onde @Bruno Gentil ?
+03:24:13	Roberto Santos:	ok
+03:25:32	Rodrigo ConceiÃ§Ã£o:	Bruno te alguma informaÃ§Ã£o sobre a aula Bonus quando serÃ¡?
+03:25:36	Harrison Leal:	Nunca, jÃ¡ toquei de nÃºmero, e nada
+03:25:39	FLAVIO JUNIOR:	Replying to "ok"
+
+Melhor ainda se ao passar isso se for em texto, pois fica fÃ¡cil de pesquisar, quando Ã© audio normalmente se perde dentre um monte de informaÃ§Ãµes â€¦ se tiver print melhor ainda
+03:25:45	Diogo Rocha:	Senti falta da integracao com outras plataformasâ€¦ um dashboard guarda chuva de campanhas em diferentes plataformas
+03:26:02	Harrison Leal:	Pessoal da meta deve estar em Greve
+03:26:13	Diogo Rocha:	Meta Ã© apenas um canal de aquisiÃ§Ã£o dentre vÃ¡rios
+03:26:32	Bruno Gentil:	Replying to "Bruno te alguma informaÃ§Ã£o sobre a aula Bonus quando serÃ¡?"
+
+Foi quinta com o JP nÃ£o?
+03:26:42	Diogo Rocha:	Reacted to "Foi quinta com o JP nÃ£o?" with ðŸ‘
+03:28:41	Leandro Gomes Soares:	atualizo a pÃ¡gina?
+03:29:07	Harrison Leal:	arrocha aÃ­
+03:29:30	Harrison Leal:	vai que da o mesmo erro aqui
+03:29:31	Eduardo Trindade:	Replying to "Pessoal da meta deve estar em Greve"
+
+esta de folga hoje
+03:30:08	Diogo Rocha:	Turma fundadora poâ€¦ tem que ter!! kkk
+03:30:30	Diogo Rocha:	Reacted to "Pessoal da meta deve estar em Greve" with ðŸ˜
+03:30:33	FLAVIO JUNIOR:	Exatoâ€¦ Aqui nos somos quase um MVP
+03:30:39	Diogo Rocha:	Reacted to "Exatoâ€¦ Aqui nos somos quase um MVP" with ðŸ‘
+03:30:43	Jean G.:	Reacted to "Exatoâ€¦ Aqui nos somos quase um MVP" with ðŸ‘
+03:31:25	Jean G.:	Reacted to "Turma fundadora poâ€¦ tem que ter!! kkk" with ðŸ‘ðŸ»
+03:31:25	Diogo Rocha:	Todas as turmas fundadoras de cohorts deveriam ter acesso contÃ­nuo. SÃ£o os que viabilizaram e formataram o produto.
+03:31:48	FLAVIO JUNIOR:	Replying to "Exatoâ€¦ Aqui nos somo..."
+
+O processo que estamos recebendo as vezes eu sinto que estamos recebendo quase que como Beta Testers rssss
+03:32:07	Paulo Valente:	Reacted to "Todas as turmas fundadoras de cohorts deveriam ter acesso contÃ­nuo. SÃ£o os que viabilizaram e formataram o produto." with â¤ï¸â€ðŸ”¥
+03:32:10	Harrison Leal:	Eu entendi o @Leonardo Damaceno
+Durar 1 ano para eu aprender isso tudo aqui, e quando eu for por na prÃ¡tica de fato, ter mudado tudo, ai Ã© triste, kkkk
+03:32:32	Harrison Leal:	Reacted to "Exatoâ€¦ Aqui nos somos quase um MVP" with ðŸ‘
+03:33:01	Leandro Gomes Soares:	Libera o pedro sobral kkkkkkkkkkkkk
+03:34:14	Harrison Leal:	Concordo plenamente @Leonardo Damaceno
+03:34:24	Diogo Rocha:	Perfeito @Leonardo Damaceno
+03:34:43	Harrison Leal:	Boa
+03:34:50	NAUM MESQUITA:	Eu fiz o PULL de atualizar o github e abri a pasta do Cohort de Marketing no Terminal. 
+Qual o primeiro comando para fazer esse processo de instalar as skills da Meta?
+03:35:09	Harrison Leal:	top
+03:36:51	Bruno Gentil:	Replying to "Eu fiz o PULL de atualizar o github e abri a pasta do Cohort de Marketing no Terminal. 
+Qual o primeiro comando para fazer esse processo de instalar as skills da Meta?"
+
+/analista-de-dados
+03:38:11	NAUM MESQUITA:	Reacted to "/analista-de-dados" with ðŸ™
+03:38:11	Leandro Gomes Soares:	Consegui mas tipo assim
+03:38:18	Leandro Gomes Soares:	marromenos
+03:38:29	Rodrigo ConceiÃ§Ã£o:	foquei no conhecimento mesmo
+03:38:30	Leandro Gomes Soares:	nem o traq vc fez?
+03:39:07	Marcello Junqueira:	roda o painel com o dados do html (clicar no inspencionar do chrome) copia o elemento e pede ale para verificar usando a mesma skill, pode ser uma opÃ§Ã£o
+03:39:08	Diogo Rocha:	Conectar outras plataformas nÃ£o?
+03:39:11	Diogo Rocha:	Pelo menos Google
+03:39:15	Roberto Santos:	Replying to "Exatoâ€¦ Aqui nos somo..."
+
+Concordo!
+03:39:22	Luis Henrique Klein de Camargo:	@Bruno Gentil a idÃ©ia de termos atualizaÃ§Ãµes em um repo fechado e restrito somente para quem faz parte do cohort tambÃ©m achei uma excelente idÃ©ia.
+03:39:33	Leandro Gomes Soares:	eu jÃ¡ tenho
+03:39:34	Leandro Gomes Soares:	kkkkkkkkkkkk
+03:39:38	Leandro Gomes Soares:	google meta
+03:39:52	Leandro Gomes Soares:	banco de dados antigo
+03:40:46	NAUM MESQUITA:	Concordo com Diogo
+03:41:48	NAUM MESQUITA:	Google e Linkdin. 
+Para mim Ã© a informaÃ§Ã£o mais relevante inclusive, pois sÃ³ lido com profissionais e empresas. Meta Ads tem pouquÃ­ssima relevÃ¢ncia para mim, por exemplo.
+03:41:49	Rodrigo ConceiÃ§Ã£o:	Concordo tb, a forma de chegar nos dados para a analise, mas o dashboard para o negocio deve fornecer as informaÃ§Ãµes.
+03:42:15	Diogo Rocha:	Replying to "Exatoâ€¦ Aqui nos somo..."
+
+Faz parteâ€¦ Ã© o primeiro cohort. Por isso acho o argumento de turma fundadora vÃ¡lida para acesso contÃ­nuoâ€¦ aquele papo que o Leo puxou.
+03:42:31	FLAVIO JUNIOR:	Tenho uma duvida com relaÃ§Ã£o aos prÃ³ximos PS, essa prÃ³xima semana em tese seria a ultima semana de PS para essa turma de MKT, pois as prÃ³ximas semanas o PS serÃ¡ para as novas turmas que entraram na Triade correto?
+03:42:52	Diogo Rocha:	Reacted to "Google e Linkdin. 
+Para mim Ã© a informaÃ§Ã£o mais relevante inclusive, pois sÃ³ lido com profissionais e empresas. Meta Ads tem pouquÃ­ssima relevÃ¢ncia para mim, por exemplo." with ðŸ‘
+03:43:27	Lucas CharÃ£o:	Isso mesmo FlÃ¡vio, terÃ§a e sexta Cohort de Marketing, na prÃ³xima semana serÃ¡ apenas para quem adquiriu a Triade ou o cohort de vendas
+03:43:38	Rodrigo ConceiÃ§Ã£o:	A aula bonus sobre criaÃ§Ã£o de sites jÃ¡ tem dada?
+03:43:39	FLAVIO JUNIOR:	Reacted to "Isso mesmo FlÃ¡vio, terÃ§a e sexta Cohort de Marketing, na prÃ³xima semana serÃ¡ apenas para quem adquiriu a Triade ou o cohort de vendas" with ðŸ‘
+03:43:50	FLAVIO JUNIOR:	Replying to "Isso mesmo FlÃ¡vio, t..."
+
+Blz, obrigado
+03:43:51	Leonardo Damaceno:	JÃ¡ foi a 2 dias atras Rodrigo
+03:44:00	Rodrigo ConceiÃ§Ã£o:	Serio nÃ£o vi.
+03:44:03	Lucas CharÃ£o:	Ja esta disponivel a gravaÃ§ao Rodrigo
+03:44:23	Leonardo Damaceno:	Na quinta
+03:44:55	NAUM MESQUITA:	Reacted to "Todas as turmas fu..." with ðŸ‘
+03:45:06	Rodrigo ConceiÃ§Ã£o:	vou assistir.
+03:46:10	Leandro Gomes Soares:	depende da palavra chave
+03:46:41	Leandro Gomes Soares:	eu faÃ§o funil com automaÃ§Ã£o via ctwa clid E via API do wpp no google
+03:48:55	Leandro Gomes Soares:	o layout
+03:49:03	Leandro Gomes Soares:	tu tem q ter avaliaÃ§Ã£o de dados dos nichos
+03:49:54	Leandro Gomes Soares:	eu posso da uma aula de SEO ?
+03:50:13	NAUM MESQUITA:	Reacted to "eu posso da uma au..." with â¤ï¸
+03:50:24	Marcello Junqueira:	Reacted to "eu posso da uma au..." with â¤ï¸
+03:50:39	Rodrigo ConceiÃ§Ã£o:	kkkkkk
+03:50:45	Diogo Rocha:	kkkkkkkkkk sem filtro
+03:52:09	Harrison Leal:	tipo entender a anÃ¡lise em si, nÃ©
+03:52:22	Harrison Leal:	como eu falei anteriormente, Ã© o ouro que ele tem
+03:53:04	FLAVIO JUNIOR:	Exato Leonardoâ€¦ O que todos precisam entender Ã© que nem todos aqui sÃ£o AvanÃ§ados
+03:54:08	Diogo Rocha:	Isso que o @FLAVIO JUNIOR  falou Ã© uma questÃ£o interessante mesmo. @Bruno Gentil @Lucas CharÃ£o pra frente vale pensar em nivelamentos e turmas separadas
+03:54:09	FLAVIO JUNIOR:	HotJar
+03:55:16	Diogo Rocha:	Pq realmente pra quem Ã© avanÃ§ado a minÃºcia bÃ¡sica arrasta o processo. E Ã© importante pro iniciante.
+
+Ao mesmo tempo, as perguntas e intervenÃ§Ãµes vindo do bÃ¡sico arrasta pro avanÃ§ado e confunde o iniciante
+03:55:59	Leonardo Damaceno:	Bora Roberto, manda a brab
+03:56:07	Diogo Rocha:	Reacted to "Bora Roberto, manda a brab" with ðŸ˜
+03:56:14	Eduardo Trindade:	Reacted to "Bora Roberto, manda a brab" with ðŸ˜…
+03:56:14	Rodrigo ConceiÃ§Ã£o:	virou entrevista de emprego.!
+03:56:19	Rodrigo ConceiÃ§Ã£o:	Roberto pode falar ai
+03:56:45	Leonardo Damaceno:	Reacted to "virou entrevista de emprego.!" with ðŸ˜†
+03:56:48	Jean G.:	Reacted to "virou entrevista de emprego.!" with ðŸ˜†
+03:56:54	Diogo Rocha:	Reacted to "virou entrevista de emprego.!" with ðŸ˜†
+03:56:59	FLAVIO JUNIOR:	Bora Robertoâ€¦ Abre o MIC se deixar o negocio vai longe kkkk
+03:57:11	Eduardo Trindade:	Bora Roberto
+03:57:16	Diogo Rocha:	kkkkkkkkkkkkkkk
+04:00:38	Harrison Leal:	Tudo que Ã© novo em nossa vida Ã© um teste, e ta tudo certo
+04:01:40	Luis Henrique Klein de Camargo:	NPS tÃ¡ forte nessa Ãºltima aula kkkkk
+04:01:54	Glauco Freitas:	Perfeito, Roberto.
+Representou na fala.
+04:02:32	Jean G.:	Reacted to "Perfeito, Roberto.
+Representou na fala." with ðŸ‘ðŸ»
+04:03:57	Diogo Rocha:	Feedback Ã© a alma do produto. Faz parte. Todas as consideraÃ§Ãµes apresentadas hoje sÃ£o importantes para os dois lados.
+04:04:00	Roberto Santos:	Exato
+04:04:07	Roberto Santos:	haahaha
+04:05:17	Diogo Rocha:	Reacted to "Perfeito, Roberto.
+Representou na fala." with ðŸ‘ðŸ»
+04:05:44	Bruno Gentil:	Reacted to "virou entrevista de emprego.!" with ðŸ˜†
+04:07:39	Diogo Rocha:	Muda mesmoâ€¦.
+04:07:43	Harrison Leal:	Acredito q o @Leandro Gomes Soares sentiu falta hoje, foi mais na parte da anÃ¡lise mesmo
+04:07:49	Diogo Rocha:	A T5 do Adavio entÃ£oâ€¦ sem comparacao pra T1
+04:07:54	Harrison Leal:	Ganhou meu voto tbm
+04:08:05	Glauco Freitas:	Perfeito, FlÃ¡vio
+04:08:28	Luis Henrique Klein de Camargo:	Replying to "A T5 do Adavio entÃ£o..."
+
+Real, entrei na T5 e foi brabo a performance didÃ¡tica do Adavio!
+04:08:44	Diogo Rocha:	Replying to "A T5 do Adavio entÃ£o..."
+
+Demais!
+04:08:51	Leandro Gomes Soares:	tem q dividir entre normal e advanced
+04:09:04	Leandro Gomes Soares:	foi mals
+04:09:34	Leandro Gomes Soares:	+-
+04:09:40	Diogo Rocha:	Eu quero meus produtos com sessÃµes de feedback assimâ€¦ isso Ã© ouro pro negÃ³cio!
+04:09:44	Leandro Gomes Soares:	tem q colocar todas as ferramentas de analise possiveis
+04:09:53	Glauco Freitas:	Preciso ir, boa tarde galera.
+AtÃ© a prÃ³xima.
+04:09:54	Diogo Rocha:	Olha quanta coisa ficaria sem abordagem num curso, por exemplo.
+04:09:55	Luis Henrique Klein de Camargo:	Replying to "Eu quero meus produt..."
+
+Demais irmÃ£o!!!
+04:10:07	Harrison Leal:	Estou criando uma aplicaÃ§Ã£o aqui em paralelo, e estou sÃ³ a uma semana sÃ³ corrigindo bugs, kkkkk
+corrijo um outro volta a aparecer, rsrsrsrs
+04:10:51	Leandro Gomes Soares:	Ã© eu dei a  faca e o queijo
+04:12:50	Lucas CharÃ£o:	Criticas construtivas sÃ£o sempre bem vindas
+04:12:57	Diogo Rocha:	Reacted to "Criticas construtivas sÃ£o sempre bem vindas" with ðŸ‘
+04:13:10	Diogo Rocha:	Ah pronto kkk
+04:13:12	Rodrigo ConceiÃ§Ã£o:	kkkkk
+04:13:15	FLAVIO JUNIOR:	kkkkkk
+04:13:28	FLAVIO JUNIOR:	pronto
+04:13:54	Rodrigo ConceiÃ§Ã£o:	valeu gente!!!
+04:13:58	Harrison Leal:	BrunÃ£o
+04:13:59	Roberto Santos:	Toma a saideira ai
+04:14:03	FLAVIO JUNIOR:	vlw
+04:14:04	Diogo Rocha:	Valeu galera! E obrigado Brunao!
+04:14:05	Harrison Leal:	gratidÃ£o pelo conhecimento
+04:14:10	Jean G.:	obrigado Bruno e galera
