@@ -1,0 +1,56 @@
+workflow:
+  id: wf-full-marketing-method
+  name: Full Marketing Method
+  version: 1.0.0
+  type: sequential
+  description: Fluxo completo do método Marketing Lendário, da pesquisa à retroalimentação.
+  sequence:
+    - id: step_1_research
+      name: Pesquisa de mercado e avatar
+      type: task
+      task: run-research.md
+      agent: research-specialist
+      action: Executar pesquisa e consolidar artefatos de pesquisa
+    - id: step_2_offer_funnel
+      name: Oferta, copy e funil
+      type: task
+      task: build-offer-funnel.md
+      agent: offer-funnel-specialist
+      action: Transformar pesquisa aprovada em oferta, copy e funil
+    - id: step_3_assets
+      name: Ativos de marketing
+      type: task
+      task: create-marketing-assets.md
+      agent: creative-traffic-specialist
+      action: Criar identidade e ativos de marketing aprováveis
+    - id: step_4_traffic
+      name: Tráfego e medição
+      type: task
+      task: launch-and-measure.md
+      agent: creative-traffic-specialist
+      action: Preparar tráfego, ativar com confirmação e medir
+    - id: step_5_data
+      name: Dados e otimização
+      type: task
+      task: optimize-with-data.md
+      agent: data-optimization-specialist
+      action: Ler dados, diagnosticar uma alavanca e retroalimentar o método
+  handoff_prompts:
+    research_to_offer_funnel: Confirmar que avatar e offerbook estão salvos antes de construir o funil.
+    offer_funnel_to_assets: Confirmar que copy, mecanismo e formato do funil estão aprovados antes dos ativos.
+    assets_to_traffic: Confirmar que criativos, identidade e tracking estão prontos antes da campanha.
+    traffic_to_data: Confirmar período, fonte e selo Real ou Estimado antes da análise.
+metadata:
+  author: Academia Lendária
+  tags: [marketing, funil, trafego, dados]
+inputs:
+  project_slug:
+    type: string
+    required: true
+  niche_or_product:
+    type: string
+    required: true
+outputs:
+  next_step:
+    type: string
+    source: step_5_data.success

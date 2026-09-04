@@ -1,0 +1,49 @@
+name: marketing-lendario
+version: 1.0.0
+description: "Squad reutilizável do método Cohort de Marketing da Academia Lendária: pesquisa, oferta, funil, criativos, tráfego e dados."
+short-title: Marketing Lendário
+author: Academia Lendária
+license: UNLICENSED
+slashPrefix: marketing-lendario
+
+aiox:
+  minVersion: "2.1.0"
+  type: squad
+
+components:
+  tasks:
+    - run-research.md
+    - build-offer-funnel.md
+    - create-marketing-assets.md
+    - launch-and-measure.md
+    - optimize-with-data.md
+    - run-full-method.md
+  agents:
+    - marketing-chief.md
+    - research-specialist.md
+    - offer-funnel-specialist.md
+    - creative-traffic-specialist.md
+    - data-optimization-specialist.md
+  workflows:
+    - wf-full-marketing-method.yaml
+  checklists: []
+  templates: []
+  tools: []
+  scripts: []
+  skills:
+    - skills/
+
+config: {}
+
+dependencies:
+  node: []
+  python: []
+  squads: []
+
+tags:
+  - marketing
+  - cohort
+  - funil
+  - trafego
+  - dados
+  - portugues

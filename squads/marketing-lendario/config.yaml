@@ -1,0 +1,105 @@
+name: marketing-lendario
+version: 1.0.0
+slashPrefix: marketing-lendario
+title: Marketing Lendário
+description: "Squad reutilizável do método Cohort de Marketing da Academia Lendária: pesquisa, oferta, funil, criativos, tráfego e dados."
+author: Academia Lendária
+icon: 📈
+type: specialist
+entry_agent: marketing-chief
+independence: true
+independence_details: |
+  Squad autocontido:
+  - Não exige banco de dados
+  - Trabalho de projeto vive em projetos/{slug}/ (arquivos, não chat)
+  - APIs externas são opcionais (Apify, Meta Graph, Hotmart); sem credenciais cai no Modo Exemplo
+
+dependencies:
+  optional:
+    - name: Node.js
+      version: '>=18.0'
+      description: Skills design-md e geração de entregáveis
+    - name: Python
+      version: '>=3.10'
+      description: ads-creative-factory, coletores e scrapers
+    - name: Apify
+      version: latest
+      description: Coleta de dados públicos (avatar, concorrente, trends)
+
+metadata:
+  version: 1.0.0
+
+agents:
+  - marketing-chief
+  - research-specialist
+  - offer-funnel-specialist
+  - creative-traffic-specialist
+  - data-optimization-specialist
+
+tasks:
+  - run-research
+  - build-offer-funnel
+  - create-marketing-assets
+  - launch-and-measure
+  - optimize-with-data
+  - run-full-method
+
+workflows:
+  - wf-full-marketing-method
+
+templates: []
+checklists: []
+
+skills:
+  - comecar
+  - avatar-funil
+  - espiao-do-concorrente
+  - trend-hunting
+  - swipe-file
+  - offerbook
+  - design-md
+  - metodo-funil
+  - copy-funil
+  - quiz-funil
+  - webinario-funil
+  - vsl-funil
+  - advertorial-funil
+  - lancamento-funil
+  - pagina-vendas-funil
+  - email-funil
+  - whatsapp-funil
+  - conteudo-funil
+  - criativos-funil
+  - mockup-produto-funil
+  - bonus-funil
+  - backend-funil
+  - recuperacao-funil
+  - cro-funil
+  - status-funil
+  - iniciar-trafego
+  - iniciar-studio
+  - zelador
+  - briefista
+  - estruturador
+  - ads-creative-factory
+  - leitor-de-metricas
+  - diagnosticador
+  - analista-de-dados
+  - coletor-de-dados
+  - board-de-especialistas
+  - painel-de-dados
+  - retroalimentacao
+  - gestor-de-campanhas
+
+tags:
+  - marketing
+  - cohort
+  - funil
+  - trafego
+  - dados
+  - copy
+  - criativos
+  - portugues
+
+workspace_integration:
+  level: none
