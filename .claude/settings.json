@@ -30,5 +30,6 @@
       "Bash(git push --force:*)",
       "Bash(sudo:*)"
     ]
-  }
+  },
+  "language": "portuguese"
 }
