@@ -16,12 +16,26 @@ Na ponte da Aula 2 para a Aula 3, o aluno usa somente **`/iniciar-trafego`**. A 
 
 `comecar` · `avatar-funil` · `espiao-do-concorrente` · `trend-hunting` · `swipe-file` · `offerbook` · `design-md` · `metodo-funil` · `copy-funil` · `quiz-funil` · `webinario-funil` · `vsl-funil` · `advertorial-funil` · `lancamento-funil` · `pagina-vendas-funil` · `email-funil` · `whatsapp-funil` · `conteudo-funil` · `criativos-funil` · `mockup-produto-funil` · `bonus-funil` · `backend-funil` · `recuperacao-funil` · `cro-funil` · `status-funil` · `iniciar-trafego` · `iniciar-studio` · `zelador` · `briefista` · `estruturador` · `ads-creative-factory` · `leitor-de-metricas` · `diagnosticador` · `analista-de-dados` · `coletor-de-dados` · `board-de-especialistas` · `painel-de-dados` · `retroalimentacao` · `gestor-de-campanhas`
 
+## Identidade do cliente — LEI (leia antes de qualquer entregável)
+
+Regra inegociável deste repositório, acima de qualquer default de skill:
+
+- **Quem vende:** Agência Regina Jugaad — não a Jugaad Instalações Elétricas.
+- **O produto:** Sol Di9:1tal (grafia literal).
+- **Quem compra:** o integrador solar (B2B) — não dono de casa, não consumidor final.
+
+O nicho é solar, então o default de qualquer IA é falar com o consumidor final ("economize na conta de luz"). Está errado. A dor do integrador é captação de clientes e previsibilidade de vendas. Se o avatar sair errado, o funil inteiro fala com o público errado.
+
+Perfil do Projeto fixo: `Tipo de oferta: b2b` · `Quem opera: agência` · `Voz: marca`.
+
+Regra completa e checagem obrigatória: `.claude/skills/_shared/identidade-do-cliente.md`.
+
 ## Regras gerais (valem em qualquer agente)
 
 - Todo o trabalho de um projeto vive em `projetos/{slug}/` — o estado são os ARQUIVOS, não o chat.
 - Português com acentuação correta, sem emoji nos entregáveis.
 - Nunca prometa que um HTML "abre sozinho": entregue o caminho do arquivo + como abrir no sistema do aluno (regra completa em `.claude/skills/_shared/nunca-travar.md`).
-- Siga as regras compartilhadas de `.claude/skills/_shared/` (perfil do projeto, entrega padrão, Book do Funil, pendências).
+- Siga as regras compartilhadas de `.claude/skills/_shared/` (identidade do cliente, perfil do projeto, entrega padrão, Book do Funil, pendências).
 
 ---
 
