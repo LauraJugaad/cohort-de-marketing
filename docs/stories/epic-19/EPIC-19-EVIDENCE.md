@@ -33,3 +33,11 @@ do épico: (1) guardrails recusam os 7 casos ✅ · (2) retrocompatibilidade v1 
 (3) E2E supervisionado ⏳ pendente (operador na sala) · (4) espelhos idênticos ✅.
 O épico só vira `Done` após o item 3 e sign-off humano. Pendência herdada do v1
 que continua aberta: `--ativar` nunca validado com verba real.
+
+## Revalidação 2026-12-08 (@dev)
+
+Código das 4 stories presente em `main` (commit `67fbf07`). Suíte do épico
+re-executada: **53/53 PASS** (Node 24.22.2). Espelhos `.claude/`/`.agents/` de
+estruturador, zelador, leitor-de-metricas e diagnosticador idênticos (`cmp`).
+Nenhuma chamada à conta de anúncio nesta revalidação. Pendência inalterada:
+E2E PAUSED supervisionado (gate 3) e sign-off humano.
